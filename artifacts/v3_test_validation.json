@@ -1,0 +1,21 @@
+{
+  "source_hash": "d8ea6a42b9a19d5cf1a067c226775260936c642d0a8bec5ee0e1f4a3c585c653",
+  "pytest_result": "160 passed in 15.95s",
+  "pytest_log_sha256": "3c3aaeccf86426c2b6669dffe65d93581abafd0ae8080109dd4636ac52d3dc95",
+  "ruff": "All checks passed",
+  "test_file_hashes": {
+    "tests/test_agents_baselines.py": "1d372cd857b1e1531bec8799f255b71b5f432b4ff47169566584592bb52dd23e",
+    "tests/test_agents_core.py": "05e6afbd72860b7457613a82faf0b89d75775e781f54b4ca4d9caea08d406f28",
+    "tests/test_analysis.py": "b7c16d555eda97053c796b5d55db6c30d9e6d6d4b35af882a225e947ef7810e3",
+    "tests/test_analyze_methodology_study.py": "9af9e1e18e55a828d47f9fbdb461e30a06781f8f1aec82f5db5a4879fd246e01",
+    "tests/test_analyze_sensitivity.py": "4c0571addc1a749b27a0b29da64982723f1ead7316b99887eaf293fede5b34b8",
+    "tests/test_analyze_v3_study.py": "c4360b6a7ce3f2d5a84d3eaba94fee526c83b8e862d5b7ab575efa44a0d45214",
+    "tests/test_config_cli.py": "71a8933fa633a471a6f025d1a581b69f91b1e0d5c50ce029ab338ed4eda87325",
+    "tests/test_diagnostics.py": "9f7e8cda7d0420a44b8573421d17c790d6c8dcb55031ed66a8fdf51bac6b9ada",
+    "tests/test_environments.py": "c75a80f7f511db26790cddd08068d9ded6860eb2e3d5afe2db765f6ba1c3e922",
+    "tests/test_review_existing_metrics.py": "913646ad4d42f577880ccbde4e144ae5ddd320a54257f075ecfe5a9d6cf7e148",
+    "tests/test_runner.py": "0eaaf86f84a9e91267b66b8678e097112d0d909b36e90d41f1dff594b507886c",
+    "tests/test_v3_learning.py": "0f410cf90fc586b52e79d4c1e0e524687f8ff29e9a6741e5e6a58f6bbb88baf1",
+    "tests/test_variance_reduction.py": "4e7ef0514bf51f6ad83a4af87e0e57e6ff7e7e7b45185be28d657fb933b40ba2"
+  }
+}

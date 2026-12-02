@@ -52,4 +52,14 @@ The decision token is an increasing integer scoped to the agent instance. One ou
 
 ## Validation evidence
 
-Algorithm suite: 35 tests passed, including the independent PyTorch gradient oracle, a forced-exploration update with disagreeing models, and CTS projected moments and action frequencies checked against direct multivariate Gaussian parameter sampling. A local isolated benchmark of full 15-model NB2 with 94 features and seven actions processed approximately 3,714 rounds/second over 10,000 rounds. This is a small synthetic timing sample, not an experiment result or an end-to-end runtime guarantee. Use the runner's measured pilot profile for scheduling research runs.
+Historical initial algorithm suite: 35 tests passed, including the independent PyTorch gradient oracle, a forced-exploration update with disagreeing models, and CTS projected moments and action frequencies checked against direct multivariate Gaussian parameter sampling. A local isolated benchmark of full 15-model NB2 with 94 features and seven actions processed approximately 3,714 rounds/second over 10,000 rounds. This is a small synthetic timing sample, not an experiment result or an end-to-end runtime guarantee. Use the runner's measured pilot profile for scheduling research runs. The v3 repository suite has 160 passing tests, recorded in `artifacts/v3_test_validation.json`.
+
+## Opt-in learning interventions
+
+The reference defaults remain unchanged. For NeuralBandit2, `importance_weighting` accepts `conditional_behavior` (reference), `marginal_behavior`, `normalized_marginal`, and `none`. Marginal modes compute the exact mixture action propensity before observing reward. Normalization supplies a separate scale `1/K`; the propensity itself stays a valid probability. Unweighted updates use weight one and target the current behavior-weighted supervised surrogate. `selector_feedback` independently chooses sampled-model feedback or shared-action feedback.
+
+`committee.loss` accepts `half_squared_error` and `binary_cross_entropy`; `loss_scale` is explicit. BCE uses the stable output-logit derivative `prediction-reward`. `hidden_bias` and `output_bias` independently override the legacy `bias` flag; setting `bias_initialization: zero` adds no RNG draws and preserves every initial input/output weight. The v3 comparison uses hidden-only biases and BCE scale .25 as local controls. These are distinct scientific interventions, not silent changes to the source reproduction.
+
+Optional `track_update_norms` records per-member applied parameter-step L2 norms without changing parameters or random draws. The runner accumulates means, maxima, and fractions above one across all rounds and restores them exactly from checkpoints. These are parameter-space diagnostics, not function-space norms or an unbiased gradient-variance estimate.
+
+See [the v3 theory audit](v3_theory_audit.md) for conditional-expectation derivations, misspecification limits, sigmoid-loss behavior, the parity restriction, and default-trajectory equivalence tests.

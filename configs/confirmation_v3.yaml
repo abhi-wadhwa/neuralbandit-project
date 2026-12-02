@@ -1,0 +1,96 @@
+schema_version: 1
+experiment: v3_learning_locked_confirmation
+track: pilot
+seeds:
+- 6000
+- 6001
+- 6002
+- 6003
+- 6004
+- 6005
+- 6006
+- 6007
+- 6008
+- 6009
+- 6010
+- 6011
+- 6012
+- 6013
+- 6014
+- 6015
+- 6016
+- 6017
+- 6018
+- 6019
+horizon: 20000
+device: cpu
+threads_per_worker: 1
+environment:
+  name: synthetic
+  family: stationary
+  context_dim: 20
+  num_actions: 7
+  reward: bernoulli_nonlinear
+  irregular_min_dwell: 4000
+  irregular_max_dwell: 7000
+environments:
+- label: synthetic_stationary
+  family: stationary
+- label: synthetic_irregular
+  family: irregular
+agent:
+  name: neuralbandit2
+  action_exploration: 0.05
+  committee:
+    hidden_sizes:
+    - 1
+    - 5
+    - 25
+    - 50
+    - 100
+    learning_rates:
+    - 0.001
+    - 0.010000000000000002
+    - 0.1
+    hidden_bias: false
+    output_bias: false
+    bias_initialization: zero
+    loss: half_squared_error
+    loss_scale: 1.0
+    track_update_norms: true
+  selector:
+    kind: exp3
+    model_exploration: 0.1
+  selector_feedback: selected_model
+logging:
+  interval: 100
+  checkpoint_interval: 5000
+  full_round_trace: false
+  diagnostics: true
+variants:
+- label: linucb
+  overrides:
+    agent:
+      name: linucb
+      alpha: 1.0
+      fit_intercept: true
+- label: normalized_mse
+  overrides:
+    agent:
+      importance_weighting: normalized_marginal
+      committee:
+        loss: half_squared_error
+        loss_scale: 1.0
+        hidden_bias: false
+- label: unweighted_mse
+  overrides:
+    agent:
+      importance_weighting: none
+      committee:
+        loss: half_squared_error
+        loss_scale: 1.0
+        hidden_bias: false
+- label: v2_marginal
+  overrides:
+    agent:
+      importance_weighting: marginal_behavior

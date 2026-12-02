@@ -1,6 +1,6 @@
 # NeuralBandit with Forgetting: architecture and implementation brief
 
-**Status:** implementation specification, not an implemented or tested repository. The commands below are the interfaces the assignee must deliver.
+**Status:** historical implementation brief for the first version. The repository is implemented and tested; this document preserves the original forgetting hypothesis and assignment boundaries. Follow [the README](README.md), [v2 results](docs/methodology_v2_results.md), and [v3 investigation](docs/v3_results.md) for current behavior and executed evidence. The full source-paper reproduction and manuscript remain outstanding.
 
 **Project owner:** Abhi Wadhwa
 **Deliverables:** reproducible Python project, experiment artifacts, and evidence for a 6–8-page ACM Web Conference course paper.

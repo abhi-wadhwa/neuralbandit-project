@@ -9,7 +9,7 @@ from datetime import UTC, datetime
 from pathlib import Path
 
 import yaml
-from analyze_v3_study import final_methods, final_pairs
+from analyze_v3_study import final_methods, final_pairs, scientific_config_hash
 
 from neuralbandit.analysis.aggregate import sha256
 from neuralbandit.config import canonical_hash, resolve_configs
@@ -36,6 +36,10 @@ def freeze(selection_path: Path):
     for item in selection["selection_input_files"]:
         if sha256(Path(item["path"])) != item["sha256"]:
             raise ValueError("Development evidence changed after selection")
+    for summary in (ROOT / "runs").rglob("summary.json"):
+        prior = json.loads(summary.read_text(encoding="utf-8"))
+        if 6000 <= prior.get("seed", -1) < 6020:
+            raise ValueError(f"Confirmation seed already exposed in this project: {summary}")
     dev_plan = json.loads((ROOT / "artifacts/v3_development_plan.json").read_text())
     config = yaml.safe_load((ROOT / "configs/development_v3.yaml").read_text())
     if canonical_hash(resolve_configs(ROOT / "configs/development_v3.yaml")) != selection[
@@ -62,6 +66,9 @@ def freeze(selection_path: Path):
         label = item["agent"]["label"]
         if canonical_hash(item["agent"]) != selection["agent_config_hashes"][label]:
             raise ValueError("Confirmation intervention differs from selected development cell")
+        environment = item["environment"]["label"]
+        if scientific_config_hash(item) != selection["scientific_config_hashes"][environment]:
+            raise ValueError("Confirmation environment/horizon/logging differs from development")
     secondary = 2 * len(pairs) - 1
     text = f"""# Locked version-3 confirmation
 

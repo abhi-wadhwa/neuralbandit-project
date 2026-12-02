@@ -6,6 +6,8 @@ This follow-up separates feedback weighting, finite-budget fitting, architecture
 
 Three independent reviews covered algorithm theory and gradients, environment/feedback controls, and metrics/statistical inference. The reviewers then cross-checked the experiment and analyzer. The core implementation preserves default trajectories exactly while adding opt-in normalized IPS, unweighted selected-action regression, scaled binary cross entropy, matched zero-initialized hidden biases, and actual parameter-step diagnostics.
 
+Replay regret values below are expected greedy-policy regret per held-out context, not cumulative online regret.
+
 | Finding | Evidence | Interpretation limit |
 |---|---|---|
 | A fitting gap remains with identical feedback | In the locked log, the fixed width-25/.01 neural model has greedy regret .12565 versus .03455 for ridge under uniform logging; .13092 versus .04353 under biased logging | This is a fixed model/budget on stationary development worlds, not an online superiority theorem |
