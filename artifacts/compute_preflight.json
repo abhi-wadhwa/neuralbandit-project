@@ -1,0 +1,62 @@
+{
+  "tune": {
+    "runs": 204,
+    "total_rounds": 20400000,
+    "requested_workers": 2,
+    "recommended_worker_cap": 4,
+    "estimated_serial_hours": 0.9955663118709114,
+    "ideal_parallel_hours": 0.4977831559354557,
+    "estimated_checkpoint_disk_gib": 1.3000774383544922,
+    "unprofiled_agents": [],
+    "notes": [
+      "Runtime is an estimate; context dimensions, method, I/O and contention change throughput.",
+      "Unprofiled agents use the slowest available measured rate; this is not a benchmark.",
+      "Checkpoint/disk estimate excludes datasets and optional full traces."
+    ]
+  },
+  "evaluation": {
+    "runs": 480,
+    "total_rounds": 96000000,
+    "requested_workers": 2,
+    "recommended_worker_cap": 4,
+    "estimated_serial_hours": 5.077483816712368,
+    "ideal_parallel_hours": 2.538741908356184,
+    "estimated_checkpoint_disk_gib": 3.774261474609375,
+    "unprofiled_agents": [],
+    "notes": [
+      "Runtime is an estimate; context dimensions, method, I/O and contention change throughput.",
+      "Unprofiled agents use the slowest available measured rate; this is not a benchmark.",
+      "Checkpoint/disk estimate excludes datasets and optional full traces."
+    ]
+  },
+  "ablations": {
+    "runs": 160,
+    "total_rounds": 32000000,
+    "requested_workers": 2,
+    "recommended_worker_cap": 4,
+    "estimated_serial_hours": 2.1411158876179486,
+    "ideal_parallel_hours": 1.0705579438089743,
+    "estimated_checkpoint_disk_gib": 1.258087158203125,
+    "unprofiled_agents": [],
+    "notes": [
+      "Runtime is an estimate; context dimensions, method, I/O and contention change throughput.",
+      "Unprofiled agents use the slowest available measured rate; this is not a benchmark.",
+      "Checkpoint/disk estimate excludes datasets and optional full traces."
+    ]
+  },
+  "reference": {
+    "runs": 100,
+    "total_rounds": 250000000,
+    "requested_workers": 2,
+    "recommended_worker_cap": 4,
+    "estimated_serial_hours": 9.549128992285185,
+    "ideal_parallel_hours": 4.774564496142593,
+    "estimated_checkpoint_disk_gib": 4.213571548461914,
+    "unprofiled_agents": [],
+    "notes": [
+      "Runtime is an estimate; context dimensions, method, I/O and contention change throughput.",
+      "Unprofiled agents use the slowest available measured rate; this is not a benchmark.",
+      "Checkpoint/disk estimate excludes datasets and optional full traces."
+    ]
+  }
+}

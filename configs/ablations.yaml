@@ -1,0 +1,112 @@
+schema_version: 1
+experiment: ablations
+track: extension
+seeds:
+- 100
+- 101
+- 102
+- 103
+- 104
+- 105
+- 106
+- 107
+- 108
+- 109
+horizon: 200000
+device: cpu
+threads_per_worker: 1
+environment:
+  name: synthetic
+  family: abrupt
+  context_dim: 20
+  num_actions: 7
+  reward: bernoulli_nonlinear
+  drift_interval: 40000
+  irregular_min_dwell: 20000
+  irregular_max_dwell: 60000
+  gradual_width: 10000
+agent:
+  name: neuralbandit2
+  action_exploration: 0.005
+  committee:
+    hidden_sizes:
+    - 1
+    - 5
+    - 25
+    - 50
+    - 100
+    learning_rates:
+    - 0.01
+    - 0.1
+    - 1.0
+  selector:
+    kind: exp3
+    model_exploration: 0.1
+logging:
+  interval: 1000
+  checkpoint_interval: 50000
+  full_round_trace: false
+  diagnostics: true
+environments:
+- label: synthetic_stationary
+  family: stationary
+  change_rounds: null
+- label: synthetic_irregular
+  family: irregular
+  change_rounds: null
+variants:
+- label: nb2_original
+  overrides:
+    agent: {}
+- label: nb2_discounted
+  overrides:
+    agent:
+      selector:
+        kind: discounted_exp3
+        half_life_rounds: 1000
+  selection_key: nb2_discounted
+- label: nb2_h250
+  overrides:
+    agent:
+      selector:
+        kind: discounted_exp3
+        half_life_rounds: 250
+- label: nb2_h1000
+  overrides:
+    agent:
+      selector:
+        kind: discounted_exp3
+        half_life_rounds: 1000
+- label: nb2_h5000
+  overrides:
+    agent:
+      selector:
+        kind: discounted_exp3
+        half_life_rounds: 5000
+- label: nb2_h20000
+  overrides:
+    agent:
+      selector:
+        kind: discounted_exp3
+        half_life_rounds: 20000
+- label: nb2_small_original
+  overrides:
+    agent:
+      committee:
+        hidden_sizes:
+        - 5
+        - 25
+        learning_rates:
+        - 0.1
+- label: nb2_small_discounted
+  overrides:
+    agent:
+      committee:
+        hidden_sizes:
+        - 5
+        - 25
+        learning_rates:
+        - 0.1
+      selector:
+        kind: discounted_exp3
+        half_life_rounds: 1000

@@ -1,0 +1,60 @@
+schema_version: 1
+experiment: baseline_profile
+track: pilot
+seeds:
+- 30
+horizon: 1000
+device: cpu
+threads_per_worker: 1
+environment:
+  name: covtype
+  family: stationary
+  data_dir: data/covtype
+agent:
+  name: neuralbandit2
+  action_exploration: 0.005
+  committee:
+    hidden_sizes:
+    - 1
+    - 5
+    - 25
+    - 50
+    - 100
+    learning_rates:
+    - 0.01
+    - 0.1
+    - 1.0
+  selector:
+    kind: exp3
+    model_exploration: 0.1
+logging:
+  interval: 100
+  checkpoint_interval: 1000
+  full_round_trace: false
+  diagnostics: true
+variants:
+- label: linucb
+  overrides:
+    agent:
+      name: linucb
+      fit_intercept: true
+- label: discounted_linucb
+  overrides:
+    agent:
+      name: discounted_linucb
+      fit_intercept: true
+- label: linear_cts
+  overrides:
+    agent:
+      name: linear_cts
+      fit_intercept: true
+- label: banditron
+  overrides:
+    agent:
+      name: banditron
+      fit_intercept: true
+- label: neuralbandit3
+  overrides:
+    agent:
+      name: neuralbandit3
+      fit_intercept: true

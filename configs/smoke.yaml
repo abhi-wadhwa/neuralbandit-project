@@ -1,0 +1,42 @@
+schema_version: 1
+experiment: smoke
+track: smoke
+seeds:
+- 0
+- 1
+horizon: 1000
+device: cpu
+threads_per_worker: 1
+environment:
+  name: synthetic
+  family: stationary
+  context_dim: 8
+  num_actions: 3
+  reward: bernoulli_linear
+agent:
+  name: neuralbandit2
+  action_exploration: 0.005
+  committee:
+    hidden_sizes:
+    - 2
+    - 4
+    learning_rates:
+    - 0.1
+  selector:
+    kind: exp3
+    model_exploration: 0.1
+logging:
+  interval: 100
+  checkpoint_interval: 500
+  full_round_trace: true
+  diagnostics: true
+variants:
+- label: nb2_original
+  overrides:
+    agent: {}
+- label: nb2_discounted
+  overrides:
+    agent:
+      selector:
+        kind: discounted_exp3
+        half_life_rounds: 1000

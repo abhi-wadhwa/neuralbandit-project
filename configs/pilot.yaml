@@ -1,0 +1,63 @@
+schema_version: 1
+experiment: pilot
+track: pilot
+seeds:
+- 10
+- 11
+- 12
+horizon: 20000
+device: cpu
+threads_per_worker: 1
+environment:
+  name: synthetic
+  family: abrupt
+  context_dim: 20
+  num_actions: 7
+  reward: bernoulli_nonlinear
+  change_rounds:
+  - 5000
+  - 10000
+  - 15000
+agent:
+  name: neuralbandit2
+  action_exploration: 0.005
+  committee:
+    hidden_sizes:
+    - 1
+    - 5
+    - 25
+    - 50
+    - 100
+    learning_rates:
+    - 0.01
+    - 0.1
+    - 1.0
+  selector:
+    kind: exp3
+    model_exploration: 0.1
+logging:
+  interval: 1000
+  checkpoint_interval: 5000
+  full_round_trace: false
+  diagnostics: true
+variants:
+- label: nb2_original
+  overrides:
+    agent: {}
+- label: nb2_discounted
+  overrides:
+    agent:
+      selector:
+        kind: discounted_exp3
+        half_life_rounds: 1000
+- label: nb2_reset
+  overrides:
+    agent:
+      selector:
+        kind: reset_exp3
+        reset_interval: 5000
+- label: nb2_uniform
+  overrides:
+    agent:
+      selector:
+        kind: uniform

@@ -1,0 +1,122 @@
+schema_version: 1
+experiment: evaluation
+track: extension
+seeds:
+- 100
+- 101
+- 102
+- 103
+- 104
+- 105
+- 106
+- 107
+- 108
+- 109
+horizon: 200000
+device: cpu
+threads_per_worker: 1
+environment:
+  name: synthetic
+  family: abrupt
+  context_dim: 20
+  num_actions: 7
+  reward: bernoulli_nonlinear
+  drift_interval: 40000
+  irregular_min_dwell: 20000
+  irregular_max_dwell: 60000
+  gradual_width: 10000
+agent:
+  name: neuralbandit2
+  action_exploration: 0.005
+  committee:
+    hidden_sizes:
+    - 1
+    - 5
+    - 25
+    - 50
+    - 100
+    learning_rates:
+    - 0.01
+    - 0.1
+    - 1.0
+  selector:
+    kind: exp3
+    model_exploration: 0.1
+logging:
+  interval: 1000
+  checkpoint_interval: 50000
+  full_round_trace: false
+  diagnostics: true
+environments:
+- label: synthetic_stationary
+  family: stationary
+  change_rounds: null
+- label: synthetic_abrupt
+  family: abrupt
+  change_rounds: null
+- label: synthetic_gradual
+  family: gradual
+  change_rounds: null
+- label: synthetic_irregular
+  family: irregular
+  change_rounds: null
+- name: covtype
+  label: covtype_stationary
+  family: stationary
+  data_dir: data/covtype
+  change_rounds: null
+- name: covtype
+  label: covtype_abrupt
+  family: abrupt
+  data_dir: data/covtype
+  change_rounds: null
+  drift_interval: 50000
+variants:
+- label: nb2_original
+  overrides:
+    agent: {}
+- label: nb2_discounted
+  overrides:
+    agent:
+      selector:
+        kind: discounted_exp3
+        half_life_rounds: 1000
+  selection_key: nb2_discounted
+- label: nb2_reset
+  overrides:
+    agent:
+      selector:
+        kind: reset_exp3
+        reset_interval: 5000
+  selection_key: nb2_reset
+- label: nb2_uniform
+  overrides:
+    agent:
+      selector:
+        kind: uniform
+- label: fixed_nb1
+  overrides:
+    agent:
+      name: neuralbandit1
+      committee:
+        hidden_sizes:
+        - 25
+        learning_rates:
+        - 0.1
+  selection_key: fixed_nb1
+- label: linucb
+  overrides:
+    agent:
+      name: linucb
+      fit_intercept: true
+  selection_key: linucb
+- label: d_linucb
+  overrides:
+    agent:
+      name: discounted_linucb
+      fit_intercept: true
+  selection_key: d_linucb
+- label: nb3
+  overrides:
+    agent:
+      name: neuralbandit3

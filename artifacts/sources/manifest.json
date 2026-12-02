@@ -1,0 +1,12 @@
+{
+  "paper_url": "https://arxiv.org/pdf/1409.8191",
+  "arxiv_id": "1409.8191",
+  "version_stamp": "v1, 29 September 2014 (printed on PDF)",
+  "sha256": "a24dba32c9b328aa0c97acc815f4447ac5a2b58d75328a61abe32f7af3ac1413",
+  "bytes": 302023,
+  "pages": 8,
+  "figure1_page_one_based": 7,
+  "horizon_rounds": 2500000,
+  "horizon_evidence": "Last labeled tick is 2250000; plotted endpoint is one further 250000 interval. Inferred visually, not explicit in prose.",
+  "render_sha256": "215000f2c82944cf057935806a9979d7f7b7bbcea62579c78067303c31ac10d9"
+}

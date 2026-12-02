@@ -1,0 +1,184 @@
+schema_version: 1
+experiment: tuning
+track: tuning
+seeds:
+- 10
+- 11
+- 12
+horizon: 100000
+device: cpu
+threads_per_worker: 1
+environment:
+  name: synthetic
+  family: abrupt
+  context_dim: 20
+  num_actions: 7
+  reward: bernoulli_nonlinear
+  drift_interval: 20000
+  irregular_min_dwell: 10000
+  irregular_max_dwell: 30000
+  gradual_width: 5000
+agent:
+  name: neuralbandit2
+  action_exploration: 0.005
+  committee:
+    hidden_sizes:
+    - 1
+    - 5
+    - 25
+    - 50
+    - 100
+    learning_rates:
+    - 0.01
+    - 0.1
+    - 1.0
+  selector:
+    kind: exp3
+    model_exploration: 0.1
+logging:
+  interval: 1000
+  checkpoint_interval: 25000
+  full_round_trace: false
+  diagnostics: true
+environments:
+- label: synthetic_stationary
+  family: stationary
+  change_rounds: null
+- label: synthetic_abrupt
+  family: abrupt
+  change_rounds: null
+- label: synthetic_gradual
+  family: gradual
+  change_rounds: null
+- label: synthetic_irregular
+  family: irregular
+  change_rounds: null
+variants:
+- label: discount_none
+  overrides:
+    agent: {}
+  tuning_group: nb2_discounted
+- label: discount_h250
+  overrides:
+    agent:
+      selector:
+        kind: discounted_exp3
+        half_life_rounds: 250
+  tuning_group: nb2_discounted
+- label: discount_h1000
+  overrides:
+    agent:
+      selector:
+        kind: discounted_exp3
+        half_life_rounds: 1000
+  tuning_group: nb2_discounted
+- label: discount_h5000
+  overrides:
+    agent:
+      selector:
+        kind: discounted_exp3
+        half_life_rounds: 5000
+  tuning_group: nb2_discounted
+- label: discount_h20000
+  overrides:
+    agent:
+      selector:
+        kind: discounted_exp3
+        half_life_rounds: 20000
+  tuning_group: nb2_discounted
+- label: reset_r1000
+  overrides:
+    agent:
+      selector:
+        kind: reset_exp3
+        reset_interval: 1000
+  tuning_group: nb2_reset
+- label: reset_r5000
+  overrides:
+    agent:
+      selector:
+        kind: reset_exp3
+        reset_interval: 5000
+  tuning_group: nb2_reset
+- label: reset_r20000
+  overrides:
+    agent:
+      selector:
+        kind: reset_exp3
+        reset_interval: 20000
+  tuning_group: nb2_reset
+- label: fixed_w5
+  overrides:
+    agent:
+      name: neuralbandit1
+      committee:
+        hidden_sizes:
+        - 5
+        learning_rates:
+        - 0.1
+  tuning_group: fixed_nb1
+- label: fixed_w25
+  overrides:
+    agent:
+      name: neuralbandit1
+      committee:
+        hidden_sizes:
+        - 25
+        learning_rates:
+        - 0.1
+  tuning_group: fixed_nb1
+- label: fixed_w100
+  overrides:
+    agent:
+      name: neuralbandit1
+      committee:
+        hidden_sizes:
+        - 100
+        learning_rates:
+        - 0.1
+  tuning_group: fixed_nb1
+- label: linucb_a0.1
+  overrides:
+    agent:
+      name: linucb
+      alpha: 0.1
+      fit_intercept: true
+  tuning_group: linucb
+- label: linucb_a1.0
+  overrides:
+    agent:
+      name: linucb
+      alpha: 1.0
+      fit_intercept: true
+  tuning_group: linucb
+- label: linucb_a2.0
+  overrides:
+    agent:
+      name: linucb
+      alpha: 2.0
+      fit_intercept: true
+  tuning_group: linucb
+- label: dlin_d0.99
+  overrides:
+    agent:
+      name: discounted_linucb
+      alpha: 1.0
+      discount: 0.99
+      fit_intercept: true
+  tuning_group: d_linucb
+- label: dlin_d0.999
+  overrides:
+    agent:
+      name: discounted_linucb
+      alpha: 1.0
+      discount: 0.999
+      fit_intercept: true
+  tuning_group: d_linucb
+- label: dlin_d0.9999
+  overrides:
+    agent:
+      name: discounted_linucb
+      alpha: 1.0
+      discount: 0.9999
+      fit_intercept: true
+  tuning_group: d_linucb

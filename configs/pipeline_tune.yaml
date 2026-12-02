@@ -1,0 +1,68 @@
+schema_version: 1
+experiment: pipeline_tuning_only
+track: tuning
+seeds:
+- 10
+- 11
+- 12
+horizon: 5000
+device: cpu
+threads_per_worker: 1
+environment:
+  name: synthetic
+  family: abrupt
+  context_dim: 20
+  num_actions: 7
+  reward: bernoulli_nonlinear
+  drift_interval: 1000
+  irregular_min_dwell: 750
+  irregular_max_dwell: 1500
+  gradual_width: 300
+agent:
+  name: neuralbandit2
+  action_exploration: 0.005
+  committee:
+    hidden_sizes:
+    - 1
+    - 5
+    - 25
+    - 50
+    - 100
+    learning_rates:
+    - 0.01
+    - 0.1
+    - 1.0
+  selector:
+    kind: exp3
+    model_exploration: 0.1
+logging:
+  interval: 1000
+  checkpoint_interval: 5000
+  full_round_trace: false
+  diagnostics: true
+environments:
+- label: synthetic_stationary
+  family: stationary
+  change_rounds: null
+- label: synthetic_abrupt
+  family: abrupt
+  change_rounds: null
+variants:
+- label: discount_none
+  overrides:
+    agent: {}
+  tuning_group: nb2_discounted
+- label: discount_h250
+  overrides:
+    agent:
+      selector:
+        kind: discounted_exp3
+        half_life_rounds: 250
+  tuning_group: nb2_discounted
+- label: discount_h1000
+  overrides:
+    agent:
+      selector:
+        kind: discounted_exp3
+        half_life_rounds: 1000
+  tuning_group: nb2_discounted

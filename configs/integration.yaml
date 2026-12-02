@@ -1,0 +1,82 @@
+schema_version: 1
+experiment: integration
+track: smoke
+seeds:
+- 4
+- 5
+horizon: 2000
+device: cpu
+threads_per_worker: 1
+environment:
+  name: synthetic
+  family: stationary
+  context_dim: 8
+  num_actions: 3
+  reward: bernoulli_linear
+agent:
+  name: neuralbandit2
+  action_exploration: 0.005
+  committee:
+    hidden_sizes:
+    - 2
+    - 4
+    learning_rates:
+    - 0.1
+  selector:
+    kind: exp3
+    model_exploration: 0.1
+logging:
+  interval: 100
+  checkpoint_interval: 500
+  full_round_trace: true
+  diagnostics: true
+variants:
+- label: nb2_original
+  overrides:
+    agent: {}
+- label: nb2_discounted
+  overrides:
+    agent:
+      selector:
+        kind: discounted_exp3
+        half_life_rounds: 1000
+- label: nb2_reset
+  overrides:
+    agent:
+      selector:
+        kind: reset_exp3
+        reset_interval: 5000
+- label: nb2_uniform
+  overrides:
+    agent:
+      selector:
+        kind: uniform
+- label: linucb
+  overrides:
+    agent:
+      name: linucb
+- label: discounted_linucb
+  overrides:
+    agent:
+      name: discounted_linucb
+- label: linear_cts
+  overrides:
+    agent:
+      name: linear_cts
+- label: banditron
+  overrides:
+    agent:
+      name: banditron
+- label: neuralbandit3
+  overrides:
+    agent:
+      name: neuralbandit3
+- label: fixed_nb1
+  overrides:
+    agent:
+      name: neuralbandit1
+      committee:
+        hidden_sizes:
+        - 5
+        learning_rates:
+        - 0.1

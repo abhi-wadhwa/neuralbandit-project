@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+/data/
+/runs/
+/dist/
+/build/
+*.tmp
+artifacts/sources/*.pdf
+artifacts/sources/*.png
+artifacts/sources/*.zip
+artifacts/smoke_review*/
