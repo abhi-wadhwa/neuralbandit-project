@@ -206,6 +206,15 @@ def execute_run(
     network_ips_sum = network_ips_squared_sum = 0.0
     network_ips_max = 0.0
     large_network_ips_count = 0
+    update_norm_state = None
+    if config["agent"]["committee"].get("track_update_norms") and hasattr(agent, "committee"):
+        size = agent.committee.num_models
+        update_norm_state = {
+            "sum": np.zeros(size),
+            "maximum": np.zeros(size),
+            "above_one": np.zeros(size, dtype=np.int64),
+            "count": 0,
+        }
     process = psutil.Process()
     peak_rss = process.memory_info().rss
     base = {
@@ -250,6 +259,7 @@ def execute_run(
         network_ips_squared_sum = checkpoint["network_ips_squared_sum"]
         network_ips_max = checkpoint["network_ips_max"]
         large_network_ips_count = checkpoint["large_network_ips_count"]
+        update_norm_state = checkpoint.get("update_norm_state")
     manifest = {
         **base,
         **identity,
@@ -301,6 +311,7 @@ def execute_run(
                 "network_ips_squared_sum": network_ips_squared_sum,
                 "network_ips_max": network_ips_max,
                 "large_network_ips_count": large_network_ips_count,
+                "update_norm_state": update_norm_state,
             },
         )
         _write_csv(directory / "metrics.csv", metrics)
@@ -357,15 +368,22 @@ def execute_run(
                     "network_update_propensity", decision.action_propensity
                 )
                 marginal_action_propensity = pending.get("marginal_action_propensity")
+                network_update_scale = pending.get("network_update_scale", 1.0)
                 # The only feedback crossing the learner boundary is the selected action's scalar reward.
                 agent.observe(decision.token, reward)
+                if update_norm_state is not None:
+                    norms = np.asarray(agent.committee.last_update_norms)
+                    update_norm_state["sum"] += norms
+                    update_norm_state["maximum"] = np.maximum(update_norm_state["maximum"], norms)
+                    update_norm_state["above_one"] += norms > 1
+                    update_norm_state["count"] += 1
                 rewards[t], regrets[t] = reward, max(0.0, regret)
                 cumulative_reward += reward
                 cumulative_regret += max(0.0, regret)
                 expected_action_totals += item.expected_rewards
                 dynamic_oracle_total += float(np.max(item.expected_rewards))
                 if config["agent"]["name"].startswith("neuralbandit"):
-                    inverse = 1 / network_update_propensity
+                    inverse = network_update_scale / network_update_propensity
                     network_ips_sum += inverse
                     network_ips_squared_sum += inverse * inverse
                     network_ips_max = max(network_ips_max, inverse)
@@ -382,6 +400,7 @@ def execute_run(
                             "action_propensity": decision.action_propensity,
                             "model_propensity": decision.model_propensity,
                             "network_update_propensity": network_update_propensity,
+                            "network_update_scale": network_update_scale,
                             "marginal_action_propensity": marginal_action_propensity,
                         }
                     )
@@ -423,6 +442,16 @@ def execute_run(
             "best_fixed_action_expected_reward": float(expected_action_totals.max()),
             "uniform_policy_expected_reward": float(expected_action_totals.mean()),
             "expected_action_totals": expected_action_totals.tolist(),
+            "network_step_diagnostics": {
+                "mean_l2_per_model": (update_norm_state["sum"] / max(1, completed)).tolist(),
+                "max_l2_per_model": update_norm_state["maximum"].tolist(),
+                "fraction_l2_above_one_per_model": (
+                    update_norm_state["above_one"] / max(1, completed)
+                ).tolist(),
+                "interpretation": "actual selected-action parameter-step Euclidean norms, not function-space changes",
+            }
+            if update_norm_state is not None
+            else None,
             "network_ips_diagnostics": {
                 "sum": network_ips_sum,
                 "sum_squares": network_ips_squared_sum,

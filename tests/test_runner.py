@@ -192,3 +192,26 @@ def test_installed_package_identity_tracks_code_and_dependencies(tmp_path, monke
     assert first["code_hash"] != second["code_hash"]
     distributions[0].version = "2.1"
     assert second["code_hash"] != runner.code_identity()["code_hash"]
+
+
+def test_v3_normalized_bce_step_metrics_resume_exactly(tmp_path):
+    config = small_config()
+    config["agent"]["importance_weighting"] = "normalized_marginal"
+    config["agent"]["committee"].update(
+        hidden_bias=True,
+        output_bias=False,
+        bias_initialization="zero",
+        loss="binary_cross_entropy",
+        loss_scale=0.25,
+        track_update_norms=True,
+    )
+    full = execute_run(config, tmp_path / "full")
+    execute_run(config, tmp_path / "resume", stop_after=55)
+    resumed = execute_run(config, tmp_path / "resume", resume=True)
+    assert full["network_ips_diagnostics"] == resumed["network_ips_diagnostics"]
+    assert full["network_step_diagnostics"] == resumed["network_step_diagnostics"]
+    trace = pd.read_csv(tmp_path / "full" / full["run_id"] / "trace.csv")
+    np.testing.assert_allclose(trace.network_update_scale, 1 / 3)
+    weights = trace.network_update_scale / trace.network_update_propensity
+    assert full["network_ips_diagnostics"]["sum"] == pytest.approx(weights.sum())
+    assert full["network_step_diagnostics"]["max_l2_per_model"]

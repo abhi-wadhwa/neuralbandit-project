@@ -21,16 +21,26 @@ class NeuralBanditAgent(TokenAgent):
             raise ValueError("action exploration must be in (0,1]")
         self.importance_weighting = config.get("importance_weighting", "conditional_behavior")
         self.selector_feedback = config.get("selector_feedback", "selected_model")
-        if self.importance_weighting not in {"conditional_behavior", "marginal_behavior"}:
+        if self.importance_weighting not in {
+            "conditional_behavior",
+            "marginal_behavior",
+            "normalized_marginal",
+            "none",
+        }:
             raise ValueError("unknown neural importance weighting")
         if self.selector_feedback not in {"selected_model", "shared_action"}:
             raise ValueError("unknown selector feedback")
         self.uses_expert_policies = (
-            self.importance_weighting == "marginal_behavior"
+            self.importance_weighting in {"marginal_behavior", "normalized_marginal"}
             or self.selector_feedback == "shared_action"
         )
-        if self.uses_expert_policies and self.name != "neuralbandit2":
+        if (
+            self.uses_expert_policies or self.importance_weighting == "none"
+        ) and self.name != "neuralbandit2":
             raise ValueError("marginal weighting and shared-action feedback require NeuralBandit2")
+        self.network_update_scale = (
+            1.0 / num_actions if self.importance_weighting == "normalized_marginal" else 1.0
+        )
         if config.get("network_backend", "numpy") != "numpy":
             raise ValueError("only verified numpy analytic-gradient backend is implemented")
         committee_config = copy.deepcopy(config.get("committee", {}))
@@ -50,8 +60,21 @@ class NeuralBanditAgent(TokenAgent):
             "network_backend": "numpy analytic gradients, independently checked with PyTorch autograd",
             "parameter_dtype": "float64",
             "action_propensity_kind": "conditional on sampled model (or model vector for NB3)",
-            "importance_weighting": "same actual behavior propensity for every played-action network",
+            "importance_weighting": self.importance_weighting,
             "network_update_propensity": self.importance_weighting,
+            "network_update_scale": self.network_update_scale,
+            "network_loss": self.committee.loss,
+            "network_loss_scale": self.committee.loss_scale,
+            "hidden_bias": self.committee.hidden_bias,
+            "output_bias": self.committee.output_bias,
+            "bias_initialization": self.committee.bias_initialization,
+            "regression_target": "behavior-weighted selected-action risk; not uniform full-action risk"
+            if self.importance_weighting == "none"
+            else (
+                "uniform-action average loss"
+                if self.importance_weighting == "normalized_marginal"
+                else "full-action summed loss"
+            ),
             "selector_feedback": self.selector_feedback,
             "extension_source": "https://cseweb.ucsd.edu/~yfreund/papers/bandits.pdf"
             if self.uses_expert_policies
@@ -60,8 +83,11 @@ class NeuralBanditAgent(TokenAgent):
             if self.uses_expert_policies
             else None,
             "source_choices": [
-                "half-squared error scaling",
-                "bias=" + str(self.committee.bias),
+                self.committee.loss + " scaled by " + str(self.committee.loss_scale),
+                "hidden_bias="
+                + str(self.committee.hidden_bias)
+                + "; output_bias="
+                + str(self.committee.output_bias),
                 "smallest-index argmax ties",
             ],
             "nb3_feedback_interpretation": (
@@ -103,11 +129,15 @@ class NeuralBanditAgent(TokenAgent):
             policies = np.full(predictions.shape, self.epsilon / self.num_actions)
             policies[np.arange(self.committee.num_models), greedy_actions] += 1 - self.epsilon
             mixture = q @ policies
+            if self.epsilon == 1.0:
+                # All experts agree exactly; avoid dot-product roundoff in the
+                # normalized-IPS/unweighted equivalence at uniform logging.
+                mixture = policies[0].copy()
             action = int(self.action_rng.choice(self.num_actions, p=policies[model]))
             update_propensity = (
                 mixture[action]
-                if self.importance_weighting == "marginal_behavior"
-                else policies[model, action]
+                if self.importance_weighting in {"marginal_behavior", "normalized_marginal"}
+                else (1.0 if self.importance_weighting == "none" else policies[model, action])
             )
             return self._issue(
                 x,
@@ -116,6 +146,7 @@ class NeuralBanditAgent(TokenAgent):
                 model,
                 q[model],
                 network_update_propensity=float(update_propensity),
+                network_update_scale=self.network_update_scale,
                 marginal_action_propensity=float(mixture[action]),
                 expert_action_probabilities=policies[:, action].copy(),
             )
@@ -124,6 +155,16 @@ class NeuralBanditAgent(TokenAgent):
         p = np.full(self.num_actions, self.epsilon / self.num_actions)
         p[greedy] += 1 - self.epsilon
         action = int(self.action_rng.choice(self.num_actions, p=p))
+        if self.importance_weighting == "none":
+            return self._issue(
+                x,
+                action,
+                p[action],
+                model,
+                q[model],
+                network_update_propensity=1.0,
+                network_update_scale=1.0,
+            )
         return self._issue(x, action, p[action], model, q[model])
 
     def observe(self, token: int, reward: float) -> None:
@@ -134,6 +175,7 @@ class NeuralBanditAgent(TokenAgent):
             decision.action,
             float(reward),
             cache.get("network_update_propensity", decision.action_propensity),
+            gradient_scale=cache.get("network_update_scale", 1.0),
         )
         if self.name == "neuralbandit3":
             # Literal Algorithm 3 reading: each action-specific selector receives

@@ -21,7 +21,12 @@ class CommitteeConfig(StrictModel):
     learning_rates: list[float] = [0.01, 0.1, 1.0]
     activation: Literal["sigmoid"] = "sigmoid"
     bias: bool = False
-    loss: Literal["half_squared_error"] = "half_squared_error"
+    hidden_bias: bool | None = None
+    output_bias: bool | None = None
+    bias_initialization: Literal["legacy_random", "zero"] = "legacy_random"
+    loss: Literal["half_squared_error", "binary_cross_entropy"] = "half_squared_error"
+    loss_scale: float = Field(default=1.0, gt=0)
+    track_update_norms: bool = False
     optimizer: Literal["sgd"] = "sgd"
 
     @model_validator(mode="after")
@@ -78,9 +83,9 @@ class AgentConfig(StrictModel):
     action_exploration: float = Field(default=0.005, gt=0, le=1)
     committee: CommitteeConfig = Field(default_factory=CommitteeConfig)
     selector: SelectorConfig = Field(default_factory=SelectorConfig)
-    importance_weighting: Literal["conditional_behavior", "marginal_behavior"] = (
-        "conditional_behavior"
-    )
+    importance_weighting: Literal[
+        "conditional_behavior", "marginal_behavior", "normalized_marginal", "none"
+    ] = "conditional_behavior"
     selector_feedback: Literal["selected_model", "shared_action"] = "selected_model"
     alpha: float = Field(default=1.0, ge=0)
     regularization: float = Field(default=1.0, gt=0)

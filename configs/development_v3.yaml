@@ -1,0 +1,134 @@
+schema_version: 1
+experiment: v3_learning_development
+track: pilot
+seeds:
+- 5000
+- 5001
+- 5002
+- 5003
+- 5004
+- 5005
+- 5006
+- 5007
+- 5008
+- 5009
+horizon: 20000
+device: cpu
+threads_per_worker: 1
+environment:
+  name: synthetic
+  family: stationary
+  context_dim: 20
+  num_actions: 7
+  reward: bernoulli_nonlinear
+  irregular_min_dwell: 4000
+  irregular_max_dwell: 7000
+environments:
+- label: synthetic_stationary
+  family: stationary
+- label: synthetic_irregular
+  family: irregular
+agent:
+  name: neuralbandit2
+  action_exploration: 0.05
+  committee:
+    hidden_sizes:
+    - 1
+    - 5
+    - 25
+    - 50
+    - 100
+    learning_rates:
+    - 0.001
+    - 0.010000000000000002
+    - 0.1
+    hidden_bias: false
+    output_bias: false
+    bias_initialization: zero
+    loss: half_squared_error
+    loss_scale: 1.0
+    track_update_norms: true
+  selector:
+    kind: exp3
+    model_exploration: 0.1
+  selector_feedback: selected_model
+logging:
+  interval: 100
+  checkpoint_interval: 5000
+  full_round_trace: false
+  diagnostics: true
+variants:
+- label: v2_marginal
+  overrides:
+    agent:
+      importance_weighting: marginal_behavior
+- label: normalized_mse
+  overrides:
+    agent:
+      importance_weighting: normalized_marginal
+      committee:
+        loss: half_squared_error
+        loss_scale: 1.0
+        hidden_bias: false
+- label: normalized_mse_hidden
+  overrides:
+    agent:
+      importance_weighting: normalized_marginal
+      committee:
+        loss: half_squared_error
+        loss_scale: 1.0
+        hidden_bias: true
+- label: normalized_bce
+  overrides:
+    agent:
+      importance_weighting: normalized_marginal
+      committee:
+        loss: binary_cross_entropy
+        loss_scale: 0.25
+        hidden_bias: false
+- label: normalized_bce_hidden
+  overrides:
+    agent:
+      importance_weighting: normalized_marginal
+      committee:
+        loss: binary_cross_entropy
+        loss_scale: 0.25
+        hidden_bias: true
+- label: unweighted_mse
+  overrides:
+    agent:
+      importance_weighting: none
+      committee:
+        loss: half_squared_error
+        loss_scale: 1.0
+        hidden_bias: false
+- label: unweighted_mse_hidden
+  overrides:
+    agent:
+      importance_weighting: none
+      committee:
+        loss: half_squared_error
+        loss_scale: 1.0
+        hidden_bias: true
+- label: unweighted_bce
+  overrides:
+    agent:
+      importance_weighting: none
+      committee:
+        loss: binary_cross_entropy
+        loss_scale: 0.25
+        hidden_bias: false
+- label: unweighted_bce_hidden
+  overrides:
+    agent:
+      importance_weighting: none
+      committee:
+        loss: binary_cross_entropy
+        loss_scale: 0.25
+        hidden_bias: true
+- label: linucb
+  overrides:
+    agent:
+      name: linucb
+      alpha: 1.0
+      fit_intercept: true
