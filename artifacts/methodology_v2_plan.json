@@ -1,0 +1,26 @@
+{
+  "stage": "prospective_fixed_diagnostic_study",
+  "code_hash": "b9ef631e88bdc6aad8d9ee11a2bd14c679b540ac797dd36ffc3e416ab17ebbcd",
+  "config_sha256": "e50a87057a847f40e4cd08f42be2485c27a81bb4ce04f9be4e9095a7c19e78f8",
+  "plan_sha256": "0f41ffaf436f80133448d13ecf995d7089954ea2ea2481c1bfc3c0b7a58dc4db",
+  "resolved_configs_hash": "2ccf77de086d6531d22e60416fddce694fba0f010a181c08bc8982a41a67627d",
+  "seeds": [
+    2000,
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009
+  ],
+  "primary_method": "nb2_marginal_shared",
+  "primary_environment": "synthetic_irregular",
+  "primary_metric": "original_minus_candidate_cumulative_regret",
+  "run_count": 240,
+  "total_rounds": 4800000,
+  "no_hyperparameter_selection": true,
+  "declared_at_utc": "2026-12-02T10:35:11.097173+00:00"
+}

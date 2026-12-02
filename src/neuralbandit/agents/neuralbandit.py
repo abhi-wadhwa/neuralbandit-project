@@ -19,10 +19,18 @@ class NeuralBanditAgent(TokenAgent):
         self.epsilon = float(config.get("action_exploration", 0.005))
         if not np.isfinite(self.epsilon) or not 0 < self.epsilon <= 1:
             raise ValueError("action exploration must be in (0,1]")
-        if config.get("importance_weighting", "conditional_behavior") != "conditional_behavior":
-            raise ValueError(
-                "only disclosed conditional_behavior importance weighting is implemented"
-            )
+        self.importance_weighting = config.get("importance_weighting", "conditional_behavior")
+        self.selector_feedback = config.get("selector_feedback", "selected_model")
+        if self.importance_weighting not in {"conditional_behavior", "marginal_behavior"}:
+            raise ValueError("unknown neural importance weighting")
+        if self.selector_feedback not in {"selected_model", "shared_action"}:
+            raise ValueError("unknown selector feedback")
+        self.uses_expert_policies = (
+            self.importance_weighting == "marginal_behavior"
+            or self.selector_feedback == "shared_action"
+        )
+        if self.uses_expert_policies and self.name != "neuralbandit2":
+            raise ValueError("marginal weighting and shared-action feedback require NeuralBandit2")
         if config.get("network_backend", "numpy") != "numpy":
             raise ValueError("only verified numpy analytic-gradient backend is implemented")
         committee_config = copy.deepcopy(config.get("committee", {}))
@@ -43,6 +51,14 @@ class NeuralBanditAgent(TokenAgent):
             "parameter_dtype": "float64",
             "action_propensity_kind": "conditional on sampled model (or model vector for NB3)",
             "importance_weighting": "same actual behavior propensity for every played-action network",
+            "network_update_propensity": self.importance_weighting,
+            "selector_feedback": self.selector_feedback,
+            "extension_source": "https://cseweb.ucsd.edu/~yfreund/papers/bandits.pdf"
+            if self.uses_expert_policies
+            else None,
+            "extension_claim": "Rao-Blackwellized estimators conditional on current history; no new regret bound"
+            if self.uses_expert_policies
+            else None,
             "source_choices": [
                 "half-squared error scaling",
                 "bias=" + str(self.committee.bias),
@@ -81,6 +97,28 @@ class NeuralBanditAgent(TokenAgent):
             )
         q = self.selectors[0].probabilities()
         model = int(self.selector_rng.choice(self.committee.num_models, p=q))
+        if self.uses_expert_policies:
+            predictions = self.committee.predict_all(x)
+            greedy_actions = predictions.argmax(axis=1)
+            policies = np.full(predictions.shape, self.epsilon / self.num_actions)
+            policies[np.arange(self.committee.num_models), greedy_actions] += 1 - self.epsilon
+            mixture = q @ policies
+            action = int(self.action_rng.choice(self.num_actions, p=policies[model]))
+            update_propensity = (
+                mixture[action]
+                if self.importance_weighting == "marginal_behavior"
+                else policies[model, action]
+            )
+            return self._issue(
+                x,
+                action,
+                policies[model, action],
+                model,
+                q[model],
+                network_update_propensity=float(update_propensity),
+                marginal_action_propensity=float(mixture[action]),
+                expert_action_probabilities=policies[:, action].copy(),
+            )
         scores = self.committee.predict_model(model, x)
         greedy = int(scores.argmax())
         p = np.full(self.num_actions, self.epsilon / self.num_actions)
@@ -92,7 +130,10 @@ class NeuralBanditAgent(TokenAgent):
         cache = self._observation(token, reward)
         decision = cache["decision"]
         self.committee.update(
-            cache["context"], decision.action, float(reward), decision.action_propensity
+            cache["context"],
+            decision.action,
+            float(reward),
+            cache.get("network_update_propensity", decision.action_propensity),
         )
         if self.name == "neuralbandit3":
             # Literal Algorithm 3 reading: each action-specific selector receives
@@ -104,6 +145,12 @@ class NeuralBanditAgent(TokenAgent):
                 strict=True,
             ):
                 selector.update(int(model), float(reward), float(p))
+        elif self.selector_feedback == "shared_action":
+            self.selectors[0].update_shared(
+                float(reward),
+                cache["expert_action_probabilities"],
+                cache["marginal_action_propensity"],
+            )
         else:
             self.selectors[0].update(decision.model, float(reward), decision.model_propensity)
         self.pending = None

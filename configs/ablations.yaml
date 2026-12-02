@@ -2,16 +2,16 @@ schema_version: 1
 experiment: ablations
 track: extension
 seeds:
-- 100
-- 101
-- 102
-- 103
-- 104
-- 105
-- 106
-- 107
-- 108
-- 109
+- 3000
+- 3001
+- 3002
+- 3003
+- 3004
+- 3005
+- 3006
+- 3007
+- 3008
+- 3009
 horizon: 200000
 device: cpu
 threads_per_worker: 1

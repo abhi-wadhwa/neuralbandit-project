@@ -61,6 +61,40 @@ class Exp3Selector:
         if not np.isfinite(self.log_weights).all():
             raise FloatingPointError("nonfinite selector weights")
 
+    def update_shared(
+        self,
+        reward: float,
+        expert_action_probabilities: np.ndarray,
+        marginal_action_propensity: float,
+    ) -> None:
+        """EXP4-style scores, using only advice and the one observed reward.
+
+        Each score r*pi_m(a)/sum_j(q_j*pi_j(a)) is the conditional expectation
+        of the sampled-model EXP3 score given the observed action and reward.
+        """
+        advice = np.asarray(expert_action_probabilities, dtype=np.float64)
+        if advice.shape != (self.num_models,) or not np.isfinite(advice).all():
+            raise ValueError("shared feedback advice must be finite with one value per model")
+        if np.any(advice < 0) or np.any(advice > 1):
+            raise ValueError("shared feedback advice must contain probabilities")
+        if not np.isfinite(reward) or not 0 <= reward <= 1:
+            raise ValueError("shared feedback reward must be finite in [0,1]")
+        if not np.isfinite(marginal_action_propensity) or not 0 < marginal_action_propensity <= 1:
+            raise ValueError("shared feedback action propensity must be finite in (0,1]")
+        expected = float(self.probabilities() @ advice)
+        if not np.isclose(marginal_action_propensity, expected, rtol=1e-12, atol=1e-15):
+            raise ValueError("shared feedback propensity disagrees with current selector mixture")
+        scores = reward * advice / marginal_action_propensity
+        if self.kind != "uniform":
+            self.log_weights *= self.discount
+            self.log_weights += self.eta * scores
+            self.log_weights -= self.log_weights.max()
+        self.rounds += 1
+        if self.kind == "reset_exp3" and self.rounds % self.reset_interval == 0:
+            self.log_weights.fill(0)
+        if not np.isfinite(self.log_weights).all():
+            raise FloatingPointError("nonfinite selector weights")
+
     def state_dict(self) -> dict:
         return {
             "num_models": self.num_models,

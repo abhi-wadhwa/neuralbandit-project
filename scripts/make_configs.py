@@ -149,7 +149,7 @@ write("pipeline_tune.yaml", quicktune)
 
 evaluation = deepcopy(base)
 evaluation.update(
-    experiment="evaluation", track="extension", seeds=list(range(100, 110)), horizon=200000
+    experiment="evaluation", track="extension", seeds=list(range(3000, 3010)), horizon=200000
 )
 evaluation["environment"].pop("change_rounds")
 evaluation["environment"].update(

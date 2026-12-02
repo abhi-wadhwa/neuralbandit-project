@@ -1,0 +1,98 @@
+schema_version: 1
+experiment: methodology_v2_fixed_mechanism_study
+track: pilot
+seeds:
+- 2000
+- 2001
+- 2002
+- 2003
+- 2004
+- 2005
+- 2006
+- 2007
+- 2008
+- 2009
+horizon: 20000
+device: cpu
+threads_per_worker: 1
+environment:
+  name: synthetic
+  family: stationary
+  context_dim: 20
+  num_actions: 7
+  reward: bernoulli_nonlinear
+  irregular_min_dwell: 4000
+  irregular_max_dwell: 7000
+environments:
+- label: synthetic_stationary
+  family: stationary
+- label: synthetic_irregular
+  family: irregular
+- label: synthetic_permutation
+  family: abrupt
+  drift_mode: label_permutation
+  change_rounds:
+  - 7000
+  - 14000
+agent:
+  name: neuralbandit2
+  action_exploration: 0.005
+  committee:
+    hidden_sizes:
+    - 1
+    - 5
+    - 25
+    - 50
+    - 100
+    learning_rates:
+    - 0.01
+    - 0.1
+    - 1.0
+  selector:
+    kind: exp3
+    model_exploration: 0.1
+logging:
+  interval: 100
+  checkpoint_interval: 5000
+  full_round_trace: false
+  diagnostics: true
+variants:
+- label: nb2_original
+  overrides:
+    agent: {}
+- label: nb2_discounted
+  overrides:
+    agent:
+      selector:
+        kind: discounted_exp3
+        half_life_rounds: 1000
+- label: nb2_uniform
+  overrides:
+    agent:
+      selector:
+        kind: uniform
+- label: nb2_marginal
+  overrides:
+    agent:
+      importance_weighting: marginal_behavior
+- label: nb2_shared
+  overrides:
+    agent:
+      selector_feedback: shared_action
+- label: nb2_marginal_shared
+  overrides:
+    agent:
+      importance_weighting: marginal_behavior
+      selector_feedback: shared_action
+- label: nb2_uniform_marginal
+  overrides:
+    agent:
+      importance_weighting: marginal_behavior
+      selector:
+        kind: uniform
+- label: linucb
+  overrides:
+    agent:
+      name: linucb
+      alpha: 1.0
+      fit_intercept: true

@@ -59,6 +59,18 @@ def test_checkpoint_resume_exact(tmp_path):
     resumed = execute_run(config, tmp_path / "resumed", resume=True)
     assert whole["cumulative_reward"] == resumed["cumulative_reward"]
     assert whole["cumulative_regret"] == resumed["cumulative_regret"]
+    for key in (
+        "expected_cumulative_reward",
+        "dynamic_oracle_expected_reward",
+        "best_fixed_action_expected_reward",
+        "uniform_policy_expected_reward",
+        "expected_action_totals",
+        "network_ips_diagnostics",
+    ):
+        assert whole[key] == resumed[key]
+    assert whole["expected_cumulative_reward"] == pytest.approx(
+        whole["dynamic_oracle_expected_reward"] - whole["cumulative_regret"]
+    )
     a = tmp_path / "whole" / whole["run_id"]
     b = tmp_path / "resumed" / resumed["run_id"]
     compare_tree(
@@ -68,6 +80,7 @@ def test_checkpoint_resume_exact(tmp_path):
     left = pd.read_csv(a / "metrics.csv").drop(columns="elapsed_seconds")
     right = pd.read_csv(b / "metrics.csv").drop(columns="elapsed_seconds")
     pd.testing.assert_frame_equal(left, right)
+    assert (left["selector_entropy_round"] < left["round"]).all()
     with np.load(a / "diagnostics.npz") as ad, np.load(b / "diagnostics.npz") as bd:
         for key in ad.files:
             np.testing.assert_array_equal(ad[key], bd[key])

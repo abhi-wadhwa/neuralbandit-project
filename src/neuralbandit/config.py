@@ -78,13 +78,25 @@ class AgentConfig(StrictModel):
     action_exploration: float = Field(default=0.005, gt=0, le=1)
     committee: CommitteeConfig = Field(default_factory=CommitteeConfig)
     selector: SelectorConfig = Field(default_factory=SelectorConfig)
-    importance_weighting: Literal["conditional_behavior"] = "conditional_behavior"
+    importance_weighting: Literal["conditional_behavior", "marginal_behavior"] = (
+        "conditional_behavior"
+    )
+    selector_feedback: Literal["selected_model", "shared_action"] = "selected_model"
     alpha: float = Field(default=1.0, ge=0)
     regularization: float = Field(default=1.0, gt=0)
     discount: float = Field(default=0.99, gt=0, le=1)
     v: float = Field(default=1.0, gt=0)
     learning_rate: float = Field(default=1.0, gt=0)
     fit_intercept: bool = False
+
+    @model_validator(mode="after")
+    def valid_feedback(self):
+        if self.name != "neuralbandit2" and (
+            self.importance_weighting != "conditional_behavior"
+            or self.selector_feedback != "selected_model"
+        ):
+            raise ValueError("marginal/shared feedback extensions require neuralbandit2")
+        return self
 
 
 class EnvironmentConfig(StrictModel):

@@ -20,6 +20,7 @@ import psutil
 import yaml
 from threadpoolctl import threadpool_limits
 
+from .analysis.diagnostics import committee_diagnostics
 from .checkpoint import atomic_bytes, load_checkpoint, save_checkpoint, write_json
 from .config import canonical_hash
 from .rng import derive_seed
@@ -199,6 +200,12 @@ def execute_run(
     elapsed_before = 0.0
     cumulative_reward = cumulative_regret = 0.0
     last_entropy = None
+    last_entropy_round = None
+    expected_action_totals = np.zeros(env.num_actions, dtype=np.float64)
+    dynamic_oracle_total = 0.0
+    network_ips_sum = network_ips_squared_sum = 0.0
+    network_ips_max = 0.0
+    large_network_ips_count = 0
     process = psutil.Process()
     peak_rss = process.memory_info().rss
     base = {
@@ -236,6 +243,13 @@ def execute_run(
         cumulative_regret = checkpoint["cumulative_regret"]
         peak_rss = max(peak_rss, checkpoint["peak_rss_bytes"])
         last_entropy = checkpoint.get("last_entropy")
+        last_entropy_round = checkpoint.get("last_entropy_round")
+        expected_action_totals = checkpoint["expected_action_totals"].copy()
+        dynamic_oracle_total = checkpoint["dynamic_oracle_total"]
+        network_ips_sum = checkpoint["network_ips_sum"]
+        network_ips_squared_sum = checkpoint["network_ips_squared_sum"]
+        network_ips_max = checkpoint["network_ips_max"]
+        large_network_ips_count = checkpoint["large_network_ips_count"]
     manifest = {
         **base,
         **identity,
@@ -280,6 +294,13 @@ def execute_run(
                 "cumulative_regret": cumulative_regret,
                 "peak_rss_bytes": peak_rss,
                 "last_entropy": last_entropy,
+                "last_entropy_round": last_entropy_round,
+                "expected_action_totals": expected_action_totals,
+                "dynamic_oracle_total": dynamic_oracle_total,
+                "network_ips_sum": network_ips_sum,
+                "network_ips_squared_sum": network_ips_squared_sum,
+                "network_ips_max": network_ips_max,
+                "large_network_ips_count": large_network_ips_count,
             },
         )
         _write_csv(directory / "metrics.csv", metrics)
@@ -314,18 +335,41 @@ def execute_run(
                         last_entropy = float(
                             -np.sum(probabilities * np.log(np.maximum(probabilities, 1e-300)))
                         )
+                        last_entropy_round = t
                         record["model_probabilities"] = probabilities.copy()
                     if "predictions" in diagnostic:
                         predictions = np.atleast_2d(diagnostic["predictions"])
                         record["greedy_expected_rewards"] = np.asarray(item.expected_rewards)[
                             predictions.argmax(axis=1)
                         ].copy()
+                        if config["agent"]["name"] in {"neuralbandit1", "neuralbandit2"}:
+                            record.update(
+                                committee_diagnostics(
+                                    predictions,
+                                    diagnostic["model_probabilities"],
+                                    item.expected_rewards,
+                                    config["agent"]["action_exploration"],
+                                )
+                            )
                     diagnostic_rows.append(record)
+                pending = getattr(agent, "pending", None) or {}
+                network_update_propensity = pending.get(
+                    "network_update_propensity", decision.action_propensity
+                )
+                marginal_action_propensity = pending.get("marginal_action_propensity")
                 # The only feedback crossing the learner boundary is the selected action's scalar reward.
                 agent.observe(decision.token, reward)
                 rewards[t], regrets[t] = reward, max(0.0, regret)
                 cumulative_reward += reward
                 cumulative_regret += max(0.0, regret)
+                expected_action_totals += item.expected_rewards
+                dynamic_oracle_total += float(np.max(item.expected_rewards))
+                if config["agent"]["name"].startswith("neuralbandit"):
+                    inverse = 1 / network_update_propensity
+                    network_ips_sum += inverse
+                    network_ips_squared_sum += inverse * inverse
+                    network_ips_max = max(network_ips_max, inverse)
+                    large_network_ips_count += int(inverse > 100)
                 completed = t + 1
                 if config["logging"]["full_round_trace"]:
                     traces.append(
@@ -337,6 +381,8 @@ def execute_run(
                             "regret": regret,
                             "action_propensity": decision.action_propensity,
                             "model_propensity": decision.model_propensity,
+                            "network_update_propensity": network_update_propensity,
+                            "marginal_action_propensity": marginal_action_propensity,
                         }
                     )
                 if completed % interval == 0 or completed == horizon:
@@ -351,6 +397,7 @@ def execute_run(
                             "mean_reward": cumulative_reward / completed,
                             "window_reward": float(rewards[window_start:completed].mean()),
                             "selector_entropy": last_entropy,
+                            "selector_entropy_round": last_entropy_round,
                             "elapsed_seconds": elapsed,
                             "regime_id": int(item.regime_id),
                         }
@@ -371,6 +418,22 @@ def execute_run(
             "elapsed_seconds": elapsed,
             "rounds_per_second": completed / max(elapsed, 1e-12),
             "peak_rss_bytes": peak_rss,
+            "expected_cumulative_reward": dynamic_oracle_total - cumulative_regret,
+            "dynamic_oracle_expected_reward": dynamic_oracle_total,
+            "best_fixed_action_expected_reward": float(expected_action_totals.max()),
+            "uniform_policy_expected_reward": float(expected_action_totals.mean()),
+            "expected_action_totals": expected_action_totals.tolist(),
+            "network_ips_diagnostics": {
+                "sum": network_ips_sum,
+                "sum_squares": network_ips_squared_sum,
+                "maximum": network_ips_max,
+                "fraction_above_100": large_network_ips_count / max(1, completed),
+                "weight_ess_fraction": network_ips_sum**2
+                / max(network_ips_squared_sum * completed, 1e-300),
+                "interpretation": "descriptive update-weight concentration; not independent effective samples",
+            }
+            if config["agent"]["name"].startswith("neuralbandit")
+            else None,
             "change_events": change_event_metrics(
                 rewards,
                 regrets,
@@ -384,7 +447,7 @@ def execute_run(
         write_json(summary_path, summary)
         if diagnostic_rows:
             arrays = {"rounds": np.array([x["round"] for x in diagnostic_rows])}
-            for key in ("model_probabilities", "greedy_expected_rewards"):
+            for key in sorted(set.intersection(*(set(row) for row in diagnostic_rows)) - {"round"}):
                 if all(key in x for x in diagnostic_rows):
                     arrays[key] = np.stack([x[key] for x in diagnostic_rows])
             buffer = io.BytesIO()
