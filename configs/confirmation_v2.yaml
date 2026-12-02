@@ -1,0 +1,81 @@
+schema_version: 1
+experiment: methodology_v2_locked_short_confirmation
+track: pilot
+seeds:
+- 3000
+- 3001
+- 3002
+- 3003
+- 3004
+- 3005
+- 3006
+- 3007
+- 3008
+- 3009
+- 3010
+- 3011
+- 3012
+- 3013
+- 3014
+- 3015
+- 3016
+- 3017
+- 3018
+- 3019
+horizon: 20000
+device: cpu
+threads_per_worker: 1
+environment:
+  name: synthetic
+  family: stationary
+  context_dim: 20
+  num_actions: 7
+  reward: bernoulli_nonlinear
+  irregular_min_dwell: 4000
+  irregular_max_dwell: 7000
+environments:
+- label: synthetic_stationary
+  family: stationary
+- label: synthetic_irregular
+  family: irregular
+agent:
+  name: neuralbandit2
+  action_exploration: 0.05
+  committee:
+    hidden_sizes:
+    - 1
+    - 5
+    - 25
+    - 50
+    - 100
+    learning_rates:
+    - 0.001
+    - 0.010000000000000002
+    - 0.1
+  selector:
+    kind: exp3
+    model_exploration: 0.1
+logging:
+  interval: 100
+  checkpoint_interval: 5000
+  full_round_trace: false
+  diagnostics: true
+variants:
+- label: nb2_original
+  overrides:
+    agent: {}
+- label: nb2_marginal
+  overrides:
+    agent:
+      importance_weighting: marginal_behavior
+- label: nb2_marginal_shared
+  overrides:
+    agent:
+      importance_weighting: marginal_behavior
+      selector_feedback: shared_action
+- label: linucb
+  overrides:
+    agent:
+      name: linucb
+      alpha: 1.0
+      fit_intercept: true
