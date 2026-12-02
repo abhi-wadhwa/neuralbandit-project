@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "seeds": [
+    5000,
+    5001,
+    5002,
+    5003,
+    5004,
+    5005,
+    5006,
+    5007,
+    5008,
+    5009
+  ],
+  "regimes": [
+    0,
+    1
+  ],
+  "environment": {
+    "name": "synthetic",
+    "family": "abrupt",
+    "context_dim": 20,
+    "num_actions": 7,
+    "reward": "bernoulli_nonlinear",
+    "nonlinear_scale": 1.0,
+    "drift_mode": "parameters",
+    "change_rounds": [
+      1
+    ]
+  },
+  "train_contexts": 8192,
+  "test_contexts": 8192,
+  "rng_namespaces": {
+    "train": 501,
+    "test": 502,
+    "network_init": 503,
+    "batch_indices": 504
+  },
+  "neural": {
+    "width": 25,
+    "hidden_bias": [
+      false,
+      true
+    ],
+    "output_bias": false,
+    "optimizer": "Adam",
+    "learning_rate": 0.01,
+    "batch_size": 512,
+    "steps": 400,
+    "reported_steps": [
+      0,
+      100,
+      400
+    ],
+    "loss": "MSELoss on sigmoid outputs",
+    "target": "true conditional expected reward"
+  },
+  "oracle_only": true,
+  "no_bandit_performance_claim": true,
+  "source_hash": "6d02fcba6034ca39379883f53e195c04a56310d308baaf080ae9791446ba9e32",
+  "committee_hash": "b007040e39c34bd6c9eaee059af196ba0e4539f1e9a803827a62bfc36cdb9246",
+  "script_hash": "34b609fba90f91454db61fcd8ea40fbcc61e3df029970e625235d9b513458a36",
+  "versions": {
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "torch": "2.15.0+cpu"
+  }
+}

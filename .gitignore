@@ -16,3 +16,8 @@ artifacts/smoke_review*/
 artifacts/*.log
 artifacts/methodology_review_initial/
 artifacts/methodology_v2_smoke_analysis*/
+artifacts/v3_existing_initial/
+artifacts/v3_existing_v1/
+# Rebuildable raw diagnostic arrays remain local; compact evidence and hashes are tracked.
+artifacts/v3_replay_diagnostics/**/*.npz
+artifacts/v3_replay_budget/**/*.npz

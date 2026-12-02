@@ -1,0 +1,17 @@
+{
+  "oracle_run_precedes_v3_source_freeze": true,
+  "environment_file_sha256": "6d02fcba6034ca39379883f53e195c04a56310d308baaf080ae9791446ba9e32",
+  "historical_commit": "2321d315c3b0b775437739bf633010e597d2c099",
+  "historical_files": {
+    "src/neuralbandit/environments/synthetic.py": "6d02fcba6034ca39379883f53e195c04a56310d308baaf080ae9791446ba9e32",
+    "src/neuralbandit/agents/committee.py": "b007040e39c34bd6c9eaee059af196ba0e4539f1e9a803827a62bfc36cdb9246",
+    "pyproject.toml": "88e03accfaca9711fed37925d62b4454b24d445c745645da9dad71e94179c4cd",
+    "uv.lock": "90e73e53d63062d130a923b2f87bf21905523b659edbd1b876eb98689d1fa3a4"
+  },
+  "archived_committee_path": "artifacts/v3_environment_diagnostics_mse/committee_at_execution.py",
+  "archived_committee_sha256": "b007040e39c34bd6c9eaee059af196ba0e4539f1e9a803827a62bfc36cdb9246",
+  "executed_script_path": "scripts/v3_environment_diagnostics.py",
+  "executed_script_sha256": "34b609fba90f91454db61fcd8ea40fbcc61e3df029970e625235d9b513458a36",
+  "committee_role": "construction and W1/W2 read for no-bias logit symmetry assertion only; no Committee training or predictions used in oracle learning",
+  "oracle_training": "standalone Torch OracleNetwork and Adam in executed script"
+}

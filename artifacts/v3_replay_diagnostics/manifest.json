@@ -1,0 +1,15 @@
+{
+  "status": "completed",
+  "neural_fits": 72,
+  "neural_updates": 288000,
+  "ridge_fits": 8,
+  "plan_sha256": "06f912a02cba2649dafa8d19729e5f660ed2393835f849a9629ad04d1b48fb1a",
+  "protocol_sha256": "b07884023e0c2ed0682208690b4b668eee9e15e229f0e9ea71a83d812105d52a",
+  "output_hashes": {
+    "metrics.csv": "037d75569d258dcd8be15b3fbf74510b89c153aa43ef3f36bacd2cb1c22dde8c",
+    "runs.json": "cee030faecd33998419ea8540a804c720ce7cfdb857e1d9b2e71bf91e322c0b5",
+    "uniform_exact_equivalence.json": "99ac4e80bf65423a8e2b3fd55d636be05b7519ff58356cfef1981bbcecf6e8da"
+  },
+  "matched_initialization_checked": true,
+  "exact_uniform_pairs": 16
+}

@@ -1,0 +1,293 @@
+{
+  "source_hash": "d8ea6a42b9a19d5cf1a067c226775260936c642d0a8bec5ee0e1f4a3c585c653",
+  "source_files_checked": 31,
+  "source_mismatches": [],
+  "resolved_runs": 200,
+  "paired_groups": 20,
+  "resolved_configs_hash": "baa8ee7bcd2a8850601466d7e27d02f36e8850973ff55030e3412653315c38a9",
+  "seed_namespaces": [
+    {
+      "run_seed": 5000,
+      "direct_probe_world_seed": 5000,
+      "online_world_seed": 16795619349667106639,
+      "online_agent_seed": 2592308743391619141
+    },
+    {
+      "run_seed": 5001,
+      "direct_probe_world_seed": 5001,
+      "online_world_seed": 6200012748072571823,
+      "online_agent_seed": 9638900504302275694
+    },
+    {
+      "run_seed": 5002,
+      "direct_probe_world_seed": 5002,
+      "online_world_seed": 14929937473091975926,
+      "online_agent_seed": 2818609657509630914
+    },
+    {
+      "run_seed": 5003,
+      "direct_probe_world_seed": 5003,
+      "online_world_seed": 10824476113203177539,
+      "online_agent_seed": 932566140470493379
+    },
+    {
+      "run_seed": 5004,
+      "direct_probe_world_seed": 5004,
+      "online_world_seed": 4390626772228305200,
+      "online_agent_seed": 7792284449959043854
+    },
+    {
+      "run_seed": 5005,
+      "direct_probe_world_seed": 5005,
+      "online_world_seed": 1545119256631672440,
+      "online_agent_seed": 14404101868618590722
+    },
+    {
+      "run_seed": 5006,
+      "direct_probe_world_seed": 5006,
+      "online_world_seed": 2820638076354226296,
+      "online_agent_seed": 18320152631670903053
+    },
+    {
+      "run_seed": 5007,
+      "direct_probe_world_seed": 5007,
+      "online_world_seed": 15942480375307324072,
+      "online_agent_seed": 6773824527536712405
+    },
+    {
+      "run_seed": 5008,
+      "direct_probe_world_seed": 5008,
+      "online_world_seed": 16496454365467798166,
+      "online_agent_seed": 13489045504784355836
+    },
+    {
+      "run_seed": 5009,
+      "direct_probe_world_seed": 5009,
+      "online_world_seed": 565474284050211870,
+      "online_agent_seed": 3828957202989713984
+    }
+  ],
+  "inventory": [
+    {
+      "directory": "artifacts/confirmation_v2_analysis",
+      "files": 12,
+      "bytes": 12049982,
+      "npz_bytes": 0,
+      "tracked_files": 12
+    },
+    {
+      "directory": "artifacts/methodology_environment",
+      "files": 6,
+      "bytes": 73946,
+      "npz_bytes": 0,
+      "tracked_files": 6
+    },
+    {
+      "directory": "artifacts/methodology_expert_coverage",
+      "files": 7,
+      "bytes": 685231,
+      "npz_bytes": 0,
+      "tracked_files": 7
+    },
+    {
+      "directory": "artifacts/methodology_review",
+      "files": 9,
+      "bytes": 744650,
+      "npz_bytes": 0,
+      "tracked_files": 9
+    },
+    {
+      "directory": "artifacts/methodology_review_initial",
+      "files": 8,
+      "bytes": 677728,
+      "npz_bytes": 0,
+      "tracked_files": 0
+    },
+    {
+      "directory": "artifacts/methodology_v2_analysis",
+      "files": 14,
+      "bytes": 20828748,
+      "npz_bytes": 0,
+      "tracked_files": 14
+    },
+    {
+      "directory": "artifacts/methodology_v2_smoke_analysis",
+      "files": 9,
+      "bytes": 290831,
+      "npz_bytes": 0,
+      "tracked_files": 0
+    },
+    {
+      "directory": "artifacts/methodology_v2_smoke_analysis_v2",
+      "files": 10,
+      "bytes": 292627,
+      "npz_bytes": 0,
+      "tracked_files": 0
+    },
+    {
+      "directory": "artifacts/methodology_v2_standard",
+      "files": 62,
+      "bytes": 14680436,
+      "npz_bytes": 0,
+      "tracked_files": 62
+    },
+    {
+      "directory": "artifacts/review",
+      "files": 2,
+      "bytes": 18354,
+      "npz_bytes": 0,
+      "tracked_files": 2
+    },
+    {
+      "directory": "artifacts/sensitivity_v2_analysis",
+      "files": 10,
+      "bytes": 856916,
+      "npz_bytes": 0,
+      "tracked_files": 10
+    },
+    {
+      "directory": "artifacts/smoke_review",
+      "files": 12,
+      "bytes": 468513,
+      "npz_bytes": 0,
+      "tracked_files": 0
+    },
+    {
+      "directory": "artifacts/smoke_review_v2",
+      "files": 12,
+      "bytes": 469866,
+      "npz_bytes": 0,
+      "tracked_files": 0
+    },
+    {
+      "directory": "artifacts/smoke_review_v3",
+      "files": 12,
+      "bytes": 479388,
+      "npz_bytes": 0,
+      "tracked_files": 0
+    },
+    {
+      "directory": "artifacts/sources",
+      "files": 4,
+      "bytes": 577245,
+      "npz_bytes": 0,
+      "tracked_files": 1
+    },
+    {
+      "directory": "artifacts/v3_environment_diagnostics",
+      "files": 6,
+      "bytes": 43771,
+      "npz_bytes": 0,
+      "tracked_files": 0
+    },
+    {
+      "directory": "artifacts/v3_environment_diagnostics_mse",
+      "files": 5,
+      "bytes": 33444,
+      "npz_bytes": 0,
+      "tracked_files": 0
+    },
+    {
+      "directory": "artifacts/v3_existing",
+      "files": 7,
+      "bytes": 2055885,
+      "npz_bytes": 0,
+      "tracked_files": 0
+    },
+    {
+      "directory": "artifacts/v3_existing_initial",
+      "files": 7,
+      "bytes": 1943947,
+      "npz_bytes": 0,
+      "tracked_files": 0
+    },
+    {
+      "directory": "artifacts/v3_existing_v1",
+      "files": 7,
+      "bytes": 2055127,
+      "npz_bytes": 0,
+      "tracked_files": 0
+    },
+    {
+      "directory": "artifacts/v3_initial_step_geometry",
+      "files": 3,
+      "bytes": 62724,
+      "npz_bytes": 0,
+      "tracked_files": 0
+    },
+    {
+      "directory": "artifacts/v3_replay_analysis",
+      "files": 3,
+      "bytes": 118667,
+      "npz_bytes": 0,
+      "tracked_files": 0
+    },
+    {
+      "directory": "artifacts/v3_replay_diagnostics",
+      "files": 90,
+      "bytes": 107314291,
+      "npz_bytes": 107022646,
+      "tracked_files": 0
+    },
+    {
+      "directory": "artifacts/v3_source_snapshot",
+      "files": 31,
+      "bytes": 250520,
+      "npz_bytes": 0,
+      "tracked_files": 31
+    }
+  ],
+  "initialization_checks": [
+    {
+      "seed": 5000,
+      "nine_neural_variants_exact_match": true,
+      "weights_hash": "cd2542d3dfb8b47d55bb21406242bbfd4afd589c5662163c37e449800afebfa6"
+    },
+    {
+      "seed": 5001,
+      "nine_neural_variants_exact_match": true,
+      "weights_hash": "4e899a1ed43ad1ce6c19d2730b939271325b71db33d4b5af786a937e2c5fce26"
+    },
+    {
+      "seed": 5002,
+      "nine_neural_variants_exact_match": true,
+      "weights_hash": "00b4842701eb89b66b20d398858b1b4dad21137d40c024b63dfdbd2d269fcbe1"
+    },
+    {
+      "seed": 5003,
+      "nine_neural_variants_exact_match": true,
+      "weights_hash": "6c2c8dcbd1efd3aa15b13254761f3c93ec91639cff046957ff41ed8fbec3b87c"
+    },
+    {
+      "seed": 5004,
+      "nine_neural_variants_exact_match": true,
+      "weights_hash": "ba619bdf5f73fe5324e5681a76e16dd998ae0ecfa2dc02e92f5912760382db6c"
+    },
+    {
+      "seed": 5005,
+      "nine_neural_variants_exact_match": true,
+      "weights_hash": "95b5f294b3f272183ce647eaa29185e171ab309a5254c79748057414b43653ed"
+    },
+    {
+      "seed": 5006,
+      "nine_neural_variants_exact_match": true,
+      "weights_hash": "8d4b6869ffb77cd32ca1b37cabeb77e599aa78231f42aa1666feafe9b194ccfd"
+    },
+    {
+      "seed": 5007,
+      "nine_neural_variants_exact_match": true,
+      "weights_hash": "44811ce2b506c979d01898d98d58ae68abbbbe5bd77a5d839b411b1490dee25c"
+    },
+    {
+      "seed": 5008,
+      "nine_neural_variants_exact_match": true,
+      "weights_hash": "bfb0ab5120e5ef6037abd4d4f5ed891e1aa8f09819d6a9bc8fe366cb2d7945c7"
+    },
+    {
+      "seed": 5009,
+      "nine_neural_variants_exact_match": true,
+      "weights_hash": "4b2b7616b310ca9b370a5b31294ed79f505be82de3477f4c03392a2e94e4d594"
+    }
+  ],
+  "inventory_total_bytes": 167072837
+}

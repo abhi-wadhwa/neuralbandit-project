@@ -1,0 +1,240 @@
+{
+  "protocol_sha256": "b07884023e0c2ed0682208690b4b668eee9e15e229f0e9ea71a83d812105d52a",
+  "logs": [
+    {
+      "seed": 5000,
+      "policy": "uniform",
+      "path": "data\\seed5000_uniform.npz",
+      "file_sha256": "92c1dd32b3dc9fecd5099430af958ac7b5990ac9e191a4d1a06b2afefb2b2751",
+      "action_counts": [
+        583,
+        596,
+        548,
+        567,
+        576,
+        576,
+        554
+      ],
+      "min_observed_propensity": 0.14285714285714285,
+      "max_normalized_weight": 1.0,
+      "normalized_weight_ess": 4000.0,
+      "array_hashes": {
+        "contexts": "a9e77dc51ddbf2b6f7abfff1628ebd15516879de88e69e15e88b3b9888de8865",
+        "actions": "990b5071359c86597ce42f2007fe1ef5b0b3707b1a16ed4d418d461d563a235a",
+        "rewards": "ef27e0a47aa0fee1df74f02a8aae950e24342ee13b30dd5258f38f173cd256fc",
+        "propensities": "ebb40d546e35f6ff17dafb9ad24c81dc0e6e0281efe276c4b59a5d19f428bb68"
+      },
+      "data_hash": "bc4a849be69f0734d9934fd1650d92b074e403b8b5c9b089764d5eab1dd3107e"
+    },
+    {
+      "seed": 5000,
+      "policy": "context_biased",
+      "path": "data\\seed5000_context_biased.npz",
+      "file_sha256": "d26595f07abcca9c71768ccd0093dc9070d05cbfd9ab4aa9cc57e039ea190d5d",
+      "action_counts": [
+        598,
+        590,
+        510,
+        452,
+        506,
+        651,
+        693
+      ],
+      "min_observed_propensity": 0.007146907097644647,
+      "max_normalized_weight": 19.988666552587937,
+      "normalized_weight_ess": 467.298405713014,
+      "array_hashes": {
+        "contexts": "a9e77dc51ddbf2b6f7abfff1628ebd15516879de88e69e15e88b3b9888de8865",
+        "actions": "b68da4b31077e782aa3ca18313a7ba2435afed610327404a355c65fb716f94aa",
+        "rewards": "03e73d9a0121cb7c52a67ab8f125c2a62837ebd6c04973c809fd687982115741",
+        "propensities": "1b00295ce0f498340c472d44d4e90947586623bb3e62d5ec78b5b0464f42f99d"
+      },
+      "data_hash": "e61354640d5d7bb367d1c054a92b767d98c29e818dc4a7bc89b249ef4b6f20e5"
+    },
+    {
+      "seed": 5001,
+      "policy": "uniform",
+      "path": "data\\seed5001_uniform.npz",
+      "file_sha256": "3198a130f9b80f358b7801a1aef0439068af40639af60b9517c4f9577bbeba23",
+      "action_counts": [
+        565,
+        571,
+        600,
+        564,
+        571,
+        544,
+        585
+      ],
+      "min_observed_propensity": 0.14285714285714285,
+      "max_normalized_weight": 1.0,
+      "normalized_weight_ess": 4000.0,
+      "array_hashes": {
+        "contexts": "d4081be00f72709db251157baa8511e6ae366312605bf5d7b297e4893b64dd65",
+        "actions": "dda2a971f93d3300f56143aa738140b88eeed41ac9dae4ef557595250d71af6d",
+        "rewards": "5645af327bc8613adf03a581fbc43363e24b6824c44ee5650438b1334ba99b9d",
+        "propensities": "ebb40d546e35f6ff17dafb9ad24c81dc0e6e0281efe276c4b59a5d19f428bb68"
+      },
+      "data_hash": "562067af7c35d30551ddcbea0c6aef0c6833064e7896be8c5a493f89648ee104"
+    },
+    {
+      "seed": 5001,
+      "policy": "context_biased",
+      "path": "data\\seed5001_context_biased.npz",
+      "file_sha256": "f73e9c7616946599a01fd50ae37d79257599bf0a9f92e420e0b1c78d783659ec",
+      "action_counts": [
+        523,
+        432,
+        691,
+        482,
+        750,
+        671,
+        451
+      ],
+      "min_observed_propensity": 0.007143117941676185,
+      "max_normalized_weight": 19.99926978996799,
+      "normalized_weight_ess": 450.66357217594907,
+      "array_hashes": {
+        "contexts": "d4081be00f72709db251157baa8511e6ae366312605bf5d7b297e4893b64dd65",
+        "actions": "7dcae28d0ea362ad8d06f5fd2084909b6b0468a22afd2187f7d13e8ba49764c9",
+        "rewards": "20f61bd8be9e6c35c017e4a789297fa2fabfdc4d49195d9daab500ddad3dee21",
+        "propensities": "b2ed7c5d41d3d73456213db13bb66bc497dc806290a1e48bcfde2a6315d28f05"
+      },
+      "data_hash": "57c860cc39a718e3e2dc6d13271281883d05422380ef9716cfa41aaa247956cd"
+    },
+    {
+      "seed": 5002,
+      "policy": "uniform",
+      "path": "data\\seed5002_uniform.npz",
+      "file_sha256": "ec5b50311630b41ac14e544448bff10672b968e455ccff635d54a6e6f02c5dd0",
+      "action_counts": [
+        605,
+        557,
+        566,
+        581,
+        583,
+        540,
+        568
+      ],
+      "min_observed_propensity": 0.14285714285714285,
+      "max_normalized_weight": 1.0,
+      "normalized_weight_ess": 4000.0,
+      "array_hashes": {
+        "contexts": "cf7255e480877cce9dfb1810cf67169cbc246e560ab49226806b6ecf2caf117d",
+        "actions": "db18c1b50ff87bdf2ec4dd9378de612d94ec5de12a036cedd1f2bb284cdbfc94",
+        "rewards": "904201857ac63c8c1312a9ba786ff0355f5709a4eee602eab14d58102289b5d6",
+        "propensities": "ebb40d546e35f6ff17dafb9ad24c81dc0e6e0281efe276c4b59a5d19f428bb68"
+      },
+      "data_hash": "72a162afaae4f1cdabb2c345e78e206ab2798d6d8f2bc1b3ba4c122e666fd1e3"
+    },
+    {
+      "seed": 5002,
+      "policy": "context_biased",
+      "path": "data\\seed5002_context_biased.npz",
+      "file_sha256": "76404783f7f7c309d4f9245a44b1c3749e42219ee655dc0aba9e68e461b17cd9",
+      "action_counts": [
+        353,
+        613,
+        656,
+        596,
+        628,
+        652,
+        502
+      ],
+      "min_observed_propensity": 0.007147434178362109,
+      "max_normalized_weight": 19.987192507434845,
+      "normalized_weight_ess": 496.99801911081767,
+      "array_hashes": {
+        "contexts": "cf7255e480877cce9dfb1810cf67169cbc246e560ab49226806b6ecf2caf117d",
+        "actions": "56eaba282c612b42c9a5922cd879c6be401abf523bebf1e216c7b8fa417705b0",
+        "rewards": "687c9036676f9d65f9a7a0b002db65c5cd28184b94ab7b973998822420272219",
+        "propensities": "3b2bede7a8cc26fed4118d780f0522f66ebce47a97708128b814f7586412cb98"
+      },
+      "data_hash": "80367f3964342d4d975b4ede535910163daad776e7f70d65af4952a2a232c3b7"
+    },
+    {
+      "seed": 5003,
+      "policy": "uniform",
+      "path": "data\\seed5003_uniform.npz",
+      "file_sha256": "4b82d0cfc40e500b8dad2752675f4d7cd9492a769696803c3c57812631c458b1",
+      "action_counts": [
+        572,
+        572,
+        564,
+        563,
+        558,
+        600,
+        571
+      ],
+      "min_observed_propensity": 0.14285714285714285,
+      "max_normalized_weight": 1.0,
+      "normalized_weight_ess": 4000.0,
+      "array_hashes": {
+        "contexts": "a4064e54c09e9740df51e87c5435067d64a530f67c199a0dbadc16a1b42c6d45",
+        "actions": "f3bfc2f17f2052194c67b111d101ce6615ecaed402d577cfb5a7f90ed5ee1241",
+        "rewards": "c993293b78d89add7cca8e3ef44b55904ff651742dc03e63ced105cea5243046",
+        "propensities": "ebb40d546e35f6ff17dafb9ad24c81dc0e6e0281efe276c4b59a5d19f428bb68"
+      },
+      "data_hash": "7476e27c4ecce656589701d44106377f130d1d3a3176efb7c63ad7b832e900e0"
+    },
+    {
+      "seed": 5003,
+      "policy": "context_biased",
+      "path": "data\\seed5003_context_biased.npz",
+      "file_sha256": "61dc2e234ce943a86ec8bc01eba5ae4db2caa5ce9b8f0c0bb0d515f1a6213fd8",
+      "action_counts": [
+        376,
+        586,
+        613,
+        452,
+        660,
+        791,
+        522
+      ],
+      "min_observed_propensity": 0.007145116137588225,
+      "max_normalized_weight": 19.99367681451895,
+      "normalized_weight_ess": 533.0473281085781,
+      "array_hashes": {
+        "contexts": "a4064e54c09e9740df51e87c5435067d64a530f67c199a0dbadc16a1b42c6d45",
+        "actions": "18e2bbb9d2d3b4984ca99bf069c4c7f168085dec4816dc3b409a639526f0e3d6",
+        "rewards": "7df46233b36ae54287d3874c456504739b96588d37fb155cc937c1f191430784",
+        "propensities": "8b3aea788202089da80cda8faea67f3676e70e41ae1e0f1e1d90ada880064a19"
+      },
+      "data_hash": "39e45eadf10933aa63e90b652c5849d69f2b44d8f3528e7bdf19fd691c1e890d"
+    }
+  ],
+  "evaluators": [
+    {
+      "seed": 5000,
+      "path": "data\\seed5000_evaluator_only.npz",
+      "file_sha256": "f4d39170451f5e265ea8d0bf24c2143df1ba11398558f0fcd534f612c6fb5671",
+      "contexts_sha256": "4a79c8b15e3a62c0be9a2c0fc8e441bf20abdf5b2f0eca158b7742524e65d130",
+      "expected_rewards_sha256": "c99c1051725e77f7ff1353560917fc6e917b10b00484edaa74bb7b5282cbae48",
+      "oracle_reward": 0.7019091036825754
+    },
+    {
+      "seed": 5001,
+      "path": "data\\seed5001_evaluator_only.npz",
+      "file_sha256": "da9ba03aa332c068294205d28acb49519f1d1d4b5e91532047f71f2789b88c75",
+      "contexts_sha256": "2a3a18417f5c6060de5f8346b9074a9f9fe835bf099b14bc6837c8925c7f579e",
+      "expected_rewards_sha256": "deb10c2ec159eb69de41b011ebefd3cc7973a05b8ca0138b165642691138adef",
+      "oracle_reward": 0.7521140479575835
+    },
+    {
+      "seed": 5002,
+      "path": "data\\seed5002_evaluator_only.npz",
+      "file_sha256": "383eee4e1715ff55ecf51c22dba7fc0a50dcf63e83ef058f50ac6c77101d9304",
+      "contexts_sha256": "c299e8fe0628bf5f304f75805ff8b90644dee11ffd60323eecc17343218a65dd",
+      "expected_rewards_sha256": "a7607471df8a1b5750fc258985125972decfcf97104e9926cccbe7117ac521eb",
+      "oracle_reward": 0.6563725254845462
+    },
+    {
+      "seed": 5003,
+      "path": "data\\seed5003_evaluator_only.npz",
+      "file_sha256": "5f4a9d9698f81794b7495bf76bcb55951109988e4adb553973010cd3ac5d2638",
+      "contexts_sha256": "3423056d91c03f5a5c4f6199577139f523b88d210f89f910b8f670cda2263cde",
+      "expected_rewards_sha256": "aee35e1efc4e75caea01542256a1022371bc76a7776241a989593668e664a5c8",
+      "oracle_reward": 0.7405173501472799
+    }
+  ],
+  "status": "frozen_before_training"
+}

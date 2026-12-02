@@ -1,0 +1,74 @@
+{
+  "status": "completed",
+  "protocol_hash": "873e331778dd7cc7ea6a43f6b1ef4a838f6010c0655b175d927cfc2085ff3654",
+  "fit_trajectories": 8,
+  "total_selected_action_updates": 320000,
+  "outputs": [
+    {
+      "path": "seed5000_uniform_epoch1.npz",
+      "sha256": "3adce9a55fac4567ea3e4c285ff8161a9dde4de4a5ac6d20e4b05385dc11b341"
+    },
+    {
+      "path": "seed5000_uniform_epoch10.npz",
+      "sha256": "7a693dca706da5673e63cf759b69b7932a3030310c41ec5ed397a9754be9371f"
+    },
+    {
+      "path": "seed5000_context_biased_epoch1.npz",
+      "sha256": "d8760f1e8c751334577cce17c42bc443352c030f1be4a5b249d3eef765611428"
+    },
+    {
+      "path": "seed5000_context_biased_epoch10.npz",
+      "sha256": "b7bd46deee28b3fc0412a36454aa0ca135291bc709b77ed1638964c94b7f8808"
+    },
+    {
+      "path": "seed5001_uniform_epoch1.npz",
+      "sha256": "2a635b0494355ea12abf4777b7eca377cc42883b421246f9fbfe9d8d3ddfcfd1"
+    },
+    {
+      "path": "seed5001_uniform_epoch10.npz",
+      "sha256": "19adc61565f99f593ca40d2d5a20d5194c4cc30b2b10162e42a15fe13547d13d"
+    },
+    {
+      "path": "seed5001_context_biased_epoch1.npz",
+      "sha256": "2f82d113f5aae0891a8641b4bc8d34814afa388f25c485eff78e1e644410010f"
+    },
+    {
+      "path": "seed5001_context_biased_epoch10.npz",
+      "sha256": "aeac1f23f5d5ebcff0f2c92369078e462b33e0cf4dc316967cd94f8f167b2066"
+    },
+    {
+      "path": "seed5002_uniform_epoch1.npz",
+      "sha256": "12193a3f83f7015bf8a465d85bc274633229ab8bb81dd5278b1b6ce8344efdcc"
+    },
+    {
+      "path": "seed5002_uniform_epoch10.npz",
+      "sha256": "f2c6bafd052e94ab39848e7f4d4088b1e0187c9883381fe109da0cd2fe1cef6f"
+    },
+    {
+      "path": "seed5002_context_biased_epoch1.npz",
+      "sha256": "37e966414a4c87507dc7cd40099056ed261276b498e4812800a27e4f8b9a9069"
+    },
+    {
+      "path": "seed5002_context_biased_epoch10.npz",
+      "sha256": "75fec37eb191fe179d81d8db4d366c6493ca54e276d97aecb14c42854fcfba8c"
+    },
+    {
+      "path": "seed5003_uniform_epoch1.npz",
+      "sha256": "a1373487df33c0ef3c9a8d862dcb97a736fafd30f42e529e8a19f28186dbab53"
+    },
+    {
+      "path": "seed5003_uniform_epoch10.npz",
+      "sha256": "c2a4ca75e0f456d593764a80e0550a6f0d96c1483da729215eec97be5ad63367"
+    },
+    {
+      "path": "seed5003_context_biased_epoch1.npz",
+      "sha256": "def08e915f19090fb31c69f72ab4fea388e2c12fbb60e16ed14703da7a6f4945"
+    },
+    {
+      "path": "seed5003_context_biased_epoch10.npz",
+      "sha256": "e33af9fa8ed047bb3e081c71f3606a545bad3e22aa30fae5c299c6c781b06a4e"
+    }
+  ],
+  "metrics_hash": "c6c44b32e011481f35ecc61f77013bd527128a16ae1373e2c82c6edb5c3a004e",
+  "equivalence_hash": "a4c0f7232b20f19df623d5bd3a795037848c9694142f8d59cb357dd09cdf94f6"
+}

@@ -1,0 +1,12 @@
+{
+  "status": "completed",
+  "input_manifest_sha256": "88b5f66b7790d23c9230fba2741b9c30ac90bea457dacb5bff7bb19a0eaf4ae3",
+  "analysis_script_sha256": "1c533669d6e066c3fcb7a2ad3b7f136fd552fb3d0c2dc78bbee3704493359603",
+  "verified_checkpoints": 72,
+  "recomputed_primary_metrics": 72,
+  "all_model_groups": 290,
+  "outputs": {
+    "all_models.csv": "96f374465cb0daa80afffa5f2b812131cfa784627051ff0b89ad779a6a5b3c80",
+    "report.md": "0a2ea66dfc3c5fb8063e1023f4b447581847d301d97435a713b438c4479186d0"
+  }
+}

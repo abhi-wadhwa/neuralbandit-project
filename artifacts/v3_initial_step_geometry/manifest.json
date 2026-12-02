@@ -1,0 +1,19 @@
+{
+  "status": "initialization_only_descriptive_geometry",
+  "source_identity": {
+    "code_hash": "d8ea6a42b9a19d5cf1a067c226775260936c642d0a8bec5ee0e1f4a3c585c653",
+    "git_revision": "9812b1d0bc87bff9e2024a99148aef5ee2ec4000",
+    "git_status": "?? artifacts/v3_environment_diagnostics/\n?? artifacts/v3_environment_diagnostics_mse/\n?? artifacts/v3_existing/\n?? artifacts/v3_existing_initial/\n?? artifacts/v3_existing_v1/\n?? artifacts/v3_initial_step_geometry/\n?? artifacts/v3_replay_analysis/\n?? artifacts/v3_replay_diagnostics/\n?? docs/v3_environment_audit.md\n?? docs/v3_learning_audit.md\n?? docs/v3_replay_diagnostics.md\n?? docs/v3_theory_audit.md\n?? scripts/analyze_v3_replay.py\n?? scripts/v3_audit_existing.py\n?? scripts/v3_environment_diagnostics.py\n?? scripts/v3_initial_step_geometry.py\n?? scripts/v3_replay_diagnostics.py",
+    "python": "3.12.14"
+  },
+  "config_sha256": "e6720b1316e9d197d6a9ffcce2c0d1be3c2099101c2e951bdfd4d32743e91ab6",
+  "script_sha256": "159dd526704e35c85fb8dcb3af595c979273bb4ac47d29897f5009d602ee60bd",
+  "probe": "512 independent Uniform[-1,1] contexts per seed; all actions; no feedback, rewards, or study outcomes read",
+  "formula": "||grad z||^2=||h||^2+||x||^2 sum_j[v_j h_j(1-h_j)]^2+I_hidden_bias sum_j[v_j h_j(1-h_j)]^2",
+  "response": "Delta z approximately -effective_weight*(s-r)*response_factor; MSE factor=rate*s*(1-s)*||grad z||^2, BCE.25 factor=.25*rate*||grad z||^2",
+  "limitations": "Local first-order response is not an exact finite update, function-distance norm, convergence rate, or reward estimate. Widths use the specified independently initialized networks, not nested common features.",
+  "outputs": {
+    "per_seed.csv": "452695288b68e357236641615e7dced56dba720a137e456a27552644507a49ee",
+    "aggregates.csv": "900fa3c68108f476f5845fb2ea6193990b74247240dc26982d56474cfc24b223"
+  }
+}
