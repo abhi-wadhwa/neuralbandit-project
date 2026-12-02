@@ -28,14 +28,31 @@ ROOT = Path(__file__).resolve().parents[2]
 
 
 def code_identity() -> dict:
-    files = sorted((ROOT / "src").rglob("*.py")) + [ROOT / "pyproject.toml", ROOT / "uv.lock"]
+    package = Path(__file__).resolve().parent
+    checkout = (ROOT / "src" / "neuralbandit").resolve() == package
+    base = ROOT if checkout else package.parent
+    files = (
+        sorted((ROOT / "src").rglob("*.py")) + [ROOT / "pyproject.toml", ROOT / "uv.lock"]
+        if checkout
+        else sorted(package.rglob("*.py"))
+    )
     digest = hashlib.sha256()
     for path in files:
         if path.exists():
-            digest.update(path.relative_to(ROOT).as_posix().encode())
+            digest.update(path.relative_to(base).as_posix().encode())
             digest.update(path.read_bytes())
+    if not checkout:
+        # Wheels have no source-checkout lockfile. Include installed distribution
+        # versions alongside package bytes instead of silently hashing nothing.
+        installed = sorted(
+            (dist.metadata.get("Name", ""), dist.version)
+            for dist in importlib.metadata.distributions()
+        )
+        digest.update(json.dumps(installed, separators=(",", ":")).encode())
 
     def git(*args):
+        if not checkout:
+            return None
         try:
             result = subprocess.run(
                 ["git", *args], cwd=ROOT, text=True, capture_output=True, timeout=5, check=False

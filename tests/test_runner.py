@@ -156,3 +156,26 @@ def test_seed_environment_changes_independently_from_algorithm(tmp_path):
     other["agent"].update(name="linucb", label="linucb")
     second = execute_run(other, tmp_path / "linear")
     assert first["data_hash"] == second["data_hash"]
+
+
+def test_installed_package_identity_tracks_code_and_dependencies(tmp_path, monkeypatch):
+    from types import SimpleNamespace
+
+    import neuralbandit.runner as runner
+
+    package = tmp_path / "site-packages" / "neuralbandit"
+    package.mkdir(parents=True)
+    module = package / "runner.py"
+    module.write_text("version = 1\n")
+    monkeypatch.setattr(runner, "__file__", str(module))
+    monkeypatch.setattr(runner, "ROOT", tmp_path / "unrelated")
+    distributions = [SimpleNamespace(metadata={"Name": "numpy"}, version="2.0")]
+    monkeypatch.setattr(runner.importlib.metadata, "distributions", lambda: distributions)
+    first = runner.code_identity()
+    assert first == runner.code_identity()
+    assert first["git_revision"] is None
+    module.write_text("version = 2\n")
+    second = runner.code_identity()
+    assert first["code_hash"] != second["code_hash"]
+    distributions[0].version = "2.1"
+    assert second["code_hash"] != runner.code_identity()["code_hash"]

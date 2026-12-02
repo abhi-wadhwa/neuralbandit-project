@@ -4,8 +4,8 @@
     "total_rounds": 20400000,
     "requested_workers": 2,
     "recommended_worker_cap": 4,
-    "estimated_serial_hours": 0.9955663118709114,
-    "ideal_parallel_hours": 0.4977831559354557,
+    "estimated_serial_hours": 0.9951690186728281,
+    "ideal_parallel_hours": 0.49758450933641407,
     "estimated_checkpoint_disk_gib": 1.3000774383544922,
     "unprofiled_agents": [],
     "notes": [
@@ -19,8 +19,8 @@
     "total_rounds": 96000000,
     "requested_workers": 2,
     "recommended_worker_cap": 4,
-    "estimated_serial_hours": 5.077483816712368,
-    "ideal_parallel_hours": 2.538741908356184,
+    "estimated_serial_hours": 5.044097261614511,
+    "ideal_parallel_hours": 2.5220486308072556,
     "estimated_checkpoint_disk_gib": 3.774261474609375,
     "unprofiled_agents": [],
     "notes": [
@@ -34,8 +34,8 @@
     "total_rounds": 32000000,
     "requested_workers": 2,
     "recommended_worker_cap": 4,
-    "estimated_serial_hours": 2.1411158876179486,
-    "ideal_parallel_hours": 1.0705579438089743,
+    "estimated_serial_hours": 2.137059731953872,
+    "ideal_parallel_hours": 1.068529865976936,
     "estimated_checkpoint_disk_gib": 1.258087158203125,
     "unprofiled_agents": [],
     "notes": [
@@ -49,8 +49,8 @@
     "total_rounds": 250000000,
     "requested_workers": 2,
     "recommended_worker_cap": 4,
-    "estimated_serial_hours": 9.549128992285185,
-    "ideal_parallel_hours": 4.774564496142593,
+    "estimated_serial_hours": 9.435072498755929,
+    "ideal_parallel_hours": 4.7175362493779645,
     "estimated_checkpoint_disk_gib": 4.213571548461914,
     "unprofiled_agents": [],
     "notes": [

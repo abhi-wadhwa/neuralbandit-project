@@ -1,4 +1,5 @@
 """Five-bin binary encoding for the ten continuous CoverType features."""
+
 from __future__ import annotations
 
 from dataclasses import dataclass
@@ -43,10 +44,13 @@ class CoverTypeEncoder:
             raise ValueError("Encoder is not fitted")
         result = {
             "encoder": "covtype_quantile_onehot_v1",
-            "input_features": 54, "output_features": 94,
-            "quantiles": [0.2, 0.4, 0.6, 0.8], "quantile_method": "linear",
+            "input_features": 54,
+            "output_features": 94,
+            "quantiles": [0.2, 0.4, 0.6, 0.8],
+            "quantile_method": "linear",
             "cut_points": self.cut_points.tolist(),
-            "ties": "upper_bin", "duplicate_boundaries": "preserve_empty_bins",
+            "ties": "upper_bin",
+            "duplicate_boundaries": "preserve_empty_bins",
             "feature_order": "10 continuous features, 5 bins each; original 44 binary columns",
         }
         result["preprocessing_sha256"] = object_sha256(result)

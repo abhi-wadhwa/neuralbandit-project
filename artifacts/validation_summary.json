@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "code_hash": "94f76f169d6dcf16d4693c3b66c5973d26dedaab0c1d954513d03a3ffe8c9723",
+  "unit_tests_passed": 98,
+  "completed_runs": 109,
+  "online_rounds": 885000,
+  "unchanged_scientific_counters_vs_initial_validation": true,
+  "reports": {
+    "pilot_report": {
+      "valid": true,
+      "errors": [],
+      "output": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\final\\pilot_report"
+    },
+    "pipeline_report": {
+      "valid": true,
+      "errors": [],
+      "output": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\final\\pipeline_report"
+    }
+  },
+  "full_study_runs": 944,
+  "full_study_rounds": 398400000
+}

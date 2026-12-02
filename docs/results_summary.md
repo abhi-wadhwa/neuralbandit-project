@@ -4,10 +4,10 @@ Date: December 2, 2026. These are executed results, not expected outcomes. The i
 
 ## Build validation
 
-- 97 tests passed, including the optional independent PyTorch gradient oracle. Ruff lint and formatting checks passed.
+- 98 tests passed, including the optional independent PyTorch gradient oracle. Ruff lint and formatting checks passed.
 - Independent checks cover neural gradients, selector updates, chosen-action feedback isolation, deterministic worlds, checkpoint replay, strict configurations, frozen tuning selection, and report integrity.
-- 109 completed runs under `runs/validated`, totaling 885,000 online rounds, all using code hash `34002d113f7eb57ad754faaa0cbd83d998c3eea5efd9374eea2ce93e4995c52d`.
-- Source wheel built successfully. Python 3.12 and exact dependencies are captured by `uv.lock`.
+- 109 completed runs under `runs/final`, totaling 885,000 online rounds, all using code hash `94f76f169d6dcf16d4693c3b66c5973d26dedaab0c1d954513d03a3ffe8c9723`.
+- Source wheel built successfully; every source module was checked against the wheel and Git inventory. A separate 100-round execution from the extracted wheel passed outside the source checkout. Installed wheels hash their package bytes and installed distribution versions; source checkouts hash source files and the dependency lock. Python 3.12 and exact source-install dependencies are captured by `uv.lock`.
 
 | Executed suite | Runs | Total rounds | Purpose |
 |---|---:|---:|---|
@@ -19,7 +19,7 @@ Date: December 2, 2026. These are executed results, not expected outcomes. The i
 | Integration | 20 | 40,000 | All ten agent/selector variants on small synthetic streams |
 | **Total** | **109** | **885,000** | |
 
-The standalone smoke runs from earlier development use older source versions and are excluded from these counts. Integration and profiling runs check execution; they are not research comparisons.
+The standalone smoke runs and the earlier `runs/validated` suite use older source versions and are excluded from these counts. The final release rerun follows a packaging/provenance fix; learning algorithms were unchanged. Integration and profiling runs check execution; they are not research comparisons.
 
 ## What the pilots show
 
@@ -40,9 +40,9 @@ The tuned discounted selector underperformed original NB2 in every held-out pilo
 
 ## Inspect the evidence
 
-- [Initial pilot report](../runs/validated/pilot_report/results.md): 18 runs, reward/regret curves, paired comparisons, adaptation diagnostics.
-- [Held-out pipeline report](../runs/validated/pipeline_report/results.md): 48 runs across four environments.
-- [Frozen pilot selection](../runs/validated/pipeline_selection.json).
+- [Initial pilot report](../runs/final/pilot_report/results.md): 18 runs, reward/regret curves, paired comparisons, adaptation diagnostics.
+- [Held-out pipeline report](../runs/final/pipeline_report/results.md): 48 runs across four environments.
+- [Frozen pilot selection](../runs/final/pipeline_selection.json).
 - Each suite retains its sweep manifest; each run retains resolved configuration, summary, checkpoint, metrics, and diagnostics.
 
 Both reports passed strict integrity verification. An independent agent recomputed pilot counters and change windows from checkpoints, checked the tuning scores and disjoint seed sets, and visually reviewed figures. Diagnostic network scores are sparse single-context snapshots, not estimates of average expert quality. Plot bands show one sample standard deviation, not confidence intervals.
@@ -50,12 +50,12 @@ Both reports passed strict integrity verification. An independent agent recomput
 These links refer to local generated artifacts, which are excluded from Git. Report integrity records point to the original run locations. On another machine, regenerate reports from its runs instead of treating copied absolute paths as portable evidence.
 
 ```powershell
-uv run --frozen neuralbandit verify --report runs/validated/pilot_report
-uv run --frozen neuralbandit verify --report runs/validated/pipeline_report
+uv run --frozen neuralbandit verify --report runs/final/pilot_report
+uv run --frozen neuralbandit verify --report runs/final/pipeline_report
 ```
 
 ## Remaining research work
 
-The full 844-run matrix (398.4 million rounds), historical long-horizon replication, main ablations, and final ACM manuscript have not been completed. The short pipeline selection is not a substitute for the full tuning plan. The reproducibility contract documents unresolved source-paper conventions; no exact-reproduction or novelty claim is made.
+The full 944-run matrix (398.4 million rounds), historical long-horizon replication, main ablations, and final ACM manuscript have not been completed. The short pipeline selection is not a substitute for the full tuning plan. The reproducibility contract documents unresolved source-paper conventions; no exact-reproduction or novelty claim is made.
 
 Run the declared full plan before drawing a main conclusion. If the negative result persists, investigate whether selector forgetting can help when the neural experts themselves adapt slowly, and whether the environment causes meaningful changes in expert ranking. A changed method or environment requires a new versioned experiment plan and fresh evaluation seeds; do not optimize on these held-out pilot results and continue calling them unseen data.

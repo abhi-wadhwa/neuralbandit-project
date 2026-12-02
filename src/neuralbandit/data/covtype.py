@@ -1,4 +1,5 @@
 """Official UCI CoverType downloader and checked local cache."""
+
 from __future__ import annotations
 
 import gzip
@@ -36,9 +37,15 @@ def prepare_covtype(output: str | Path, *, download: bool = True) -> dict:
         partial = output / "covertype.zip.part"
         try:
             if shutil.which("curl"):
-                subprocess.run(["curl", "-fL", "--retry", "2", "--max-time", "120", URL, "-o", str(partial)], check=True)
+                subprocess.run(
+                    ["curl", "-fL", "--retry", "2", "--max-time", "120", URL, "-o", str(partial)],
+                    check=True,
+                )
             else:
-                with urllib.request.urlopen(URL, timeout=120) as response, partial.open("wb") as target:
+                with (
+                    urllib.request.urlopen(URL, timeout=120) as response,
+                    partial.open("wb") as target,
+                ):
                     shutil.copyfileobj(response, target)
             partial.replace(archive_path)
         finally:
@@ -63,14 +70,19 @@ def prepare_covtype(output: str | Path, *, download: bool = True) -> dict:
     np.savez_compressed(temporary, x=x, y=y)
     temporary.replace(array_path)
     manifest = {
-        "schema_version": 1, "dataset": "UCI CoverType", "source_url": URL,
+        "schema_version": 1,
+        "dataset": "UCI CoverType",
+        "source_url": URL,
         "source_page": "https://archive.ics.uci.edu/dataset/31/covertype",
         "prepared_utc": datetime.now(UTC).isoformat(),
-        "rows": EXPECTED_ROWS, "raw_features": 54, "num_actions": 7,
+        "rows": EXPECTED_ROWS,
+        "raw_features": 54,
+        "num_actions": 7,
         "label_mapping": {str(i): i - 1 for i in range(1, 8)},
         "archive_sha256": file_sha256(archive_path),
         "array_file_sha256": file_sha256(array_path),
-        "features_sha256": array_sha256(x), "labels_sha256": array_sha256(y),
+        "features_sha256": array_sha256(x),
+        "labels_sha256": array_sha256(y),
     }
     write_json_atomic(manifest_path, manifest)
     return manifest

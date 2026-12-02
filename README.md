@@ -2,7 +2,7 @@
 
 A CPU-first research implementation for testing whether discounting EXP3 model-selection evidence improves adaptation in a neural contextual bandit. The primary comparison changes the selector's retention factor while keeping the neural committee and its selected-action updates fixed.
 
-**Status (December 2, 2026):** implemented and validated with 97 passing tests and 109 completed runs (885,000 online rounds). The short held-out study does not show an improvement from discounting. The full research sweep and manuscript remain outstanding. See the [results summary](docs/results_summary.md) and [compute profile](docs/compute_profile.md).
+**Status (December 2, 2026):** implemented and validated with 98 passing tests and 109 completed runs (885,000 online rounds). The short held-out study does not show an improvement from discounting. The full research sweep and manuscript remain outstanding. See the [results summary](docs/results_summary.md) and [compute profile](docs/compute_profile.md).
 
 ## Start here
 
@@ -35,7 +35,7 @@ For an orchestrated run that handles tuning, freezing, evaluation, reports, and 
 uv run --frozen python scripts/run_study.py --stage pipeline --jobs 2 --output runs/my_pipeline
 ```
 
-Available stages are `smoke`, `pilot`, `pipeline`, and `full`. Repeating the same command resumes completed work. `full` schedules 844 runs and 398.4 million rounds; inspect the compute profile first. The completed local pilot reports are under `runs/validated/pilot_report` and `runs/validated/pipeline_report`.
+Available stages are `smoke`, `pilot`, `pipeline`, and `full`. Repeating the same command resumes completed work. `full` schedules 944 runs and 398.4 million rounds; inspect the compute profile first. The completed local pilot reports are under `runs/final/pilot_report` and `runs/final/pipeline_report`.
 
 ## What is implemented
 
