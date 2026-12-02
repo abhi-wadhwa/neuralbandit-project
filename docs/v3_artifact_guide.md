@@ -17,7 +17,7 @@ The first environment probe under `artifacts/v3_environment_diagnostics` is an e
 
 Raw online checkpoints and trajectories are local under ignored `runs/`. Raw replay logs, final parameter arrays, and evaluation predictions are local NPZ files and are excluded from version control. Their hashes are retained in tracked manifests/plans, and deterministic scripts recreate them. The code archive therefore includes compact evidence, scripts, settings and source snapshots, not all raw arrays. An artifact verifier needing raw files should be run after regenerating that cohort; do not mistake a missing local input for a failed numerical check.
 
-Inspect each script's `--help` and its recorded plan for exact flags. The oracle MSE experiment's historical executed script differs from the preliminary diagnostic; the authoritative plan binds that version. Install the optional PyTorch oracle dependency for the oracle capacity and initialization geometry checks.
+Inspect each script's `--help` and its recorded plan for exact flags. The oracle MSE experiment precedes the v3 source freeze; its exact historical dependencies and reproduction checkout are documented in the [environment audit](v3_environment_audit.md). The executed MSE script differs from the preliminary diagnostic, and its plan binds that version. Install the optional PyTorch oracle dependency for the oracle capacity and initialization geometry checks.
 
 ```powershell
 uv sync --frozen --extra oracle
@@ -29,3 +29,5 @@ uv run --frozen neuralbandit sweep --config configs/development_v3.yaml --jobs 2
 Development and confirmation are separate scientific stages. Reproducing a previously frozen confirmation uses its recorded configuration; designing a new candidate requires new development and new untouched confirmation seeds. Do not regenerate a selection by inspecting final outcomes.
 
 Online run seeds and direct diagnostic world seeds use different RNG namespaces. A run labeled 5000 is not the same world as an oracle/replay world labeled 5000. Comparisons are paired within each declared study only. The online saturation threshold is `1e-6`/`1-1e-6`; oracle/replay diagnostics use `.01`/`.99`. Keep these definitions visible when comparing tables.
+
+The completed local evidence passed `scripts/verify_v3_evidence.py --output artifacts/v3_validation.json`: 2,169 distinct files matched their recorded hashes. This verifier expects the original local raw arrays and provenance paths; a fresh reproduction should generate its own analysis manifests. It checks artifact integrity, not scientific novelty or external validity.

@@ -1,0 +1,3602 @@
+{
+  "schema_version": 1,
+  "mode": "final",
+  "n_runs": 160,
+  "source_hash": "d8ea6a42b9a19d5cf1a067c226775260936c642d0a8bec5ee0e1f4a3c585c653",
+  "baseline": "v2_marginal",
+  "primary": {
+    "environment": "synthetic_irregular",
+    "baseline": "v2_marginal",
+    "candidate": "unweighted_mse",
+    "metric": "regret",
+    "primary": true,
+    "direction": "positive favors candidate",
+    "n_pairs": 20,
+    "mean_benefit": 654.4355891940553,
+    "ci_low": 571.806831545173,
+    "ci_high": 735.4065465259671,
+    "wins": 20,
+    "ties": 0,
+    "losses": 0,
+    "exact_sign_p": 1.9073486328125e-06,
+    "holm_secondary_p": null,
+    "seeds": "6000;6001;6002;6003;6004;6005;6006;6007;6008;6009;6010;6011;6012;6013;6014;6015;6016;6017;6018;6019",
+    "seed_benefits": "632.9592538035754;975.98066183846;741.5778585963044;488.88397687841416;756.1841730954502;515.1082147408979;1025.1954526800832;671.7603794869874;458.58883928927753;837.5189831847001;607.5714451055701;735.3148650269959;680.865117830811;177.70896558342702;505.21916495666164;815.5512750359972;557.3810462699462;660.4137964521483;608.9918794150644;635.9364346103321"
+  },
+  "primary_rule_supported": true,
+  "selection": null,
+  "secondary_holm_family_size": 9,
+  "comparisons": [
+    {
+      "environment": "synthetic_irregular",
+      "baseline": "linucb",
+      "candidate": "unweighted_mse",
+      "metric": "regret",
+      "primary": false,
+      "direction": "positive favors candidate",
+      "n_pairs": 20,
+      "mean_benefit": -321.49630678450563,
+      "ci_low": -379.83860351173865,
+      "ci_high": -264.6777484243033,
+      "wins": 0,
+      "ties": 0,
+      "losses": 20,
+      "exact_sign_p": 1.9073486328125e-06,
+      "holm_secondary_p": 1.71661376953125e-05,
+      "seeds": "6000;6001;6002;6003;6004;6005;6006;6007;6008;6009;6010;6011;6012;6013;6014;6015;6016;6017;6018;6019",
+      "seed_benefits": "-451.3903395266243;-274.5907057463278;-294.38939346671623;-577.153746543765;-200.244501817539;-286.4971218672563;-342.25454495068334;-477.28680045847887;-546.7582443231277;-377.3096389432567;-104.38219870381863;-284.92327409653353;-89.36667126806469;-481.2617442203309;-294.22808080255936;-296.2953548351056;-261.8592016751704;-345.63631667501386;-301.7757670265505;-142.32248874318884"
+    },
+    {
+      "environment": "synthetic_irregular",
+      "baseline": "linucb",
+      "candidate": "unweighted_mse",
+      "metric": "reward",
+      "primary": false,
+      "direction": "positive favors candidate",
+      "n_pairs": 20,
+      "mean_benefit": -309.6,
+      "ci_low": -378.95124999999996,
+      "ci_high": -242.24875000000003,
+      "wins": 0,
+      "ties": 0,
+      "losses": 20,
+      "exact_sign_p": 1.9073486328125e-06,
+      "holm_secondary_p": null,
+      "seeds": "6000;6001;6002;6003;6004;6005;6006;6007;6008;6009;6010;6011;6012;6013;6014;6015;6016;6017;6018;6019",
+      "seed_benefits": "-380.0;-433.0;-233.0;-476.0;-238.0;-260.0;-335.0;-508.0;-488.0;-398.0;-26.0;-233.0;-76.0;-661.0;-287.0;-246.0;-220.0;-225.0;-394.0;-75.0"
+    },
+    {
+      "environment": "synthetic_irregular",
+      "baseline": "normalized_mse",
+      "candidate": "unweighted_mse",
+      "metric": "regret",
+      "primary": false,
+      "direction": "positive favors candidate",
+      "n_pairs": 20,
+      "mean_benefit": 707.6414538548339,
+      "ci_low": 655.2752549608389,
+      "ci_high": 758.6248862900414,
+      "wins": 20,
+      "ties": 0,
+      "losses": 0,
+      "exact_sign_p": 1.9073486328125e-06,
+      "holm_secondary_p": 1.71661376953125e-05,
+      "seeds": "6000;6001;6002;6003;6004;6005;6006;6007;6008;6009;6010;6011;6012;6013;6014;6015;6016;6017;6018;6019",
+      "seed_benefits": "739.6083264002127;738.5173993504727;748.4862488079193;683.0208495591773;770.2259500599885;433.4311212319376;976.8243281961963;574.3053284945063;558.8898924769301;729.5245333249513;692.402323267751;741.2399057684238;853.3969908353297;613.1748608659636;521.3333390329117;816.9491547232824;749.0570748834434;680.4972759187399;794.5121897310878;737.4319841674542"
+    },
+    {
+      "environment": "synthetic_irregular",
+      "baseline": "normalized_mse",
+      "candidate": "unweighted_mse",
+      "metric": "reward",
+      "primary": false,
+      "direction": "positive favors candidate",
+      "n_pairs": 20,
+      "mean_benefit": 704.4,
+      "ci_low": 654.9,
+      "ci_high": 753.2,
+      "wins": 20,
+      "ties": 0,
+      "losses": 0,
+      "exact_sign_p": 1.9073486328125e-06,
+      "holm_secondary_p": null,
+      "seeds": "6000;6001;6002;6003;6004;6005;6006;6007;6008;6009;6010;6011;6012;6013;6014;6015;6016;6017;6018;6019",
+      "seed_benefits": "725.0;751.0;762.0;638.0;734.0;477.0;917.0;608.0;592.0;667.0;658.0;788.0;855.0;526.0;566.0;838.0;846.0;710.0;750.0;680.0"
+    },
+    {
+      "environment": "synthetic_irregular",
+      "baseline": "v2_marginal",
+      "candidate": "linucb",
+      "metric": "regret",
+      "primary": false,
+      "direction": "positive favors candidate",
+      "n_pairs": 20,
+      "mean_benefit": 975.9318959785608,
+      "ci_low": 894.2556062638963,
+      "ci_high": 1061.889622805003,
+      "wins": 20,
+      "ties": 0,
+      "losses": 0,
+      "exact_sign_p": 1.9073486328125e-06,
+      "holm_secondary_p": 1.71661376953125e-05,
+      "seeds": "6000;6001;6002;6003;6004;6005;6006;6007;6008;6009;6010;6011;6012;6013;6014;6015;6016;6017;6018;6019",
+      "seed_benefits": "1084.3495933301997;1250.5713675847878;1035.9672520630206;1066.0377234221792;956.4286749129892;801.6053366081542;1367.4499976307666;1149.0471799454663;1005.3470836124052;1214.8286221279568;711.9536438093887;1020.2381391235294;770.2317890988757;658.9707098037579;799.447245759221;1111.8466298711028;819.2402479451166;1006.0501131271621;910.7676464416149;778.2589233535209"
+    },
+    {
+      "environment": "synthetic_irregular",
+      "baseline": "v2_marginal",
+      "candidate": "linucb",
+      "metric": "reward",
+      "primary": false,
+      "direction": "positive favors candidate",
+      "n_pairs": 20,
+      "mean_benefit": 974.25,
+      "ci_low": 887.55,
+      "ci_high": 1066.0,
+      "wins": 20,
+      "ties": 0,
+      "losses": 0,
+      "exact_sign_p": 1.9073486328125e-06,
+      "holm_secondary_p": null,
+      "seeds": "6000;6001;6002;6003;6004;6005;6006;6007;6008;6009;6010;6011;6012;6013;6014;6015;6016;6017;6018;6019",
+      "seed_benefits": "1002.0;1373.0;996.0;1090.0;915.0;777.0;1278.0;1226.0;1133.0;1255.0;699.0;1006.0;778.0;721.0;838.0;1103.0;865.0;840.0;876.0;714.0"
+    },
+    {
+      "environment": "synthetic_irregular",
+      "baseline": "v2_marginal",
+      "candidate": "normalized_mse",
+      "metric": "regret",
+      "primary": false,
+      "direction": "positive favors candidate",
+      "n_pairs": 20,
+      "mean_benefit": -53.20586466077877,
+      "ci_low": -117.23817591699182,
+      "ci_high": 6.793901174056342,
+      "wins": 5,
+      "ties": 0,
+      "losses": 15,
+      "exact_sign_p": 0.04138946533203125,
+      "holm_secondary_p": 0.0827789306640625,
+      "seeds": "6000;6001;6002;6003;6004;6005;6006;6007;6008;6009;6010;6011;6012;6013;6014;6015;6016;6017;6018;6019",
+      "seed_benefits": "-106.64907259663732;237.46326248798732;-6.908390211614915;-194.1368726807632;-14.041776964538258;81.6770935089603;48.37112448388689;97.45505099248112;-100.30105318765254;107.99444985974878;-84.83087816218085;-5.9250407414278925;-172.53187300451873;-435.4658952825366;-16.114174076250038;-1.39787968728524;-191.67602861349724;-20.083479466591598;-185.52031031602337;-101.4955495571221"
+    },
+    {
+      "environment": "synthetic_irregular",
+      "baseline": "v2_marginal",
+      "candidate": "normalized_mse",
+      "metric": "reward",
+      "primary": false,
+      "direction": "positive favors candidate",
+      "n_pairs": 20,
+      "mean_benefit": -39.75,
+      "ci_low": -110.40249999999999,
+      "ci_high": 21.801249999999982,
+      "wins": 9,
+      "ties": 0,
+      "losses": 11,
+      "exact_sign_p": 0.8238029479980469,
+      "holm_secondary_p": null,
+      "seeds": "6000;6001;6002;6003;6004;6005;6006;6007;6008;6009;6010;6011;6012;6013;6014;6015;6016;6017;6018;6019",
+      "seed_benefits": "-103.0;189.0;1.0;-24.0;-57.0;40.0;26.0;110.0;53.0;190.0;15.0;-15.0;-153.0;-466.0;-15.0;19.0;-201.0;-95.0;-268.0;-41.0"
+    },
+    {
+      "environment": "synthetic_irregular",
+      "baseline": "v2_marginal",
+      "candidate": "unweighted_mse",
+      "metric": "regret",
+      "primary": true,
+      "direction": "positive favors candidate",
+      "n_pairs": 20,
+      "mean_benefit": 654.4355891940553,
+      "ci_low": 571.806831545173,
+      "ci_high": 735.4065465259671,
+      "wins": 20,
+      "ties": 0,
+      "losses": 0,
+      "exact_sign_p": 1.9073486328125e-06,
+      "holm_secondary_p": null,
+      "seeds": "6000;6001;6002;6003;6004;6005;6006;6007;6008;6009;6010;6011;6012;6013;6014;6015;6016;6017;6018;6019",
+      "seed_benefits": "632.9592538035754;975.98066183846;741.5778585963044;488.88397687841416;756.1841730954502;515.1082147408979;1025.1954526800832;671.7603794869874;458.58883928927753;837.5189831847001;607.5714451055701;735.3148650269959;680.865117830811;177.70896558342702;505.21916495666164;815.5512750359972;557.3810462699462;660.4137964521483;608.9918794150644;635.9364346103321"
+    },
+    {
+      "environment": "synthetic_irregular",
+      "baseline": "v2_marginal",
+      "candidate": "unweighted_mse",
+      "metric": "reward",
+      "primary": false,
+      "direction": "positive favors candidate",
+      "n_pairs": 20,
+      "mean_benefit": 664.65,
+      "ci_low": 576.34875,
+      "ci_high": 740.5524999999999,
+      "wins": 20,
+      "ties": 0,
+      "losses": 0,
+      "exact_sign_p": 1.9073486328125e-06,
+      "holm_secondary_p": null,
+      "seeds": "6000;6001;6002;6003;6004;6005;6006;6007;6008;6009;6010;6011;6012;6013;6014;6015;6016;6017;6018;6019",
+      "seed_benefits": "622.0;940.0;763.0;614.0;677.0;517.0;943.0;718.0;645.0;857.0;673.0;773.0;702.0;60.0;551.0;857.0;645.0;615.0;482.0;639.0"
+    },
+    {
+      "environment": "synthetic_stationary",
+      "baseline": "linucb",
+      "candidate": "unweighted_mse",
+      "metric": "regret",
+      "primary": false,
+      "direction": "positive favors candidate",
+      "n_pairs": 20,
+      "mean_benefit": -1287.454482996112,
+      "ci_low": -1386.0897345672545,
+      "ci_high": -1190.0165759567542,
+      "wins": 0,
+      "ties": 0,
+      "losses": 20,
+      "exact_sign_p": 1.9073486328125e-06,
+      "holm_secondary_p": 1.71661376953125e-05,
+      "seeds": "6000;6001;6002;6003;6004;6005;6006;6007;6008;6009;6010;6011;6012;6013;6014;6015;6016;6017;6018;6019",
+      "seed_benefits": "-1207.7759002240948;-1018.5925378672904;-867.3308854205482;-1412.8153824773558;-1048.0016329983937;-1437.8779568102095;-1112.616878287691;-1553.4376119330418;-1779.269537445848;-1356.371122349678;-1276.7032333214015;-1112.6799164770182;-992.0365273050097;-1522.094680962669;-1351.8806589319975;-1252.56212888777;-1439.1934570233248;-1565.4380348531377;-1361.208135998284;-1081.2034403474722"
+    },
+    {
+      "environment": "synthetic_stationary",
+      "baseline": "linucb",
+      "candidate": "unweighted_mse",
+      "metric": "reward",
+      "primary": false,
+      "direction": "positive favors candidate",
+      "n_pairs": 20,
+      "mean_benefit": -1274.35,
+      "ci_low": -1378.9012500000001,
+      "ci_high": -1175.1462500000002,
+      "wins": 0,
+      "ties": 0,
+      "losses": 20,
+      "exact_sign_p": 1.9073486328125e-06,
+      "holm_secondary_p": null,
+      "seeds": "6000;6001;6002;6003;6004;6005;6006;6007;6008;6009;6010;6011;6012;6013;6014;6015;6016;6017;6018;6019",
+      "seed_benefits": "-1032.0;-1126.0;-872.0;-1285.0;-1065.0;-1406.0;-1168.0;-1501.0;-1794.0;-1352.0;-1172.0;-1236.0;-861.0;-1677.0;-1359.0;-1216.0;-1463.0;-1480.0;-1359.0;-1063.0"
+    },
+    {
+      "environment": "synthetic_stationary",
+      "baseline": "normalized_mse",
+      "candidate": "unweighted_mse",
+      "metric": "regret",
+      "primary": false,
+      "direction": "positive favors candidate",
+      "n_pairs": 20,
+      "mean_benefit": 813.4889033823209,
+      "ci_low": 727.2822985460247,
+      "ci_high": 896.0341715499131,
+      "wins": 20,
+      "ties": 0,
+      "losses": 0,
+      "exact_sign_p": 1.9073486328125e-06,
+      "holm_secondary_p": 1.71661376953125e-05,
+      "seeds": "6000;6001;6002;6003;6004;6005;6006;6007;6008;6009;6010;6011;6012;6013;6014;6015;6016;6017;6018;6019",
+      "seed_benefits": "447.715103243376;893.8974911373507;584.9434709210191;881.9400855660738;418.45230124152044;1017.6627793892424;906.7034628976044;956.3710467094807;863.9138906135668;883.2153637342251;601.9262415069857;748.6347175904066;1028.37101197401;940.1935145159355;1165.4357549048618;655.0368489281411;837.6226153650123;833.4293260082163;958.0331166899355;646.2799247094554"
+    },
+    {
+      "environment": "synthetic_stationary",
+      "baseline": "normalized_mse",
+      "candidate": "unweighted_mse",
+      "metric": "reward",
+      "primary": false,
+      "direction": "positive favors candidate",
+      "n_pairs": 20,
+      "mean_benefit": 802.1,
+      "ci_low": 705.45,
+      "ci_high": 898.15,
+      "wins": 20,
+      "ties": 0,
+      "losses": 0,
+      "exact_sign_p": 1.9073486328125e-06,
+      "holm_secondary_p": null,
+      "seeds": "6000;6001;6002;6003;6004;6005;6006;6007;6008;6009;6010;6011;6012;6013;6014;6015;6016;6017;6018;6019",
+      "seed_benefits": "428.0;900.0;480.0;798.0;384.0;1019.0;838.0;1013.0;896.0;897.0;575.0;662.0;1184.0;904.0;1246.0;765.0;774.0;760.0;850.0;669.0"
+    },
+    {
+      "environment": "synthetic_stationary",
+      "baseline": "v2_marginal",
+      "candidate": "linucb",
+      "metric": "regret",
+      "primary": false,
+      "direction": "positive favors candidate",
+      "n_pairs": 20,
+      "mean_benefit": 2021.299737071919,
+      "ci_low": 1852.8743898155715,
+      "ci_high": 2186.748230248198,
+      "wins": 20,
+      "ties": 0,
+      "losses": 0,
+      "exact_sign_p": 1.9073486328125e-06,
+      "holm_secondary_p": 1.71661376953125e-05,
+      "seeds": "6000;6001;6002;6003;6004;6005;6006;6007;6008;6009;6010;6011;6012;6013;6014;6015;6016;6017;6018;6019",
+      "seed_benefits": "1651.7437733740821;1666.7773351971896;1402.8503360430643;1955.145153072786;1332.5378451715233;2420.9861300289554;1584.7519288621795;2483.819197539176;2472.206284484945;2336.0843580626515;1747.5792785478407;1958.858160431559;2083.62411773531;2382.2536110689193;2422.328838504579;2008.1727956623342;2227.923901526472;2283.0613919636676;2500.884477843012;1504.4058263181264"
+    },
+    {
+      "environment": "synthetic_stationary",
+      "baseline": "v2_marginal",
+      "candidate": "linucb",
+      "metric": "reward",
+      "primary": false,
+      "direction": "positive favors candidate",
+      "n_pairs": 20,
+      "mean_benefit": 2002.5,
+      "ci_low": 1831.0475,
+      "ci_high": 2171.16,
+      "wins": 20,
+      "ties": 0,
+      "losses": 0,
+      "exact_sign_p": 1.9073486328125e-06,
+      "holm_secondary_p": null,
+      "seeds": "6000;6001;6002;6003;6004;6005;6006;6007;6008;6009;6010;6011;6012;6013;6014;6015;6016;6017;6018;6019",
+      "seed_benefits": "1490.0;1730.0;1343.0;1787.0;1341.0;2388.0;1648.0;2538.0;2489.0;2295.0;1714.0;2016.0;2053.0;2357.0;2471.0;1971.0;2260.0;2212.0;2436.0;1511.0"
+    },
+    {
+      "environment": "synthetic_stationary",
+      "baseline": "v2_marginal",
+      "candidate": "normalized_mse",
+      "metric": "regret",
+      "primary": false,
+      "direction": "positive favors candidate",
+      "n_pairs": 20,
+      "mean_benefit": -79.6436493065141,
+      "ci_low": -148.99535931796726,
+      "ci_high": -17.538895900415675,
+      "wins": 5,
+      "ties": 0,
+      "losses": 15,
+      "exact_sign_p": 0.04138946533203125,
+      "holm_secondary_p": 0.0827789306640625,
+      "seeds": "6000;6001;6002;6003;6004;6005;6006;6007;6008;6009;6010;6011;6012;6013;6014;6015;6016;6017;6018;6019",
+      "seed_benefits": "-3.74723009338868;-245.71269380745161;-49.42402029850291;-339.6103149706437;-133.91608906839087;-34.5546061704963;-434.5684123231158;-25.989461103346457;-170.97714357446966;96.49787197874821;-131.05019628054652;97.54352636413432;63.216578456290335;-80.03458440968507;-94.98757533228036;100.57381784642303;-48.892170861865;-115.8059688976864;181.64322515479262;-223.0775387388012"
+    },
+    {
+      "environment": "synthetic_stationary",
+      "baseline": "v2_marginal",
+      "candidate": "normalized_mse",
+      "metric": "reward",
+      "primary": false,
+      "direction": "positive favors candidate",
+      "n_pairs": 20,
+      "mean_benefit": -73.95,
+      "ci_low": -141.10249999999996,
+      "ci_high": -10.297500000000037,
+      "wins": 7,
+      "ties": 0,
+      "losses": 13,
+      "exact_sign_p": 0.26317596435546875,
+      "holm_secondary_p": null,
+      "seeds": "6000;6001;6002;6003;6004;6005;6006;6007;6008;6009;6010;6011;6012;6013;6014;6015;6016;6017;6018;6019",
+      "seed_benefits": "30.0;-296.0;-9.0;-296.0;-108.0;-37.0;-358.0;24.0;-201.0;46.0;-33.0;118.0;8.0;-224.0;-134.0;-10.0;23.0;-28.0;227.0;-221.0"
+    },
+    {
+      "environment": "synthetic_stationary",
+      "baseline": "v2_marginal",
+      "candidate": "unweighted_mse",
+      "metric": "regret",
+      "primary": false,
+      "direction": "positive favors candidate",
+      "n_pairs": 20,
+      "mean_benefit": 733.8452540758068,
+      "ci_low": 628.303786563911,
+      "ci_high": 841.4700065399887,
+      "wins": 20,
+      "ties": 0,
+      "losses": 0,
+      "exact_sign_p": 1.9073486328125e-06,
+      "holm_secondary_p": 1.71661376953125e-05,
+      "seeds": "6000;6001;6002;6003;6004;6005;6006;6007;6008;6009;6010;6011;6012;6013;6014;6015;6016;6017;6018;6019",
+      "seed_benefits": "443.9678731499873;648.1847973298991;535.5194506225162;542.3297705954301;284.53621217312957;983.1081732187461;472.13505057448856;930.3815856061342;692.9367470390971;979.7132357129733;470.87604522643915;846.1782439545409;1091.5875904303002;860.1589301062504;1070.4481795725815;755.6106667745642;788.7304445031473;717.6233571105299;1139.676341844728;423.2023859706542"
+    },
+    {
+      "environment": "synthetic_stationary",
+      "baseline": "v2_marginal",
+      "candidate": "unweighted_mse",
+      "metric": "reward",
+      "primary": false,
+      "direction": "positive favors candidate",
+      "n_pairs": 20,
+      "mean_benefit": 728.15,
+      "ci_low": 621.49625,
+      "ci_high": 839.75375,
+      "wins": 20,
+      "ties": 0,
+      "losses": 0,
+      "exact_sign_p": 1.9073486328125e-06,
+      "holm_secondary_p": null,
+      "seeds": "6000;6001;6002;6003;6004;6005;6006;6007;6008;6009;6010;6011;6012;6013;6014;6015;6016;6017;6018;6019",
+      "seed_benefits": "458.0;604.0;471.0;502.0;276.0;982.0;480.0;1037.0;695.0;943.0;542.0;780.0;1192.0;680.0;1112.0;755.0;797.0;732.0;1077.0;448.0"
+    }
+  ],
+  "warnings": [
+    "Online saturation means output probabilities below 1e-6 or above 1-1e-6. Replay/probe saturation at .01/.99 has a different threshold and cannot be compared directly.",
+    "Development selection uses final regret only; its selected score is not held-out evidence.",
+    "The normalized-MSE control isolates a K-fold update-scale change from the summed-IPS anchor; improvement over that anchor alone does not establish an objective or architecture innovation.",
+    "Unweighted training changes the behavior-weighted projection; it is not an unbiased estimate of the original summed-action objective.",
+    "BCE scale .25 matches half-MSE output gradient scale only at prediction .5. Hidden-bias variants use zero biases and matching initial weights.",
+    "Actual step norms include all updated parameters of the selected action. They depend on model width and parameterization and are not function-space changes or gradient variance.",
+    "Separate initial-step geometry probes measure local linearized sensitivity, not observed finite online updates; do not equate them with these all-round step-norm summaries.",
+    "Snapshot Brier, saturation, disagreement and current-bank gaps describe each evolving learner trajectory; they do not establish causal mechanisms or calibration.",
+    "Final Holm correction covers declared secondary regret contrasts only; realized reward, cost and diagnostic comparisons are descriptive. Bootstrap intervals are unadjusted.",
+    "Exact sign tests concern paired sign balance, not the mean-effect null. Preserve all seed effects and the locked primary decision rule.",
+    "No historical replication, real-data superiority, new regret guarantee, or broad superiority follows from this short synthetic study."
+  ],
+  "source_files": [
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\0544942a78dbe96e58e5\\summary.json",
+      "sha256": "8b75fd012f67bc40b7544dbcb6c1ac50d3725dd33611d607e2261bf06dc28d55",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\0544942a78dbe96e58e5\\metrics.csv",
+      "sha256": "7549f6ec28eacbc2aaf900abb91558a9d18aba17cb3e421522f7392ec7dd8b14",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\069b3a2192eca548887c\\summary.json",
+      "sha256": "1a2ce30ca62b536b4e0ca6ee90355c884c11be3ee6a0018c7ebd2c17d914088a",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\069b3a2192eca548887c\\metrics.csv",
+      "sha256": "0cc3b2feda76b182fb5f6a4eb78382909fae2e7e682a92438ce2917d59503631",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\0eb0046445f495364c85\\summary.json",
+      "sha256": "55a55b17c276e98f6f4b6fe8f3e76975ca8115b2ecfb57580d2508e28ab518b3",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\0eb0046445f495364c85\\metrics.csv",
+      "sha256": "4f6d209a8c561254068d33ceef45757b8624d11eb1d052622399b16195dcf993",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\0fdcc2e28cb96cd03b13\\summary.json",
+      "sha256": "a21995b725760b39bdb66cbfb78f0ed17af447cec30f66c17af83fbcfafa68d0",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\0fdcc2e28cb96cd03b13\\metrics.csv",
+      "sha256": "83afe74ff029fdb83d4fa62787bf5ed00be75b1289606dae181f0eae5ed114aa",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\11683abdbe9a102bbb3a\\summary.json",
+      "sha256": "1969c0d658c5776dacf97621ae4e138d527644b3435317e4e2da9608a5d12a9b",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\11683abdbe9a102bbb3a\\metrics.csv",
+      "sha256": "856e1eef5c6e8677d907a31b242583a70a0a651141dbc22528ef9cf7b7d91a31",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\11eb8ef106349c0060d1\\summary.json",
+      "sha256": "faafb09ed326d69b59976a0aec1c0836b27e5bcaf3b7c25f302e3061ce4d37fe",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\11eb8ef106349c0060d1\\metrics.csv",
+      "sha256": "3ba8341b0af6edc4178f5124d550b01d6462c80f7f3c65d529f491b36ca8a2d0",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\16bcb1d4b730344acbcd\\summary.json",
+      "sha256": "e1268c476d33fd80ac8f4f01fff256fb4de4e71bd38e053264f3907199b71ec7",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\16bcb1d4b730344acbcd\\metrics.csv",
+      "sha256": "2cce9dfa570809c3bab6020140a48af51210f6ebdf1b4914265e8aeecab46014",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\17f284ef5131873f9f20\\summary.json",
+      "sha256": "eb90846eabbedd804eb3216da5b49acac3d03eb6c66b39109ac881ed7975d11e",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\17f284ef5131873f9f20\\metrics.csv",
+      "sha256": "b7aa0c82de1c38990d5183ec9ee8a96620b41bce38518c414c07359f92a4f640",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\1ae1b212efda43f13dcf\\summary.json",
+      "sha256": "3a0a807f0d475c44f1869b0c177fa86924610b6c53ed669130560bef90da0911",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\1ae1b212efda43f13dcf\\metrics.csv",
+      "sha256": "4846dd83aae6d4b164947839072d17e9c75a9096941232981e2fbce3d00ab2b9",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\1ae33ca7639810add608\\summary.json",
+      "sha256": "91556f0f19869180243da5811c2bd9bbe3d117e98366aad3bac6baf183f5f2db",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\1ae33ca7639810add608\\metrics.csv",
+      "sha256": "f7f5b4e978185b029701dc0d405df29f5989a5f89a5e6d6f67797d77b831fb4f",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\1b33315e145665370816\\summary.json",
+      "sha256": "bc103ee90b982b2b07f4de897de92e32c1255a50262a601c17648f12d38373ab",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\1b33315e145665370816\\metrics.csv",
+      "sha256": "66009a0ee4fa1d9f4ffebf9ce1c592a5df1fca3b10c8bf8eec6b328f7d1d0a4b",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\1cd6bc163dc2fc995794\\summary.json",
+      "sha256": "c2abcaabd71570fd2293517053cadff6e4e9b6c37519554e8bc524db9c86d69f",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\1cd6bc163dc2fc995794\\metrics.csv",
+      "sha256": "c23169a476146382d7d9042809e1e6882db3e20122779435da57f198393af815",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\1d4cc3c8aafb55624c1f\\summary.json",
+      "sha256": "96946f59da091f7420ac1c947026324ed037bf85d6733024a828e8f8a9d43903",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\1d4cc3c8aafb55624c1f\\metrics.csv",
+      "sha256": "34c970c1c8f1da53035dc603657160a9e37cfa116a0ecfa66d6c556eb45d7244",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\1df285620487d63a0f1a\\summary.json",
+      "sha256": "1f17a62646ea89f1e8618faaa5e6b91a276d72d04788a2b7140796599f067dfc",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\1df285620487d63a0f1a\\metrics.csv",
+      "sha256": "ab9abea1470846df237c8f9059a762ea04ebfc750856a1ee545da275e8ff13e8",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\1ebc40a78ce93f7f1d1f\\summary.json",
+      "sha256": "1b1d025accfbba3de01e5e616138cfcdee693e0ce6037b8b344ce08e6c5e720b",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\1ebc40a78ce93f7f1d1f\\metrics.csv",
+      "sha256": "12e32c30a1b7dce91e3259814156d0d0189b8962522fb3832d52849b3897ec2c",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\2041beb2d430c320d367\\summary.json",
+      "sha256": "6ce41104d5919ef1340850a75c73e79ec4582a4ce8d8190c7502a8ca7058665f",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\2041beb2d430c320d367\\metrics.csv",
+      "sha256": "c8bb32c87b1aa2b7acca948cc5639a21d4695943d01439e4410a3a868fb5d823",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\204c790d35851b1bd0db\\summary.json",
+      "sha256": "3700fd506094afcd1fa77c46b43395e5269ccd16dacf387eacd91a2fe44b6c11",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\204c790d35851b1bd0db\\metrics.csv",
+      "sha256": "f41a0bcce2f17b55eeab039dd5b604c5908628d27b3656cfba062d5c273cf9b2",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\29d929206a81ccf8fadf\\summary.json",
+      "sha256": "9f03ceff38e2cc46c704681d9f114f08fc07df6d43a5b817fa3d029c984a3c4b",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\29d929206a81ccf8fadf\\metrics.csv",
+      "sha256": "f61b165a789818aa77af5ff328c216e0c52a7c893784b939c7068eba633950c9",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\2b4b6ac29df171b9a805\\summary.json",
+      "sha256": "aa112041948803c0e6c572b6342cdd917e43e25291e693f6d086e06edb60a7d2",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\2b4b6ac29df171b9a805\\metrics.csv",
+      "sha256": "1ccfea271eb36d00e961ec8a3f2863101890acd9a78c4a0046c7ab8439cb912b",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\2ba0158728c768ccd1e6\\summary.json",
+      "sha256": "3db74bc5432fc8afdbe724c72d8f97741334cac46aedf7f3f3e8dbf9873c0a3d",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\2ba0158728c768ccd1e6\\metrics.csv",
+      "sha256": "d790fb684c34223c9d225632f6a11837e85c9da53e63260b2a5355411241ae46",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\2bf6dfdb6b213270f358\\summary.json",
+      "sha256": "3c3ea70db8017651d9d877e6793e85f39bb25a14ae9963ff9d3645d168a50f98",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\2bf6dfdb6b213270f358\\metrics.csv",
+      "sha256": "def715658eb7ced9397499d2c105e0323470acfbfff50a32984fee7c9b1b039f",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\2d88aa0156e6d6ed593a\\summary.json",
+      "sha256": "6ab8341279da477249d163ff626688a2a7ea076c7b0298600a6e1296d7d5fc3d",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\2d88aa0156e6d6ed593a\\metrics.csv",
+      "sha256": "14bb82d0bc52cd9170909c597aa37f77fa2f905e9659fac50289dfdf34ce2f8e",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\304095e9c80b32aed0dc\\summary.json",
+      "sha256": "23222f52898f7f7cca024537e780911c7189bda132853cd98974c23e1332683f",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\304095e9c80b32aed0dc\\metrics.csv",
+      "sha256": "6319a4a98a65bb692b0db4496906c7f9d588e13834e1a1550c78a8433a01cb39",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\304dec4659f17dc722db\\summary.json",
+      "sha256": "234f2620d6d53b3f90699fea6989deeb45ac8be2bb503e67513e6d0b62e864a6",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\304dec4659f17dc722db\\metrics.csv",
+      "sha256": "c448b1654751134bc9bc99a7eae51fdaa129417dc3c85e877d99d570cb817797",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\30a958db59409f2af85a\\summary.json",
+      "sha256": "4f7c2a5322a62630f9386919a1bed9d6714f8eb38cfcbb7b589a7311134322d3",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\30a958db59409f2af85a\\metrics.csv",
+      "sha256": "da6df246e7401839a57aac8e1b3c8062745c62300eab34b6185ac337d314d7d9",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\356bb32aa3bc5a244cc0\\summary.json",
+      "sha256": "c24089c55281a5b8ad2aac5a9002fce9b8a3aa641620d9dc157ba73b6e499cb8",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\356bb32aa3bc5a244cc0\\metrics.csv",
+      "sha256": "b44ea567c831ac268075f00de775c8ac750d087d19775bfa887a8f069f1acd47",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\35ce9df40e349e0c2ef7\\summary.json",
+      "sha256": "ddd7e677da17f6bddca4d558b94aac1ac8722d6ea4a6cd4717511442a1c234cd",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\35ce9df40e349e0c2ef7\\metrics.csv",
+      "sha256": "6b8955bc78f3ec7f92442602c3e775aa74fddcee467d31e8753cbff89ec953f5",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\3643790f5e0c943d181e\\summary.json",
+      "sha256": "a58dd31ba6a39d0f9e4b00840a040bd78cbd4ed272cfc75443372c3c61088ceb",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\3643790f5e0c943d181e\\metrics.csv",
+      "sha256": "0f91aed5f55fd6bec733b3457a9bc63426fca1cfacb2f46f21f3e52d812dada4",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\38467dfaa2a7087c3d6b\\summary.json",
+      "sha256": "04309b5f28431c7dcc7b5a010472cae9ece217171928f7b27f3c5ca766432b3b",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\38467dfaa2a7087c3d6b\\metrics.csv",
+      "sha256": "2570850e913d4ca8e610acbc84b68b917dd33f92cc7f2bb1aa5c524e7a9eb9c3",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\3889be94a7093cd49aab\\summary.json",
+      "sha256": "3a656dd031e18c07e4a1af95b59d15e8c2db9941f4bb6f46a53e5da2f0203dcc",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\3889be94a7093cd49aab\\metrics.csv",
+      "sha256": "ed4faea9e8a704c4985ac080517445dd05269ac46e8d5699c497fcf6d49eb98e",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\39db57ce7d4e4968337c\\summary.json",
+      "sha256": "eceb74df15db1d7fe3093ad5c07e5dc8b149cd6f9e2069ecd056ecabd232fbb1",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\39db57ce7d4e4968337c\\metrics.csv",
+      "sha256": "b919d81bae3852e6875c338c850d914b1fa782d17d232612d8270a7fecb1ceba",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\3ac13eb687ce07d62d35\\summary.json",
+      "sha256": "1ef38c3c4830a3a622d0d9c5ce5bdfcd2e5bf1ef3734fd1f769e3f21592cd526",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\3ac13eb687ce07d62d35\\metrics.csv",
+      "sha256": "cf04e5d41d13365f0c6f21fdc382bd06ca27e2262af9475986e4042421837584",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\3be51d3ecc9ec5effc4a\\summary.json",
+      "sha256": "30a2f58a6a94f03b38ad411ce5c64847a000cae80d1a2a2114b6b196e47f97d2",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\3be51d3ecc9ec5effc4a\\metrics.csv",
+      "sha256": "571db853b1f83683cec653ecc472d5528e6c197c9c06776d5af2f09691d4bf7c",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\3c0fbcb58279d67ae55f\\summary.json",
+      "sha256": "a424852fbe0da26fb404fbf72ec346e2936ae9c48423b9340f1e2476171f93ee",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\3c0fbcb58279d67ae55f\\metrics.csv",
+      "sha256": "132d87f9bcbebc029e09c07d9105e0afbd0001882a82bb8705270394b522e30e",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\3c58c850b0999bea159c\\summary.json",
+      "sha256": "683451190fc385d99e04eb9e3c68bdb298d20acd6aec0063c8f92dc4e63bf77f",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\3c58c850b0999bea159c\\metrics.csv",
+      "sha256": "f6fb174a135f39f4f049417ece54afdd1c2efd602b16aeb9d73f0c10530efbbc",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\3cdd0d22c730403edb0c\\summary.json",
+      "sha256": "979abc4ab968f84f6e62b73c82a4fd3b1c4142f832578baae48fa0595a7ac0f3",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\3cdd0d22c730403edb0c\\metrics.csv",
+      "sha256": "c7aaa54b1c455937e5aca5054501682127de8ad3e3dbe2d57574b713d456c865",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\3f0211e6051086e9c059\\summary.json",
+      "sha256": "854f9d24a9b90b8ef6775054fef2ca1831770b4dd0de721e67024283e4aeb688",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\3f0211e6051086e9c059\\metrics.csv",
+      "sha256": "29b359d8e57bbf15121feb4177d0ef20105a21f65eed7f1a62f793c331705d2e",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\3fc0c9d9ae988d76f966\\summary.json",
+      "sha256": "d851336162be08fe72cc9e705950fdff7eb1bba4b33a7e90cc6fe60a8d08b484",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\3fc0c9d9ae988d76f966\\metrics.csv",
+      "sha256": "7b569ad2773dc55737ad486723a6e59bc6ac97294516fb788e2cf6811012dc87",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\408f753ac4016adbf4df\\summary.json",
+      "sha256": "3c825636e828d5a490001f0b8fce243000c5d17aff41dec3cccf71983da2508c",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\408f753ac4016adbf4df\\metrics.csv",
+      "sha256": "a0547c707b03ac015d779bd15d3e01c4add84df4e392b95e3964e9af849fee8e",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\449f044d7133ebcd7848\\summary.json",
+      "sha256": "8c942d9254a42da10c88a4eb89a09d27dd6734956077742b588a44384c6591fd",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\449f044d7133ebcd7848\\metrics.csv",
+      "sha256": "976827632c36b260fb764615d79919d40b711d55cf727e2d62a0a03e62f96f20",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\45de28e40be34311d2f3\\summary.json",
+      "sha256": "d2f4678dd0928e6eda4c896c826702abd98afe4bd119ee716f12b8bf2b8393f8",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\45de28e40be34311d2f3\\metrics.csv",
+      "sha256": "277ef9ef5bc58ef9794481629759b63cc7b38899ecb6a0780b79a99b8de100e2",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\49e8a5db3fa5c0ceaecd\\summary.json",
+      "sha256": "0a9aad70a6ba727b902c45fad1a476cfd39a45719ab3d0d64897177cf42ee1b4",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\49e8a5db3fa5c0ceaecd\\metrics.csv",
+      "sha256": "8498940c0aab85e60fa0f81e35d6a9b9ba8e8248da560eca1d89c5522bc2f141",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\4bb50362e87a5ef34a4f\\summary.json",
+      "sha256": "6ce41ae607c8599066c7347da4c68f35104a900596782f6423f784f4913935dd",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\4bb50362e87a5ef34a4f\\metrics.csv",
+      "sha256": "b958d415d05bee2719aa2659d697b880aedabe9e8260e6b28731136ac3662f73",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\4bb9eda49a1b5095a2fb\\summary.json",
+      "sha256": "424c50df56ad56eeac81cc6b69c33866046b6e1f1f1094989d360bc56338dd38",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\4bb9eda49a1b5095a2fb\\metrics.csv",
+      "sha256": "03c0d35b2709e7cc968a8d99667398ae07754736a1af0cd9b0c33a1c609042e2",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\4d6867d3d1f2915f916a\\summary.json",
+      "sha256": "541599527961911cc3c8e19c45a0a977c31883018ac44f486ac7d3c10f5bfc76",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\4d6867d3d1f2915f916a\\metrics.csv",
+      "sha256": "df44c7f1342e9ce7f7c9964fad2f581515db468e89c18e1bc10ec7d1c6d0e3ea",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\4f634a4dc6dd23df6201\\summary.json",
+      "sha256": "6dad7df5d049ec6666d11601a4530dbe46ec092f5120ba1bcaf29ddf62f715ff",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\4f634a4dc6dd23df6201\\metrics.csv",
+      "sha256": "55472d9984d9372e85ca01e8f09402b368eb8b576cc050fb4b85538aab12d427",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\52ba4efc055f85f66a40\\summary.json",
+      "sha256": "999185b2ff128520a743631eebecc7dd0c56f478adc84de8d10083d8bf7e3499",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\52ba4efc055f85f66a40\\metrics.csv",
+      "sha256": "80f75ea46c3d4714316b132f9bbf81ea7acc6319ca8e8149242c4eabeb57c887",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\546550be46847feb1b88\\summary.json",
+      "sha256": "98dcb6d49e69460b02ee7205c81e3dc0bfddb939178819f5ee1e9dab5a234684",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\546550be46847feb1b88\\metrics.csv",
+      "sha256": "f33d724c7b47c5dc851dc84bd8f5f5efcaf4c4e7f0763ae5a6bb00e7baf1ea0e",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\56537052f0ae8b115da5\\summary.json",
+      "sha256": "f71464c0339ec81c245897affc642aadf47865fa6117023a46fa21b2df79be89",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\56537052f0ae8b115da5\\metrics.csv",
+      "sha256": "b01470a46bb1ff46d953e2d2fad69470fd9dc0783d80fb86c8ac7d90faa42866",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\5af0d9d2ff4773025cd9\\summary.json",
+      "sha256": "abc410ba237c6d40b5d48b3ae195933fef1d28f6c7f7599b7244cdc1127f557d",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\5af0d9d2ff4773025cd9\\metrics.csv",
+      "sha256": "6a0a57690ec28b5a1654faf27df8cdc16589b1dfd2c89229ebd298b63482836a",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\5b4e794d84223e74c32f\\summary.json",
+      "sha256": "11832f5077aa36b7162c8d95faab7af5b2fe5515b5bed83f0f1340a4c34201d5",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\5b4e794d84223e74c32f\\metrics.csv",
+      "sha256": "8f42aaf8c68f0a06368204171cedc6b133eeb11696e7cc8baa09ae93f7506133",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\5cb10f320731ac859c6e\\summary.json",
+      "sha256": "e399dd3a842a3d5a68d14818a24e4c7a90b722cdfea270dfc5dd8282b45d9fa1",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\5cb10f320731ac859c6e\\metrics.csv",
+      "sha256": "e8c15d93609de709ab4991f1231e8c08c904a3760be7d6f4f082fd3daa053f92",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\5e82c56cbd4bfb179eb7\\summary.json",
+      "sha256": "b4cf12abcbf1f385edee7120bf39b9fd165057cff458f15246a95d2700babb0f",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\5e82c56cbd4bfb179eb7\\metrics.csv",
+      "sha256": "af9d45b6271d973349eaf7fd4e5bab0818cb2234fd6d8349336ff848aa60a7c9",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\5ee9782ea5b41174c8e7\\summary.json",
+      "sha256": "3a606d995b3e88d9c8456c0ba21da068eb6917ad6c43c7fa2431692bfdf760b0",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\5ee9782ea5b41174c8e7\\metrics.csv",
+      "sha256": "43f01b0b55c0208995de2a435e88c168cdd9f1be0f9d5f2001240aa6f274f3b7",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\618a99dc2c5da60910ca\\summary.json",
+      "sha256": "8cd8ed388abafe28cf16df4e5ab7896091fdb4316f0d07d4c6c7a1d0f9346f5b",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\618a99dc2c5da60910ca\\metrics.csv",
+      "sha256": "a49e5a48be910b28d40a1ec1164d1b4ad80c98f7fdeabdd6ffc13aca5ce64ecb",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\696a1f136c727b4eaf3d\\summary.json",
+      "sha256": "c7ce71b1e365e3b31b216d1f66257df0ecab7d9088c82cebce618e37a1321356",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\696a1f136c727b4eaf3d\\metrics.csv",
+      "sha256": "477b7c1ed58e147051d3c7453fa0192ac2f9f937bd1044c6e7e985ab66bfa9a4",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\6abae5cba6742ab4e311\\summary.json",
+      "sha256": "7b07432cc15d9a1dd99f689b8bb49ec1a82334970bb9b5fc634b277e988638e4",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\6abae5cba6742ab4e311\\metrics.csv",
+      "sha256": "18a73a147e788ca45f3ba9dbedbfb1907f68f1e087f85f9a2788baf5a0908d9c",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\6b18f4c43e77ceea0a42\\summary.json",
+      "sha256": "05ec00c4e395fff527b15468280ec0467a9ca82ca710c4c7d5df9887b3a21441",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\6b18f4c43e77ceea0a42\\metrics.csv",
+      "sha256": "8872d32839db1847e8bcb70cad6c4651397921aad1e8b9c44162f9a0b3f716d3",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\6b4e42c6fd562ca1d876\\summary.json",
+      "sha256": "05415034353779d3fef4bb5f69ff22c43a9d90d8076f887612c33cfd24c775e1",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\6b4e42c6fd562ca1d876\\metrics.csv",
+      "sha256": "53058f2d806cbe24f2691a4be49ff282ecad1e2e3c7995e7b04b962712f3d935",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\6d31c167e6773a496d6c\\summary.json",
+      "sha256": "471f23fa33ede2a6121644107019b6b15a34bdd2ed3666ce89822ae3e40f9b13",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\6d31c167e6773a496d6c\\metrics.csv",
+      "sha256": "e6fd0e79a6acfe4ab320968a7fbeff663c60782f3e3afd87d97d25f7069f2f2b",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\709449a4002dbd0da515\\summary.json",
+      "sha256": "8305313a344f3fafe252f75d5103d263efa7b90b8d436d1b1c21808f49a70b98",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\709449a4002dbd0da515\\metrics.csv",
+      "sha256": "3f11ca9bc36a4e72544d446ed9ac2bf05d2c459dc1fb0882c85422657ab3d54c",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\7291f975dde8df1fad19\\summary.json",
+      "sha256": "35aaad7fbc99e7eeb265ed678fc4f52434ed3dd50bbf8a7ea3d50fb872055a61",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\7291f975dde8df1fad19\\metrics.csv",
+      "sha256": "cd58e0b2209d320fcdaf66ecca49413342d6bf55f701c4c86b9436ca2bbdbcd7",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\742e67f99fd08a11a6ca\\summary.json",
+      "sha256": "b9facc7cfbe2a7c1d35b97ca30f1586f354f81593580a02defd8f0153ab3a716",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\742e67f99fd08a11a6ca\\metrics.csv",
+      "sha256": "74bac2ff91e7ce6c8a52f5693c904b2883ed845300f6df3334d326af5fd0d81b",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\75a6f41515e95547bb79\\summary.json",
+      "sha256": "34c110d84980d702fd3f9635090fa89bccb629a9932ac0b3ef89f5afd84aa03f",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\75a6f41515e95547bb79\\metrics.csv",
+      "sha256": "a3df0c71ea8c645ff84ff76ce9f7061de7d0b8686add36c0a77dfb965e7e8284",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\7618ab488b511c036ce9\\summary.json",
+      "sha256": "9edc09ce98ac27c6c8d2be8f261e61b86620ba3b8d4a9b173f80e427c819ae27",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\7618ab488b511c036ce9\\metrics.csv",
+      "sha256": "922c8119a25cf378d103ee9d7a47ce51e300868e66edf1bd74789b2853771d5b",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\76ea9860002c0cc0a740\\summary.json",
+      "sha256": "a7a8656662947860aaa160ba1cbf83158e1c71ec8c12b5ec9dbc0f03e97d94c1",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\76ea9860002c0cc0a740\\metrics.csv",
+      "sha256": "6c1af65a4c4fd833a7637a56c1e222a4f52a8b193a57c27fbfe31d403c8375d3",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\77e3b46e71eb716cd4c6\\summary.json",
+      "sha256": "1747c55446f53085f41cb8b6c83f31fcdd3465cfa8a6a654c32897fd974e17e4",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\77e3b46e71eb716cd4c6\\metrics.csv",
+      "sha256": "4b292f318fb4f69cce078bb96dceb57237456cdb990f60874c4222906f4c0d59",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\7832a5dba34f2aa105f3\\summary.json",
+      "sha256": "454c3f075143da30b9d85de3f18e130eebe7de34102957930c34a02789529e68",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\7832a5dba34f2aa105f3\\metrics.csv",
+      "sha256": "850c2f9c40fa4ac33a4757e5871016e2d9f1cc2eb602108c1ec689f72603d15c",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\79e5c3d4af92d2b107df\\summary.json",
+      "sha256": "c14ecf6dbc3b0771e0b514bda0808addce3dce10bf6006c30c337d11ae2fab1a",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\79e5c3d4af92d2b107df\\metrics.csv",
+      "sha256": "f4f3e1b80ab4bfd8154d672e98ab9b5c59d250b5e9bdfbde26a975175f78a704",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\79f2d99d616ff73674c0\\summary.json",
+      "sha256": "234b0bc477401d4695fc9b60eb5746aa5adb59044693481c64337cc6fa2f9f5c",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\79f2d99d616ff73674c0\\metrics.csv",
+      "sha256": "4f7c65f6cd9775c6eb2bfe45915e781d92dffc66e93092e9458d7dd94cb8d32b",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\7a446c340d5afa08f8eb\\summary.json",
+      "sha256": "fd5cca5e2e45c8ed43b134fee0e7f638101ca5722e515337f61e7106f827b189",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\7a446c340d5afa08f8eb\\metrics.csv",
+      "sha256": "e9ca25d476886c0da2afa133cd2cf6d7b123dd4795497971845ff853b9cc5ac9",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\7dee59a10ec62878a021\\summary.json",
+      "sha256": "8824da75e9f897589ddddb92c143b4a519c2903297985dcf1639639326bef0c3",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\7dee59a10ec62878a021\\metrics.csv",
+      "sha256": "ba5c6663460192113723b86f96cfff706dbcd5ba62c2e0c9e4ffca12837eabb6",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\7fca3efe40c284f5af12\\summary.json",
+      "sha256": "6771cb60bdec58a5160084259646703ddec7f0bcd737fbf1b84e9d95c862f81b",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\7fca3efe40c284f5af12\\metrics.csv",
+      "sha256": "805c07210b1fa4e9ea63700ed3ab2b8ebe2201be0570aa82f16179e09738dade",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\82cd39f2e24f098dc6f5\\summary.json",
+      "sha256": "d804d81be6c33c901c9fe8b236dab71989261f4c9e8d74494eb83e56c5020d78",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\82cd39f2e24f098dc6f5\\metrics.csv",
+      "sha256": "0809461ecfac06d1b64c18b050ed60fae940c00557df6e257c9493ddc03864f6",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\84588e426a98d632da88\\summary.json",
+      "sha256": "a9fed6db5c09f862d9e5638874fc650fa2afb2ec98ef7d13388112ddfbf19755",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\84588e426a98d632da88\\metrics.csv",
+      "sha256": "4c27712d537454c1f62b8d926784c10ba29cd9ec68335a94ee6e5cb502d265eb",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\879aadb935c0f6e2847b\\summary.json",
+      "sha256": "737b68ac797500bf4f7b865a6101c732068175291cd999e2ee674810a0df7ccd",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\879aadb935c0f6e2847b\\metrics.csv",
+      "sha256": "009052802d3b69b4742122e09667a471b562c414c0512a7bb675bebea539d072",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\8943bac563b3bced5a4f\\summary.json",
+      "sha256": "46dd581796ae643719cb5becc6698222e6dbd0cd7172105379db962b42fd626b",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\8943bac563b3bced5a4f\\metrics.csv",
+      "sha256": "c4ebd32c396516fa02d5b43d7a43f496d2e4fe5f0dfad9a019339103c3daa734",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\89fd23f18a7309ca9058\\summary.json",
+      "sha256": "c5faf911f8317ff0ecbbe14a1469cae05e20a1905386f2ca334ee7302e29be99",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\89fd23f18a7309ca9058\\metrics.csv",
+      "sha256": "b53d640a8aa06872d05c32cb392ea4f6a42ffec660751907b1e267b76aa59fcd",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\8af44f994b9d9205fb9e\\summary.json",
+      "sha256": "7dde6d97e71644336632bf84debb1c5d5140d2b0483b8d849f959a25d9c6098b",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\8af44f994b9d9205fb9e\\metrics.csv",
+      "sha256": "db9c2331015413d92746a05dd22ac53940a4ec313b7edbd1dee3b64f6b09df8a",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\8bc10cd51ab778d157be\\summary.json",
+      "sha256": "6f0a4a45acd4fc934dc7c0a53c231afca622a987ee47d7909830aebe06fe6499",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\8bc10cd51ab778d157be\\metrics.csv",
+      "sha256": "283a94c61e091759c0d8484d3e94817a529d8d62b7a668251cc84fcd9f6f1ee5",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\8c2c5c26cc5f73772a31\\summary.json",
+      "sha256": "1b8626b63d937521c304e2f2f479bfabf9ee93f1a9ed4b8b89bec974f0ad19e4",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\8c2c5c26cc5f73772a31\\metrics.csv",
+      "sha256": "0c1f528e4dacabf94b170d2aeba66929f42778a7320609a4a2c130262957c496",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\8e8432079730a3128d85\\summary.json",
+      "sha256": "d4ad94d0019b319038d9c6a7fa09a0c8335f4bae734e74eac7066b829c1473b5",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\8e8432079730a3128d85\\metrics.csv",
+      "sha256": "d60145272936bbf6e215d9f94ba8b16afafaf8f9354daa2b88fd76149fd17e89",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\8ec6c51abf9c995124a6\\summary.json",
+      "sha256": "1b9a1e6968fdf1e1441fbe4198eff49321deabeb69022ddb069df89526fcf050",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\8ec6c51abf9c995124a6\\metrics.csv",
+      "sha256": "1237d502f32f3675bde97760f3695b246a7a420ce37438faafafa0c652ec9de2",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\8fe4a00c04be92d298fb\\summary.json",
+      "sha256": "f625d66afa9b715a6d6c10760666d8d9356ad8c332726ed11e0d587bb626a71f",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\8fe4a00c04be92d298fb\\metrics.csv",
+      "sha256": "9d1a102dd80c9f40023e03cf36b562d512b4c0d28f82b58aae60310a9f1490bc",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\909a376d942b4b989e71\\summary.json",
+      "sha256": "30bf0580ae58f00e9463ba5b208799ffdf470098640f0a0a99a271306eeab319",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\909a376d942b4b989e71\\metrics.csv",
+      "sha256": "3c0f3c0b8a009001ea5ddf1c592129bb932772b61086e7097a72b4df1a6bb786",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\909de4bb8d8913cc53ae\\summary.json",
+      "sha256": "402e793cdee2a06784c5675a71d53d4f25968db8352dd94edb6ae383dd7eb8bc",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\909de4bb8d8913cc53ae\\metrics.csv",
+      "sha256": "d0f9f80e51dfc6d771965aa212bcdf66be90f578072f69c15bf3c6ce43ffd277",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\9102ce9267ce4b5a240f\\summary.json",
+      "sha256": "9199fa99a8ef5e0f5f802538a53bfa1864f6122bd25239bb2b19d46f2531166d",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\9102ce9267ce4b5a240f\\metrics.csv",
+      "sha256": "ba0fa1f660c3938657125696d1079283f899142d1092d73df01e8d9313da1ae6",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\952111bb53c25f0d69a7\\summary.json",
+      "sha256": "1a28537657e237da4e72bc4a67425c5f4f198857cf34161f06b7e74931788b62",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\952111bb53c25f0d69a7\\metrics.csv",
+      "sha256": "794dc0ea6294f64e3fa01710ec5ad7c0fe9da2fd7d38b2f9c1fea00bda30f1a8",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\95791ec2fba0df92b5f8\\summary.json",
+      "sha256": "669081c618c7786e32c05b0fdb02833e02669d71989248c8614ef37146476d37",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\95791ec2fba0df92b5f8\\metrics.csv",
+      "sha256": "48930062f4923c9f14b3bf16a46e1101436c7d5d0ebb0292de83f477415bcce7",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\957a80ddaa0010990e58\\summary.json",
+      "sha256": "113033666e535cbbbb1498f28a1c01cc3bfd369c80c19f8f059933b8528f2593",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\957a80ddaa0010990e58\\metrics.csv",
+      "sha256": "277b58ca68a75a0b5cad7ca68e1bda0b4dd705a342b7eb55716aee0a1ab20280",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\969194383ae9a7322549\\summary.json",
+      "sha256": "eef382616eff039a3fe41c897b306314c43012ac25fdc7afdc26907b1810b5b1",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\969194383ae9a7322549\\metrics.csv",
+      "sha256": "a6ee1cdd4805ddb2cf108e7f9aab525a4f6ee8f885b1c8e8ccf0a9220fd28904",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\96f9865a5bf6be94337a\\summary.json",
+      "sha256": "5f86bc073ffe94a1aea66efc0eb8add31b4ea0ad701815f7981a8cae246a30ee",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\96f9865a5bf6be94337a\\metrics.csv",
+      "sha256": "fe9e79c080e9fb2e303a8b9f61ebd8e83d3b3a108cb7a67d146cafa81a966b32",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\98c092e08c84cc7c4baf\\summary.json",
+      "sha256": "8293bd058ddf9a7128a578e406b9adca64cd4f5ca56b942e668e2e0e3bbb6a28",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\98c092e08c84cc7c4baf\\metrics.csv",
+      "sha256": "763e1c067ccb52c4caf336073daab4fc01c5864c08d596adc1f028a8dbb1be5f",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\9fc29eefd9eb1e288a55\\summary.json",
+      "sha256": "31d601545bca016f61496573d7d9441d023ed9c3536fcdfcd7b35fb4169467a3",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\9fc29eefd9eb1e288a55\\metrics.csv",
+      "sha256": "7c2c9d4b3e6a9f8b50f9d2c84599e1a5f101715a902a95a5d3b39dbf04859adf",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\a06ae3249c77f99e5134\\summary.json",
+      "sha256": "f8ebcf7f87f7f5b00a587f61d1f5f469beab18afadbf1975e800fba80c875885",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\a06ae3249c77f99e5134\\metrics.csv",
+      "sha256": "d585d4f5a73743ffa6ef52bfd16c1830466b0dcf8568cc45e89ff74878a76688",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\a13c1a2919a6e80ab0cc\\summary.json",
+      "sha256": "8c7563da72f8a3eecb5b2529aa145306f89a9ab35de85fca09738ba56f4a9f53",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\a13c1a2919a6e80ab0cc\\metrics.csv",
+      "sha256": "d31c88c7cae471c2920bad2e140e57d4ae0d151d4fe7ab5ab6a7a20637e27da0",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\a32343e630597ca050bd\\summary.json",
+      "sha256": "3d4fad38fdb08d431a89b93e88411c18f56aaff8464d64ca46f3fee499023d0a",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\a32343e630597ca050bd\\metrics.csv",
+      "sha256": "24ecab7661e6a3f3b76db86f017b1ab78bfbc9a706715a0f9a2c45a2e0982f64",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\a4674508039fd112954a\\summary.json",
+      "sha256": "42edddacd7db5ce0c86755286983a25aa09a5dfd140ad7bbfcd1bf2b77cc1ecf",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\a4674508039fd112954a\\metrics.csv",
+      "sha256": "9a380f8cb5a94b9bf86bedc1623582a8e2e40537525500b02eff9356b40add47",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\a4674a4cd4aedf224436\\summary.json",
+      "sha256": "2744fde95863fa9dacc34e7cd238e8c451b9e6532cb17a9534c5793f1414667d",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\a4674a4cd4aedf224436\\metrics.csv",
+      "sha256": "2f0855a66985822cb98e6e6d7a4b1fca001e9c8c1c66ed920de9977591625bdf",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\a72ac4a5c07b8b382c89\\summary.json",
+      "sha256": "591dcbc643c5862224bde59e25fdf122091d53accdc8535806fd67e9a005b7de",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\a72ac4a5c07b8b382c89\\metrics.csv",
+      "sha256": "5f64dd55fb8a1339422ae7eadeff7da51dea01df77277c736fab91a98db7aa86",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\a7b9e4c1fb42402dcd6c\\summary.json",
+      "sha256": "971791bf91a5a26497ca85f1507bd86d36611c67679c9c13c271344ddb4691aa",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\a7b9e4c1fb42402dcd6c\\metrics.csv",
+      "sha256": "e973df917b21ab76524a913b9fcc021358defd262d4e2b422b0b58d1ac626224",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\a837a86c8c803b45bb97\\summary.json",
+      "sha256": "b064ec8c621d67a99f2a2493d202030a21feb3a2ffaa52437b92664ea57eba42",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\a837a86c8c803b45bb97\\metrics.csv",
+      "sha256": "5783504bbdbcf5f7cba0bc77392c2267169d4ad3c0c393b1a8806492e5f3756d",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\a9ca2270b43fa627fad2\\summary.json",
+      "sha256": "1e6497edea433459f99a2256ba7ec253dd7a89a01d5f61a87b7bba0f99354e25",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\a9ca2270b43fa627fad2\\metrics.csv",
+      "sha256": "c21ee53a970c608e470ba30ca51082ac1629c3f6d5155ddc6b399398eef23213",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\ac772ea16df7e948dacc\\summary.json",
+      "sha256": "0bc019b54969ce71612ad75fc1fab4e88d5bd513338dca23ead0491a48611d85",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\ac772ea16df7e948dacc\\metrics.csv",
+      "sha256": "07c1881b154531d50eb5a4ca054936f0a70baa47a0707e93359996ab0c46c780",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\aee075e80c4a2420e0f7\\summary.json",
+      "sha256": "18ec8e842d7053339bd49f1911c3adddeaa8e086c314225ec7005afc8fbe77e6",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\aee075e80c4a2420e0f7\\metrics.csv",
+      "sha256": "b1c5ed741f1b5ee393613a1ad3e72687d1c9cfd64c1c72b7e26512f8e95ad6a2",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\aef5603321c3fa285325\\summary.json",
+      "sha256": "0f93972e1bac1934491df200c253fc009ccdf3a48c251edd816637fa088a9e62",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\aef5603321c3fa285325\\metrics.csv",
+      "sha256": "cfdb7b5d748532a5f6aa8b73bd0a72dc87470242b31bd66085718b31258920f1",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\af5dfb705435d77e1fc8\\summary.json",
+      "sha256": "a2c6ddda0f0df26f64c9c14e735269b3fe5b14367e2b7453bb1360375133d84e",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\af5dfb705435d77e1fc8\\metrics.csv",
+      "sha256": "7a870d715407b229a4140c213cabae540c28e23ef7286fe3d927d3215e7387e9",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\b0178dd0caa356e7a75a\\summary.json",
+      "sha256": "eaae5c3d36ebd505786c68e35e5c3885b7159a1520fa0f5cf34d6f8776d76c6c",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\b0178dd0caa356e7a75a\\metrics.csv",
+      "sha256": "f1ebc124bcb8d5ee7ebd2deb1aed768eed7ce1911be0ec355a723e6f71183cf7",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\b039f3dc9b06fa0ba513\\summary.json",
+      "sha256": "c01cdba48758c0b5460e30e4c8bc80295ca6f642dae1a83388ce3e7423a45196",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\b039f3dc9b06fa0ba513\\metrics.csv",
+      "sha256": "39cb98ddb76e337f906113bc0892f9f42f318fdd4e15a13060a739a19ab258c2",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\b668be16c4cc13bb9dbc\\summary.json",
+      "sha256": "80d138d3af571dfd9b8dde28fcc261887e7a4a9c0498f3e56bbf82117256fb9e",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\b668be16c4cc13bb9dbc\\metrics.csv",
+      "sha256": "4570b4e197b13573c5cff781cfe531d7a9136bd14977313f041ac9738afb1e88",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\b89777b6d9acfc421ada\\summary.json",
+      "sha256": "31e10810c7980f9e82f18c61b4fdc6233d65a51b2ef4c858d8f0209761028326",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\b89777b6d9acfc421ada\\metrics.csv",
+      "sha256": "ef13f991c8b2dd2c973ca240d60d44b673a1874841e542d8d434f6f622986622",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\ba9e489abdd1eef94691\\summary.json",
+      "sha256": "b781b59694a0a4f2f3f4606e24da724ff3c338ea614c2d8d2875567a95409718",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\ba9e489abdd1eef94691\\metrics.csv",
+      "sha256": "b3d518fe6e7203958c94f3fd8253b58051ea81d18453d59176c7e53235c154ab",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\badd12d38e89ea19917e\\summary.json",
+      "sha256": "4674f09d90e871c4c914c4a9033d7010b5431946a1b3ba0b937a71b3510d313d",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\badd12d38e89ea19917e\\metrics.csv",
+      "sha256": "2f12632fe9f7838193a0961a9200d197ffcdc0c5a9c991f9673494c262029f2a",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\bd28612237956d24e653\\summary.json",
+      "sha256": "583bdfdb33e1c5ec1179cc9ac7bbac87ac931752417163f026e2d994afedf36c",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\bd28612237956d24e653\\metrics.csv",
+      "sha256": "953793315ed716b4087afeff174102445fb577773b95d32a9e79d97406209e03",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\be3262340a673193cc2a\\summary.json",
+      "sha256": "fd055e7eb89aa8a6a57c1bc5aaa705d0abc7aef07d50e26973fed8c02257a794",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\be3262340a673193cc2a\\metrics.csv",
+      "sha256": "b6c799884f58630938426f5327ce6fbf62e790dd81de151cddab655790761019",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\bf3ce3b6ba01ac7c53b1\\summary.json",
+      "sha256": "50eb5ed63452149172ba36cc9515b1dfed42c24a376c15702a009efe8ab8eb52",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\bf3ce3b6ba01ac7c53b1\\metrics.csv",
+      "sha256": "1445289a1da15847978b9a3c6649661c9156c15b5a0686f0e23390bf9bf50df4",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\bf52f84b46327c57b1e0\\summary.json",
+      "sha256": "b536340332182c1010ea5a4fe2b56282161bb8b0fe0ce19749083d58b96a717d",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\bf52f84b46327c57b1e0\\metrics.csv",
+      "sha256": "6465ce7b02a2b90a95bff9112458c7ed8548aab479f1d5a7860380e3870bde98",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\c11aa962e8e05d403a7e\\summary.json",
+      "sha256": "ed37c227afd9b0301ba165b0bf6566ea3ee5a3de8a01818b7069809a986f70e9",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\c11aa962e8e05d403a7e\\metrics.csv",
+      "sha256": "2138ed90bbab901e947ec6029b6f013095dd455f9cfe6fd9e5b06e657314902f",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\c3ce9f2c543a84f84e91\\summary.json",
+      "sha256": "d4eb72673fe79c7977d48d62bfdfe4ee6441a941cb42f164506f8f145458133c",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\c3ce9f2c543a84f84e91\\metrics.csv",
+      "sha256": "e298709f008197cb0fdebfc4e2db411f3f5c8178569b3c82a2b8b88bd794c23e",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\c6689ef0fc6a4bb8957c\\summary.json",
+      "sha256": "0c88989ba42c0eae8db8bc0542fd5d929e9065d6dbd6267ed3a21d020706b02b",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\c6689ef0fc6a4bb8957c\\metrics.csv",
+      "sha256": "48b5deec6183c8c145cf58fb9dbb57147421c8006c53b638d62a3e0f507f5ca9",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\c708fa04185ff2e03f6b\\summary.json",
+      "sha256": "fc7a3334484a42917dda281ffdd1a595096fac84c7d7fea6ebecca4aceda46d9",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\c708fa04185ff2e03f6b\\metrics.csv",
+      "sha256": "44f80ba939950209db464a28cffaf7b3bf46508fd90d54659829f1baabf61f33",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\c90309076f2df7ad2c9f\\summary.json",
+      "sha256": "732c930b8fbb3bc0dd506ab2c831bd794cd26ca94bc3eb84c98e114f6c3ed59a",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\c90309076f2df7ad2c9f\\metrics.csv",
+      "sha256": "edd24bd5c27f2f070ce564664ff6e9ffa6ea84dfb0c701e1dbfaeabeec413a07",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\c9f6dca0a0740a24a7e9\\summary.json",
+      "sha256": "c9d00d58ad96c11cf5099b6beab3b9b28da7b1a87ba772767168202ba8969d8d",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\c9f6dca0a0740a24a7e9\\metrics.csv",
+      "sha256": "ab4a64093117037d53a73e7e74a91d4b7101be5c7f84de8211f530c633eda3b9",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\ca358cc87f8f9965dc0f\\summary.json",
+      "sha256": "9cc2009cccf5e4db8a5debccc22cc6c8169793114ce1b27c198a95163918784b",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\ca358cc87f8f9965dc0f\\metrics.csv",
+      "sha256": "03507b4791a20e3039934030f13b5e51c5849f1a0ebc197d0679376437a23975",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\cb920963df24f3a84fbd\\summary.json",
+      "sha256": "87b04631a23c03f6d052df0c0a15d446ed085aaa56ad5fc852cf327e212c2d08",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\cb920963df24f3a84fbd\\metrics.csv",
+      "sha256": "9c1a66e9f01c1d531c73259757187314cecf5a908e088b818bcb0d5285beb299",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\ce8279426caf728bbd25\\summary.json",
+      "sha256": "f8e31726268475c6682d440b4526c8959a94e4c890a1a96954d7d6304f9e80de",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\ce8279426caf728bbd25\\metrics.csv",
+      "sha256": "0b5cb6edd09fb2e8dbc03aeadbce6fd02ff5f2e1936652db023b9563bec05481",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\cfb0d48bac523ca7962f\\summary.json",
+      "sha256": "1b61ea84f4f34376b4f5358ddef073d7c2af1bf833d980d2701be1524f2bb225",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\cfb0d48bac523ca7962f\\metrics.csv",
+      "sha256": "c37218bc2bb849b4f8070ef3f058fbe1d0094b76814f3f167c10a923b399af92",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\d167bf2ed033a3fd2f75\\summary.json",
+      "sha256": "bde4fe91e47047d4ff701fb0134718e2e6c2f2830b20d112cd8394d2ca52336a",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\d167bf2ed033a3fd2f75\\metrics.csv",
+      "sha256": "b753bcc66d4878de062e9141a6fac5168bb48c319c0b29b23824265f45e20b94",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\d619970d9248316f83e6\\summary.json",
+      "sha256": "f1fdb02f2920ac30261364f15d1703a30b3e1b02d90fc7df8c189d75c0f543bd",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\d619970d9248316f83e6\\metrics.csv",
+      "sha256": "9bb92b8e0e377311db00ce0f4de6d30792c08d75ac7621b0950e3d29071569cc",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\d6fc9cbbc0252bb4014f\\summary.json",
+      "sha256": "1f7073a60dd277cc9123e315c5d5b4c5bcdffec0540210a6c1174b16a82bec57",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\d6fc9cbbc0252bb4014f\\metrics.csv",
+      "sha256": "e1ee52fe15254b379d4465343557b37f9022a12f3c2f0d7d8844caf014f75060",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\d81ced2670af65ca3342\\summary.json",
+      "sha256": "d5ee59e5c061ecac568f00a988728862ad2663e54d65d2e0e4181e004c094d6d",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\d81ced2670af65ca3342\\metrics.csv",
+      "sha256": "c9b9cbd307130c6094892fad917d541f1a17c8a67df99dee9ea445de92b7df73",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\d9d61be3ae39603c0de2\\summary.json",
+      "sha256": "62ccc7cadc4fe68bfa9ddd6fc58250902e4c2bd80cf8b408ed33f648e9b77d16",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\d9d61be3ae39603c0de2\\metrics.csv",
+      "sha256": "9574ec9d5ec5f3521d0eb7e0f3a242d2b8d712ed9e64289c8d80e670ea5028fb",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\da3c1c4d1ff937e79798\\summary.json",
+      "sha256": "f7a7620f2ee2952cad35caa1a1705149a92a6c124de72798b7c50a392d9e0b2c",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\da3c1c4d1ff937e79798\\metrics.csv",
+      "sha256": "ace94fa5855315b24df66f85ea1bbf91c832cb9269dcc2b8930560b50010bf97",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\db69303fdf0b2f921b54\\summary.json",
+      "sha256": "ed471c1e3f5ff5beff77cacd0bef1483f6f49cd9cf32ee464cd71a64dc079636",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\db69303fdf0b2f921b54\\metrics.csv",
+      "sha256": "e704d31c35b61fd75d0eb40094cea68caaac587a6117520fdb5dd753f0696a09",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\dcd7a8d23054d5366586\\summary.json",
+      "sha256": "87fa447c68c2d64a910aa8326af435e35f178fa21d7afc3fea02beca0b5a0bf8",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\dcd7a8d23054d5366586\\metrics.csv",
+      "sha256": "29982792c4781adcd2d39822775f9b89305d9d7e0b1e7b48c39c5096ab3df4e5",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\dda10b9615688b913f2a\\summary.json",
+      "sha256": "a8750e0c7ff4ae0698112b4627474e54c7ccf9e1a8e08327c8d75bbca58360d6",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\dda10b9615688b913f2a\\metrics.csv",
+      "sha256": "3b94ea78ce540ba5f35212fa5cd26f13ea619bdecade71a3c52ec277fe2f7eef",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\ddf01c9085785e3e8666\\summary.json",
+      "sha256": "51b4e310e89a3ad038915122521296ab614231fbdd4c3c763f59368930144f7e",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\ddf01c9085785e3e8666\\metrics.csv",
+      "sha256": "23a90aab9ee04ad104e474f0aff2e94680933a3cd7f88aff0877a7e2f54b14ef",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\dea7dbd0fc0ec784fa79\\summary.json",
+      "sha256": "83267d9c8378eaebc229153a63d32a16587b8a99f8245228a0af7d0bd65a10be",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\dea7dbd0fc0ec784fa79\\metrics.csv",
+      "sha256": "3faf827b1a5b47dc8dba98af72b9854553d15ae6facf19aab144c162a5f3f204",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\deaadde79369beaf94aa\\summary.json",
+      "sha256": "b0306c6ecf45d7d4616444a080b856cd24d91912324d3d894bf7ebd69a5d728f",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\deaadde79369beaf94aa\\metrics.csv",
+      "sha256": "d349fefbcb0cce1e21ab4b425161ac384c272fbb97a1c1853619c5dd5b5cc41b",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\e191b241c22d2452456b\\summary.json",
+      "sha256": "4ce036f2dae1b47019c9197a02705aff248277e078457f95f8020e9cbb71c99a",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\e191b241c22d2452456b\\metrics.csv",
+      "sha256": "ccd1f322c210593721b589266e21138818941541a5b027ec1c62e9a6454a8485",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\e23b2ebe3e7b85a7ccbc\\summary.json",
+      "sha256": "ffb938125e98414eabdb9203f455553461b696e3d30b416b5bd53e46f70e12fd",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\e23b2ebe3e7b85a7ccbc\\metrics.csv",
+      "sha256": "fca3fd1e60bc0b6700b2e430aff4783d6727c11efbbfa2b8e169efe4570adf07",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\e3963a592fcf2f914449\\summary.json",
+      "sha256": "9b431853a5771ce8cd5109be9126706dff43ea4d0a25e06dcb316a620cbcd7d0",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\e3963a592fcf2f914449\\metrics.csv",
+      "sha256": "e48f84d95ae67b34bb4862c72f44954ebc87b3350e4a18d28b460d38832f443e",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\e4422c4434b8d92856f1\\summary.json",
+      "sha256": "426692fd4adcb19c6c86996540e97818adb3a4096ac3f393d1f549af46658773",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\e4422c4434b8d92856f1\\metrics.csv",
+      "sha256": "72988bd022355ed4bcff833d28aff67d29c908696b9faef87bb6b45df0fdf82d",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\e537ac2b0602ca7ef11b\\summary.json",
+      "sha256": "803b0a92a71025eedbfc00381ab84f3b07d543b4cc7cf097c44b3f3068e09406",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\e537ac2b0602ca7ef11b\\metrics.csv",
+      "sha256": "60bdd976d6983306ac5cd871e9713f921cbb0d464751e0785806dc2772f678aa",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\e72975260aa7391b75d8\\summary.json",
+      "sha256": "41fb3a66045b3171af684261bdd1c36821a27298266635f9cb01d2e6db1a0632",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\e72975260aa7391b75d8\\metrics.csv",
+      "sha256": "e705f3fe283a629558966580ac20f9beb5a12c1ad015b9aa52d4e49055180b88",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\ec3bb5e9bafd1d71b5ad\\summary.json",
+      "sha256": "30b60137014c6de11bce0ad0ae7348863998ab1fa2444d1a2975b797bf16aa74",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\ec3bb5e9bafd1d71b5ad\\metrics.csv",
+      "sha256": "45c3dbbf2ed12577010604bd29d05c564b19fa30f39aa4bceb271a094a73339f",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\ed64c5a17b70ffd47127\\summary.json",
+      "sha256": "a0e5cc843d079abcb2a0542cd154d0e296918b6a058ab90ea74b4cb1b47644ea",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\ed64c5a17b70ffd47127\\metrics.csv",
+      "sha256": "7e763a548baed22ca62da94fa41e745ae600efbcd606f0a4efe4010797dc2a87",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\eeaa56da5bfd6bf164fc\\summary.json",
+      "sha256": "01fe7fb305a593d15e014195bc17479dcb79112d180ef9c2ebd688f4800ffcc3",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\eeaa56da5bfd6bf164fc\\metrics.csv",
+      "sha256": "2d1e884eb995838a61e7adc69ab6f956d591aeb3409b9833770426355ec448c3",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\ef7d7ce76a1236787e06\\summary.json",
+      "sha256": "1d1bb274e643dea7bea90d50e4966762d770591f5f1d4a75a9d68ce3288609d0",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\ef7d7ce76a1236787e06\\metrics.csv",
+      "sha256": "3f0c113326667cca4c1883bfd823871a04042721070888c0bb6933285d1c1fff",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\efbf66cd8ec25074f49e\\summary.json",
+      "sha256": "11f0f50edb223fdd4b38959c4cfcbc7217c64beeaeb853b56af3544f73741f08",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\efbf66cd8ec25074f49e\\metrics.csv",
+      "sha256": "293a15d858d92b8e10eb2635924a9e9054640db6d1da223a5053b8828ede9c3d",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\f099041071b50ac2c786\\summary.json",
+      "sha256": "4afac75fd7c08d12d19f494062a3db823ce5cad99fc466962987207cbb75df46",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\f099041071b50ac2c786\\metrics.csv",
+      "sha256": "bb4fd8f5760c326689d0bf077281e5bb0a633548f2bd76c4018f962919b1f6f5",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\f18df470300068080cc9\\summary.json",
+      "sha256": "0a22879403b00e5e341f46dcca229233258cf60cd38a57f50bf617aeb5b067c4",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\f18df470300068080cc9\\metrics.csv",
+      "sha256": "4d1fb4cc4b70bd887536ea698a371cbf57962a552f6de0845adbda70dd9de15b",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\f19d55c2bfdbcd932dae\\summary.json",
+      "sha256": "d826e615094149b7a93c1a15edaa6b549654810d880705701025498ead9e4004",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\f19d55c2bfdbcd932dae\\metrics.csv",
+      "sha256": "ad39ec298bf2caf9bca101eb225dda6e3957e77258c510932d51642aaf449904",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\f3645507be7334d91054\\summary.json",
+      "sha256": "dea082cec41ffe1b2bcb38e6ffd5a9a766c685bad4c297fa1d0ec8db14d9bfc7",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\f3645507be7334d91054\\metrics.csv",
+      "sha256": "de58107dc61899b8ed26046afd1debb3ba1e2d472734157737f550ee5298fcdb",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\f41dfc505ec822b57071\\summary.json",
+      "sha256": "2eeaa9b1a84b19759594841ba682e8c05c21360ec6130906e275d4eadfd5d414",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\f41dfc505ec822b57071\\metrics.csv",
+      "sha256": "12fd100d996a5835378e3ae18fb0d522657750365ae6f7c6a965b53aea9b11d1",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\f5bdc1b569f185420961\\summary.json",
+      "sha256": "d405cbce53fbf18e774833dca2990000e8f08e92daaac30e87e0619191acb1d6",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\f5bdc1b569f185420961\\metrics.csv",
+      "sha256": "eb575a6430be67160fe08d0abdf234ab3f4f5156faba3ddde02e0921b9981e53",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\f861a4482a8ab5c0333f\\summary.json",
+      "sha256": "5a706352b1194dfc83c95fff6901c307ef431a3f6fa944f72893f5fe3f862282",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\f861a4482a8ab5c0333f\\metrics.csv",
+      "sha256": "e74fd0c946143f559259dbf7eb10075a0724cb08ff596061494a5e8b81647b95",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\fa2907e1940ad9b21610\\summary.json",
+      "sha256": "a435b2d7b8496144ab57ad43c15876a6f209437c0f51febb78f6d21e086c45f5",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\fa2907e1940ad9b21610\\metrics.csv",
+      "sha256": "7ae5657ffcef72df6718937272a5488400d659054539117e1a1ecaf77cb93f6d",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\fab50a819f52cb1369d2\\summary.json",
+      "sha256": "a455c344dc74580618e77729074fe686be3b189768646ec2fd654f3c255a6d81",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\fab50a819f52cb1369d2\\metrics.csv",
+      "sha256": "8c39a8296afdc383ae2106334f2af8715b18a13889e0da49b3936a1304a9eca7",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\fd309d185aa68290498c\\summary.json",
+      "sha256": "444e4167cbedd2e2c4322578ffc753f6d1b23e699cbaf7d629c322b89e21b05d",
+      "kind": "run_summary"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\fd309d185aa68290498c\\metrics.csv",
+      "sha256": "75b69592e0de7b070a9a532bf313be7af743087dd7bef295f739e1e4888835ab",
+      "kind": "run_metrics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\sweep_manifest.json",
+      "sha256": "5cab662df0da1533e7ddbfd5e5e9167c230911c3caf2896cdb2e91ded5aea46f",
+      "kind": "sweep_manifest"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\artifacts\\v3_confirmation_plan.json",
+      "sha256": "18955a491943c7714830de5967682b758f2f9e8f0ee0bafa8e5006acfe1a5aa6",
+      "kind": "frozen_plan"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\artifacts\\v3_source_snapshot\\src\\neuralbandit\\__init__.py",
+      "sha256": "4dc6bd770f9f494b711643c172d9fd3c92a1dc2d649cfc0da2f544a4676db305",
+      "kind": "frozen_source"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\artifacts\\v3_source_snapshot\\src\\neuralbandit\\agents\\__init__.py",
+      "sha256": "b613722434d22e93cbf1691f6c107a3eb4b001936dc6ddd237843968c2e2d194",
+      "kind": "frozen_source"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\artifacts\\v3_source_snapshot\\src\\neuralbandit\\agents\\base.py",
+      "sha256": "1c6b84e888484f50ff678e383db667499950566f8bd49e9a6471060d4f545f12",
+      "kind": "frozen_source"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\artifacts\\v3_source_snapshot\\src\\neuralbandit\\agents\\committee.py",
+      "sha256": "1e48419aa2f33f4d8084c4a5b55d8bfcb349b59af34174ae2534d822f39753d6",
+      "kind": "frozen_source"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\artifacts\\v3_source_snapshot\\src\\neuralbandit\\agents\\discounted_linucb.py",
+      "sha256": "8155acc1a592a52f6de5318b6790e26b4bdb854bd270318848322b6755343024",
+      "kind": "frozen_source"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\artifacts\\v3_source_snapshot\\src\\neuralbandit\\agents\\historical.py",
+      "sha256": "59fc3c23b9480276380ddc26899088371e0cb126499555a4aae4fada41dd84d3",
+      "kind": "frozen_source"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\artifacts\\v3_source_snapshot\\src\\neuralbandit\\agents\\linucb.py",
+      "sha256": "e07d13dbbbd12a247997d720401a96d54790281d985ddb703f730b9f5d9b02c7",
+      "kind": "frozen_source"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\artifacts\\v3_source_snapshot\\src\\neuralbandit\\agents\\neuralbandit.py",
+      "sha256": "6e933453727332a4f3f1635c10594d50314c99b7fc8966164899d0a24313cf3f",
+      "kind": "frozen_source"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\artifacts\\v3_source_snapshot\\src\\neuralbandit\\agents\\selectors.py",
+      "sha256": "bf85722f18a4643e9834413121599ca3274f05cbeef5427fd58a17068fb763e1",
+      "kind": "frozen_source"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\artifacts\\v3_source_snapshot\\src\\neuralbandit\\analysis\\__init__.py",
+      "sha256": "46d8a93e475b672bf7b0c514dfeee2ff86ad863e740a84f80c36184fef17e0f9",
+      "kind": "frozen_source"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\artifacts\\v3_source_snapshot\\src\\neuralbandit\\analysis\\adaptation.py",
+      "sha256": "795fa2c97e4fcfd0ec8f6eb6c41e6ad673b69e5e9acabcb017ad878c1f9d5c20",
+      "kind": "frozen_source"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\artifacts\\v3_source_snapshot\\src\\neuralbandit\\analysis\\aggregate.py",
+      "sha256": "c32dfe1705bab8ccbb62148e037c5368eae73879e3fc2b649c2bf22e47270cca",
+      "kind": "frozen_source"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\artifacts\\v3_source_snapshot\\src\\neuralbandit\\analysis\\diagnostics.py",
+      "sha256": "c2af5ffef725587fba06994ff69a246ff10e8d7948c3eb95930f2badb89803c0",
+      "kind": "frozen_source"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\artifacts\\v3_source_snapshot\\src\\neuralbandit\\analysis\\plots.py",
+      "sha256": "48d7ae7e7536c1727bcf77f3288c29eae3811e8f35d70818a24f7d866ff6b4d1",
+      "kind": "frozen_source"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\artifacts\\v3_source_snapshot\\src\\neuralbandit\\analysis\\report.py",
+      "sha256": "c20e92006a5954f09362ed9c28e396667f260de4002c65d7f7db2a744563c0d7",
+      "kind": "frozen_source"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\artifacts\\v3_source_snapshot\\src\\neuralbandit\\analysis\\statistics.py",
+      "sha256": "452b46e8dbecccc472227c550bcdde7f5c5db40cf5912473af10dd7c33277e93",
+      "kind": "frozen_source"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\artifacts\\v3_source_snapshot\\src\\neuralbandit\\checkpoint.py",
+      "sha256": "23deadb638bf7d784c6053221a4d1611b8b1d22865029ebace8c824f7ec83e73",
+      "kind": "frozen_source"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\artifacts\\v3_source_snapshot\\src\\neuralbandit\\cli.py",
+      "sha256": "7e12ea4b7aedfc319b4be999a085b09fbaa7c4c8626677d13177269c47c7d27b",
+      "kind": "frozen_source"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\artifacts\\v3_source_snapshot\\src\\neuralbandit\\config.py",
+      "sha256": "f457510115a948ef98951e0a59f4f00090ebbf0c5e449a29c2b8a1dc2f9221a2",
+      "kind": "frozen_source"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\artifacts\\v3_source_snapshot\\src\\neuralbandit\\data\\__init__.py",
+      "sha256": "d3f88f872d80862aeca8b2dc74478f6e6a7400760f2f148e4e2b92d7ebed937f",
+      "kind": "frozen_source"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\artifacts\\v3_source_snapshot\\src\\neuralbandit\\data\\covtype.py",
+      "sha256": "655618be70e67fef7891181752c26b878e3ec804d848a3761ac5cdbff2005d32",
+      "kind": "frozen_source"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\artifacts\\v3_source_snapshot\\src\\neuralbandit\\data\\manifests.py",
+      "sha256": "f85aed9f96b09f917cde9b50b104347157a307a942c49d5f06439a52687b6a67",
+      "kind": "frozen_source"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\artifacts\\v3_source_snapshot\\src\\neuralbandit\\data\\preprocessing.py",
+      "sha256": "29c936cc6e9df40a64857c88e404b2485ba853ab89ae9bf86281cac726d5d29f",
+      "kind": "frozen_source"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\artifacts\\v3_source_snapshot\\src\\neuralbandit\\environments\\__init__.py",
+      "sha256": "5b61c1373cad8597c3afd1890ec946dec096c5f0f2c963a1eeaceea5032be6ed",
+      "kind": "frozen_source"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\artifacts\\v3_source_snapshot\\src\\neuralbandit\\environments\\base.py",
+      "sha256": "faa2d9d0164c793967a6a1a823abdbe9c903f0efc7f845f58bc3f7d671644f01",
+      "kind": "frozen_source"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\artifacts\\v3_source_snapshot\\src\\neuralbandit\\environments\\covtype_stream.py",
+      "sha256": "472799d1b816e28b1321f43effa78281970f0d36aa24606ed2b57749b470fa16",
+      "kind": "frozen_source"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\artifacts\\v3_source_snapshot\\src\\neuralbandit\\environments\\synthetic.py",
+      "sha256": "6d02fcba6034ca39379883f53e195c04a56310d308baaf080ae9791446ba9e32",
+      "kind": "frozen_source"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\artifacts\\v3_source_snapshot\\src\\neuralbandit\\rng.py",
+      "sha256": "56f56edd4c3fe76e6b53845080d97f64777a5662ac573c5c866b705f4d5cdf58",
+      "kind": "frozen_source"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\artifacts\\v3_source_snapshot\\src\\neuralbandit\\runner.py",
+      "sha256": "df8cc6c5a348bd9588fb9a4576726ce923b6c9583fa043047cb20261e995deab",
+      "kind": "frozen_source"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\artifacts\\v3_source_snapshot\\pyproject.toml",
+      "sha256": "88e03accfaca9711fed37925d62b4454b24d445c745645da9dad71e94179c4cd",
+      "kind": "frozen_source"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\artifacts\\v3_source_snapshot\\uv.lock",
+      "sha256": "90e73e53d63062d130a923b2f87bf21905523b659edbd1b876eb98689d1fa3a4",
+      "kind": "frozen_source"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\artifacts\\development_v3_analysis\\selection.json",
+      "sha256": "d0da85ded2f26a8a570142a66975cbc8970827b59f37ca3a01e498c73e3c8b97",
+      "kind": "development_selection"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\0544942a78dbe96e58e5\\checkpoint.pt",
+      "sha256": "d96efe8031bce8a704a9285e18101ba5b740c1c1e582b9bd687c925e9100bdc1",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\069b3a2192eca548887c\\checkpoint.pt",
+      "sha256": "0cbc52c5331dd4cc6ce72502f70dd47702744772de24a08b9b4902e74572dc1a",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\0eb0046445f495364c85\\checkpoint.pt",
+      "sha256": "bea06461cae1ba93675300fa9a684c022d19a95bebeecc82be857f3e43c5af3e",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\0eb0046445f495364c85\\diagnostics.npz",
+      "sha256": "10021f47e376d58edbf0682fccf4e737bfb6c213f161266ac04771bc2faa8431",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\0fdcc2e28cb96cd03b13\\checkpoint.pt",
+      "sha256": "039db603d07ce60943036d4a86893c39fbcad2f7227baf21c37fdb158635ed9f",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\0fdcc2e28cb96cd03b13\\diagnostics.npz",
+      "sha256": "4fb6ccebcdc0feca17a377c73b8ae694252a6c57276bcf37fbeb29297d3ed0c2",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\11683abdbe9a102bbb3a\\checkpoint.pt",
+      "sha256": "90613b00e7904eacb3c4a0d63f99161fc742cf913d2759824632d47c124e5315",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\11683abdbe9a102bbb3a\\diagnostics.npz",
+      "sha256": "c9be5962c8f8afe73ba8f7ec5c34db0a934079dc2c496de353faccd43eec899c",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\11eb8ef106349c0060d1\\checkpoint.pt",
+      "sha256": "f24265d295ccafb5bdd31f88cf18c8853f646143829566a16ea07d4cf51c431a",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\11eb8ef106349c0060d1\\diagnostics.npz",
+      "sha256": "e1221702c88c4d4955b56f6a836606624d7268854fe5c1fdd9cbc4b96e83cdfe",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\16bcb1d4b730344acbcd\\checkpoint.pt",
+      "sha256": "5c982b5def20909261decf22f088bade20824ef023d4515f46860357a1bf88d2",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\16bcb1d4b730344acbcd\\diagnostics.npz",
+      "sha256": "c2b3fb988914b31973a7f4a8348286f67830182ead9e2a435477707d9207fefa",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\17f284ef5131873f9f20\\checkpoint.pt",
+      "sha256": "be4bf479709936542e6e68499979a1cc9b5f71ce1a3eff7c81f46bdfb317b4f9",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\17f284ef5131873f9f20\\diagnostics.npz",
+      "sha256": "f3627e720773e495eeb5d2f6e14d2dc3c69e043d7f2359a80ee6390351f18a5e",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\1ae1b212efda43f13dcf\\checkpoint.pt",
+      "sha256": "3b6d487501b7e320572b6e2b4051262e209e2b1cd0c72a55083dfc5265ab5acc",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\1ae1b212efda43f13dcf\\diagnostics.npz",
+      "sha256": "d577e6317fde77b182181c5c2782fc996c57af2cda0c5f2f7e62e2a0b9d7be38",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\1ae33ca7639810add608\\checkpoint.pt",
+      "sha256": "bb53eb493c7fded14b27458d5d5f26500306d64206f840f4973d5de2836f7f2c",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\1ae33ca7639810add608\\diagnostics.npz",
+      "sha256": "bfed846edacc7875bd0fd21963473c2101b896784c4fadff811129dcd32a86d7",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\1b33315e145665370816\\checkpoint.pt",
+      "sha256": "e27b616852d3f76c96035c14cda96c9a429726f3f36caca0b6b0dc4ec27db4c7",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\1b33315e145665370816\\diagnostics.npz",
+      "sha256": "22d4676f5a882955284452269a4258aaff1edad703394639f8bb5feb8b713031",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\1cd6bc163dc2fc995794\\checkpoint.pt",
+      "sha256": "623903c8dfe298884b32c441b87b6a2434d3759c30099d855cf32f820ad34927",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\1d4cc3c8aafb55624c1f\\checkpoint.pt",
+      "sha256": "158f223d706475668fe4597c8a138640d4553c1b0222552f2f97a3e886455e8e",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\1df285620487d63a0f1a\\checkpoint.pt",
+      "sha256": "8fe7fde52ee0477a549f3d9975c68c6cc34a5df83e4b842d237850255a5b1da3",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\1ebc40a78ce93f7f1d1f\\checkpoint.pt",
+      "sha256": "30bbb066e52bdc10b5a2dbbd3e0555e869b7d2a81d1d67c29b15d63094a2c23c",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\1ebc40a78ce93f7f1d1f\\diagnostics.npz",
+      "sha256": "f979f5b8cd56125b3ae6759fe2c798a8ae33fca1d1c2f64cb0f2dee5851c6a76",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\2041beb2d430c320d367\\checkpoint.pt",
+      "sha256": "df70c9bb68aad61e25934c0e7f578dac26e5d784d46172a1ffe7b6996b447786",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\2041beb2d430c320d367\\diagnostics.npz",
+      "sha256": "cc95162ac480fcb28566808b5d77da86f35784c6a36032d873ce6ff4ba4eb8d5",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\204c790d35851b1bd0db\\checkpoint.pt",
+      "sha256": "a415ee955d8bacc8433e1f326c674fcc4d7edc357b5c5cfa878142cbf963d837",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\204c790d35851b1bd0db\\diagnostics.npz",
+      "sha256": "20a0a68bbbb4473868a087ac0b77e677fd0bb1d67aa06a3762e9c9a8ac695094",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\29d929206a81ccf8fadf\\checkpoint.pt",
+      "sha256": "8adba8bb883a97a33cac820fef302beb1b3f0c3f701e2e98d8dc755fa283bee6",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\2b4b6ac29df171b9a805\\checkpoint.pt",
+      "sha256": "2ff494bb76fbbf594e19aba9b0bb55487fdccf1f1662b65e580fdc29cb9b0186",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\2b4b6ac29df171b9a805\\diagnostics.npz",
+      "sha256": "59174f9abab2965c9c704416afb1d6a5ca26762ac2af9a375e256690b3a4007f",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\2ba0158728c768ccd1e6\\checkpoint.pt",
+      "sha256": "118ec11162a18bc6df712240e24b6ad2d025a3e2dffe452c34fa534e74534791",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\2ba0158728c768ccd1e6\\diagnostics.npz",
+      "sha256": "e4145e8237753819fe68fe5175850fbacb1b3b2358b3335fed3788577d559ea1",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\2bf6dfdb6b213270f358\\checkpoint.pt",
+      "sha256": "504b94cd1dec509cb5166a07261df848d8ba730348c9859e79b1cf19118e8f3b",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\2bf6dfdb6b213270f358\\diagnostics.npz",
+      "sha256": "88e95d3580c1fb49302d111750dabebfc7a71b0c0d0ca7be01b3894086115ca8",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\2d88aa0156e6d6ed593a\\checkpoint.pt",
+      "sha256": "6e7fd46e0af711353e1df422284db3b5651af2c593f3a93d9fbcde21ff97e320",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\304095e9c80b32aed0dc\\checkpoint.pt",
+      "sha256": "0c3b7d687e7a33a41bdaf637a6a2d8e647684a93952300b1131cdc5c9b2ae77c",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\304095e9c80b32aed0dc\\diagnostics.npz",
+      "sha256": "a9d88494e31df1614c203ba600f1acaef783eed0defd8c52d773a47d28556487",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\304dec4659f17dc722db\\checkpoint.pt",
+      "sha256": "0378c56ac3e0d123d1ff4d98ea6045cf05acf10aba62b79b1f565568e95e3d19",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\304dec4659f17dc722db\\diagnostics.npz",
+      "sha256": "0704bd9b0d6fc5881a3ee828214e49dbd5c09e2c3c48bbf0b7609b5cfc7a5bfd",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\30a958db59409f2af85a\\checkpoint.pt",
+      "sha256": "f88dd62c342b42b671236d2b297d1d40d48b2ebd0e6fc1d7a503a8593c595abc",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\30a958db59409f2af85a\\diagnostics.npz",
+      "sha256": "d57b37ece75e8bd0847bc544b0195ab0703c4aa0d827a8519e29d3df796126f0",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\356bb32aa3bc5a244cc0\\checkpoint.pt",
+      "sha256": "fee6190fcca0e0f6799ee4169f3d1fd9ddc65f3f6e3803399825a2b35e426404",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\35ce9df40e349e0c2ef7\\checkpoint.pt",
+      "sha256": "0ee5fb03f3b3edda40d46a00a711f9f759e02be9abe0d39dbec15750980fad37",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\35ce9df40e349e0c2ef7\\diagnostics.npz",
+      "sha256": "2bb3a2dfb1b7c660646c6a9c1a8554df8d5c2ceaf4a2c15eca77e46dfe5ebbbf",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\3643790f5e0c943d181e\\checkpoint.pt",
+      "sha256": "dbd4da93ecd3ba2d87ac85e73b3bd03423bbacad00017bcfdad61c5154c67fc2",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\38467dfaa2a7087c3d6b\\checkpoint.pt",
+      "sha256": "8791b71f38e47c804a2026692ada7d5877467ffeee125d143dfdbb184f626b7a",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\38467dfaa2a7087c3d6b\\diagnostics.npz",
+      "sha256": "991a3744ae26c4e18dbba75b2493b5e7b0aaa8a5aefc0225e8247c49cba15a6f",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\3889be94a7093cd49aab\\checkpoint.pt",
+      "sha256": "b6b34fba4d07f2e065cc545092c7ca36586eadf3b6d1939112c49b77f6044867",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\3889be94a7093cd49aab\\diagnostics.npz",
+      "sha256": "64c9ee516acff588510539b1515baea3188ac076c90f14a7f17eeb22559e138b",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\39db57ce7d4e4968337c\\checkpoint.pt",
+      "sha256": "ed44b75cc1a8fdbdf6c87b199eb18ec166c8bb7a8fce83b8633954869d1558b2",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\39db57ce7d4e4968337c\\diagnostics.npz",
+      "sha256": "d7ad4374eb9ce78ecbd9f34d0d4c36448a826018b101e655486d791271e6528f",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\3ac13eb687ce07d62d35\\checkpoint.pt",
+      "sha256": "c1ecde74e3bd256640f134e0a1e2e544313ccf441e6b58be897977b2a523a4a3",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\3ac13eb687ce07d62d35\\diagnostics.npz",
+      "sha256": "21a866483ddc01d10a0ab3c3aa795a278758d265a089c5fdc7c4335b43096f4c",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\3be51d3ecc9ec5effc4a\\checkpoint.pt",
+      "sha256": "37caf77f04ad8910727aa7ad56b75d522eda31aabaf5602a943017ea7eafe20d",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\3c0fbcb58279d67ae55f\\checkpoint.pt",
+      "sha256": "9de6ec3e200fe29a39c8d5dca22ac291ef650077471e4e93b18ee23cfcc84c6c",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\3c0fbcb58279d67ae55f\\diagnostics.npz",
+      "sha256": "dc98992d30ac40aa7f45b0c52dff4e847b6c128cc7404906d77d68988b44c41b",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\3c58c850b0999bea159c\\checkpoint.pt",
+      "sha256": "6f204c06aa8c4065e64fbf1fb05f86c15d14d1f3c302d033b2f6a4f9cb2ff5f6",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\3cdd0d22c730403edb0c\\checkpoint.pt",
+      "sha256": "89b53c54f8f33f48758a7990d364cdc6aa89311e159fb5eed9c65e42d9ca7fa2",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\3cdd0d22c730403edb0c\\diagnostics.npz",
+      "sha256": "d0ba32d377aa83a2f4bab26ddc95aaf670a9b7280237cb32fba747ab1ac8bd80",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\3f0211e6051086e9c059\\checkpoint.pt",
+      "sha256": "c3d444839a863db8a1a044d66be0bfe6ee99b4bbcd1ede58b80131d5368a77eb",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\3f0211e6051086e9c059\\diagnostics.npz",
+      "sha256": "d5322ae6ebc12bde63e8f70f1422793195fb964d6f210a3f1f6a2f9a749b320e",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\3fc0c9d9ae988d76f966\\checkpoint.pt",
+      "sha256": "9b6d9ef3b35a63e8939d987fb4a2275d6ff33a9a0534aae8367373af4c9a7c2e",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\3fc0c9d9ae988d76f966\\diagnostics.npz",
+      "sha256": "10549e29a1cb1c0da43a43f000669fe84e53db3d2d152ba636dd0555f96b428b",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\408f753ac4016adbf4df\\checkpoint.pt",
+      "sha256": "ef50b19dfdf03c1f12456b5dc632089a41755cbb3edcd49cb1e734c991334235",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\408f753ac4016adbf4df\\diagnostics.npz",
+      "sha256": "22f8d36b04513b6d99d26f271fe40a3afe27739c7df1f2bb0444863953a95b1d",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\449f044d7133ebcd7848\\checkpoint.pt",
+      "sha256": "40670aac160eb7eaa8254bac63bbac6ece4891b533dc29130b9019ffa6b9a1db",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\449f044d7133ebcd7848\\diagnostics.npz",
+      "sha256": "61df9a7b53eac81c84b8d302d9de60785f716b668cbdf2aeee94dd634ebf907e",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\45de28e40be34311d2f3\\checkpoint.pt",
+      "sha256": "89d2bb97c4a09d5061ad141a4984cc66ff4d946bbea6e67d98826107fdd71566",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\49e8a5db3fa5c0ceaecd\\checkpoint.pt",
+      "sha256": "a35ab4265ecf2413f1519dfc978cb37bdcbd0b122650d4c01f82cfdcc6424fbd",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\49e8a5db3fa5c0ceaecd\\diagnostics.npz",
+      "sha256": "3600bc15e7ad88d71b6624933d62e94c92e83fa81c735db9be0db6695aa58cb6",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\4bb50362e87a5ef34a4f\\checkpoint.pt",
+      "sha256": "695b158eac5d40c115ec4485aee55e3f19050de7b9095d0ef2aa4086ae89ed0f",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\4bb9eda49a1b5095a2fb\\checkpoint.pt",
+      "sha256": "0f68ded11e86f88b179f7ce638e1ed15855aae38ca702c84b13f54b5b5252587",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\4bb9eda49a1b5095a2fb\\diagnostics.npz",
+      "sha256": "137b926c5a262532aec45e0129b27955629c74c1768276386722b4334556ef6e",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\4d6867d3d1f2915f916a\\checkpoint.pt",
+      "sha256": "575d17560f83db1bffe4d550815acffdf6fd729460a2a59260d3bce7202cf6f1",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\4d6867d3d1f2915f916a\\diagnostics.npz",
+      "sha256": "9cfa0192b7476fa74eec8edf81b89dd1291e28865e98811237fec5046dd85e14",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\4f634a4dc6dd23df6201\\checkpoint.pt",
+      "sha256": "02f9ec60d73686da985a2429d32a9b5f486b9e0e9910d982a71be49c8895fcfa",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\4f634a4dc6dd23df6201\\diagnostics.npz",
+      "sha256": "c6971d7ca29d34d3f523e2621cdba7275007dff3c6f55faa4d6d875c6bcf2cba",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\52ba4efc055f85f66a40\\checkpoint.pt",
+      "sha256": "49e9121457cd2b7854fca8d7ff772f7002e6a07bc1ed4004018df185587c3c16",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\52ba4efc055f85f66a40\\diagnostics.npz",
+      "sha256": "bcf765008d2d7283b2796bcf353fc567715f958dd015dcd277798ce1bec49289",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\546550be46847feb1b88\\checkpoint.pt",
+      "sha256": "8802947e943cf5c09a7d7534fd5c84e9fc984d1eecb133265bef8bd7bb179e95",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\56537052f0ae8b115da5\\checkpoint.pt",
+      "sha256": "5b36fc8963f0fd82d3cb39fa38da7b65ea13cc368766a833dd6602e5c755ad49",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\56537052f0ae8b115da5\\diagnostics.npz",
+      "sha256": "4029e7beb14303520304a541cfbc37650136d4dc85159c1a2a8471cd5764e635",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\5af0d9d2ff4773025cd9\\checkpoint.pt",
+      "sha256": "78d07b7d572eff92192970941600cb0514dd543bf75362c652fddd86ac75039c",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\5af0d9d2ff4773025cd9\\diagnostics.npz",
+      "sha256": "c5b75017ef06fd014b70c04f2f38bcdc14751f513860155256fbbfc65ef938a1",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\5b4e794d84223e74c32f\\checkpoint.pt",
+      "sha256": "9f705cb12c7b5ab0552d1d762f51faea360bda947905cf79992f2b249bf7c601",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\5b4e794d84223e74c32f\\diagnostics.npz",
+      "sha256": "1c9306b7825e4c54406f0bc37a4f03c1603b4cad4da6772561effc32ff2afd8f",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\5cb10f320731ac859c6e\\checkpoint.pt",
+      "sha256": "14297701e0fe29b2a34ff10aab1968fc506cb5ed0c7e8545a608255f0d55934a",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\5cb10f320731ac859c6e\\diagnostics.npz",
+      "sha256": "ecb460093fed1da87c887c43aa4b7565469679a9cc7f9289e48ea61b4b30877c",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\5e82c56cbd4bfb179eb7\\checkpoint.pt",
+      "sha256": "74b4819f2df0baa237daf6a7383b6698b41bb34817466d3d6aa8c45db0abbafe",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\5e82c56cbd4bfb179eb7\\diagnostics.npz",
+      "sha256": "041b9af4129051638eefd4721186530c1679d053a4a14e72143eda600c131ebe",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\5ee9782ea5b41174c8e7\\checkpoint.pt",
+      "sha256": "fcbda7535574cfc29d15e12e4ba797f4f26e1614546b0f9412484ca0df7d8a03",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\618a99dc2c5da60910ca\\checkpoint.pt",
+      "sha256": "a6e6f83d3fb362afd76d5891a419e3024b9995359bb3ea4c615d5a225c2972ab",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\618a99dc2c5da60910ca\\diagnostics.npz",
+      "sha256": "2294b8f85c7cf855769440ff3d84fdbddc17f0950a76a0433e01f5ca0e295175",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\696a1f136c727b4eaf3d\\checkpoint.pt",
+      "sha256": "c650ad5b5a0cd220716cc75309d95726b4572175305ef7c10e57bd25cfc160cb",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\6abae5cba6742ab4e311\\checkpoint.pt",
+      "sha256": "913cf097008ead2fb52444ae02723d2e8bd8bd5df32ed34b3ab0aa96d0a1a130",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\6abae5cba6742ab4e311\\diagnostics.npz",
+      "sha256": "7068ffd6c5665b5f2551b56319f0e4a269723c2d3e840d5c27e41e51e3dbbead",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\6b18f4c43e77ceea0a42\\checkpoint.pt",
+      "sha256": "205be1ca92e715799e1478361f9d752d22d28ebf31ed5c9da8311d95e0560788",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\6b18f4c43e77ceea0a42\\diagnostics.npz",
+      "sha256": "f272f755b021610ac1eca3c640efd64fd2338b4d17638c060bed26834ecf5fe7",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\6b4e42c6fd562ca1d876\\checkpoint.pt",
+      "sha256": "27c8b0d0afdefe820e1e6d7f95f377e81e190ea9b29f005703adbfa5f9595169",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\6d31c167e6773a496d6c\\checkpoint.pt",
+      "sha256": "f66b8a58dab38a7c665801b632795073735302a8e0ff0b78bc947821299f9afd",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\709449a4002dbd0da515\\checkpoint.pt",
+      "sha256": "78505b5b2471391f192bee447006010f0cd35708517aa125cef27ba1a2971141",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\709449a4002dbd0da515\\diagnostics.npz",
+      "sha256": "b22197a00af277308cc3dd9f80079de332721419400bc450b52f19661c89f86e",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\7291f975dde8df1fad19\\checkpoint.pt",
+      "sha256": "e29325cd1653edb722f2c8c045a57f115f1c01434d6ad3b4a00c3e97a9d3e328",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\7291f975dde8df1fad19\\diagnostics.npz",
+      "sha256": "08022aae3dd047f2dfc1892d34359372f903bd4e5338f959c4db09bcec6c11ec",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\742e67f99fd08a11a6ca\\checkpoint.pt",
+      "sha256": "99a5928391d68818db20ac62fee8f36e1ae20aa1e000f211af801937c170cff2",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\742e67f99fd08a11a6ca\\diagnostics.npz",
+      "sha256": "331d156976e30748b21069abd41e607c5ec8b2e3cd8529273fd6d9d7d38bb243",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\75a6f41515e95547bb79\\checkpoint.pt",
+      "sha256": "86f902a1c115dff56b4e65622a5a171358b0ea3e01133ab50cfa16760ab75903",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\75a6f41515e95547bb79\\diagnostics.npz",
+      "sha256": "bbd0035a748f306ac1ad501176197a91d6fd28b58caf8d942ef75e6bda8d042c",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\7618ab488b511c036ce9\\checkpoint.pt",
+      "sha256": "5a09b1365fe82ef4e2bf347396b678527dd245542cc6b6f655efe714ef26fa0f",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\7618ab488b511c036ce9\\diagnostics.npz",
+      "sha256": "fca55fc9223f4314adaffd412faced597a4020e94b3f5c014dec84217c15013c",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\76ea9860002c0cc0a740\\checkpoint.pt",
+      "sha256": "9198b92e0606a95446222ace2b50b5ba808ba62085155e5b07c0efb8028bee84",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\76ea9860002c0cc0a740\\diagnostics.npz",
+      "sha256": "ff80ed784738e46cbae2a819662144cc5d93efe433b820ebbb835989fb0a186a",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\77e3b46e71eb716cd4c6\\checkpoint.pt",
+      "sha256": "eea21d24c38584314967ded8e6d3fb73aeebc33c105e95de8b6d4af8ec00822f",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\77e3b46e71eb716cd4c6\\diagnostics.npz",
+      "sha256": "adeaafa29ebdd3234318063a410df14a5d38938099d51285f28a127493ff7e8b",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\7832a5dba34f2aa105f3\\checkpoint.pt",
+      "sha256": "f60952502d453e709d0cef3354795c700c4d00d37535f8d3b01d08d2dd2af1b1",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\79e5c3d4af92d2b107df\\checkpoint.pt",
+      "sha256": "e585da46859fb8a096ff8225a0021302b2901c0a783693b7e21bca4e0ee9959b",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\79f2d99d616ff73674c0\\checkpoint.pt",
+      "sha256": "bb3e426c4fc5aaf26decf83863a9084c8b0ac826fb6045cbfaa199c7d012a931",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\79f2d99d616ff73674c0\\diagnostics.npz",
+      "sha256": "0729b26e476c0ba9153228214843b3b53d41333d83adb8009cbfd63f5463d2af",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\7a446c340d5afa08f8eb\\checkpoint.pt",
+      "sha256": "31139e607445d632be89512b6770b6c2bea8f050cde3dc06b0362fae31f7793e",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\7a446c340d5afa08f8eb\\diagnostics.npz",
+      "sha256": "2266c99207708bd69bef49e22103a4d9d4d13388c98b55a67c72056f51d01236",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\7dee59a10ec62878a021\\checkpoint.pt",
+      "sha256": "0f48d704660960b9d3ec5b4bf43535e595d49dd6fb9d9022058357e0517c5feb",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\7dee59a10ec62878a021\\diagnostics.npz",
+      "sha256": "d49d5c3db5434a56f91451fea45f9de0b81d617eef37eb28b66a60f326bbe284",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\7fca3efe40c284f5af12\\checkpoint.pt",
+      "sha256": "dcee70c7b408effbfd7a2d8d76ef01f60a297c2b68d42490009df672364b011e",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\7fca3efe40c284f5af12\\diagnostics.npz",
+      "sha256": "15815dc8857b5cbf2e0ada65a3ab8d3a5238fa542b8f902ca83b11aefbf4da35",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\82cd39f2e24f098dc6f5\\checkpoint.pt",
+      "sha256": "528476bcf01783bc281bd9b3e6c0cd82269fbd0e0b787a93a5928fcabd817231",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\82cd39f2e24f098dc6f5\\diagnostics.npz",
+      "sha256": "61a0b4d9356b1bf59277e596fc5bd6d9cb86002c0ffa095dd124099fa2255cca",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\84588e426a98d632da88\\checkpoint.pt",
+      "sha256": "71bc6d32f2893e9cd42d6585d552323c86c92d10b81eadfa243f243106dbe635",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\879aadb935c0f6e2847b\\checkpoint.pt",
+      "sha256": "9c05e63f6a26aa9180855e8c55c32860186e2cd57858edc702e6f929ccd7d25a",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\879aadb935c0f6e2847b\\diagnostics.npz",
+      "sha256": "0951d0a1bef1519bc8bb722f85033c5426caae59b66e7071727a9b2c499517ad",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\8943bac563b3bced5a4f\\checkpoint.pt",
+      "sha256": "5393f2bdec7b2317c06bb798aca19b957ddd7815a47a11628443cbe249c866ee",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\89fd23f18a7309ca9058\\checkpoint.pt",
+      "sha256": "ed5e55fb86f6004979da79d0986ea191746e5c8622791c45e6454cc09774f904",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\89fd23f18a7309ca9058\\diagnostics.npz",
+      "sha256": "a43854be46280a446f9d0f39fad4a4e3cbe573b506c6a9298b237101c6821abf",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\8af44f994b9d9205fb9e\\checkpoint.pt",
+      "sha256": "a10d2d015fe3c840cc6a46b514ea7fe8593e16d2507dc96225468df227581c64",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\8bc10cd51ab778d157be\\checkpoint.pt",
+      "sha256": "711a1617f0af2fb9886daa2fda462fdb29d7d5b8b686ff81a0605394f3b91991",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\8bc10cd51ab778d157be\\diagnostics.npz",
+      "sha256": "059d6030b1fa489bfd7c2b9dfadb76244808f4951bb27aa7756c0ec61a4eefab",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\8c2c5c26cc5f73772a31\\checkpoint.pt",
+      "sha256": "fbe8e67bbbb1e16c19c4326a04046d6881baf57e2ed04d82252c72fe39118902",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\8e8432079730a3128d85\\checkpoint.pt",
+      "sha256": "10abce80939cd713346071d8b641db6e661914c787224ddc05eea8fa98bfe49d",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\8e8432079730a3128d85\\diagnostics.npz",
+      "sha256": "90406b8be36fd825bc92e23b35fa725a7a091dce7984a008d9f1df04eee7123b",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\8ec6c51abf9c995124a6\\checkpoint.pt",
+      "sha256": "5ae60d767230865dca0d5ae1fafef0f9bd590439273c70f4e5e08702a5250ce7",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\8fe4a00c04be92d298fb\\checkpoint.pt",
+      "sha256": "b4009151fbc5606126d3ddae90cb0af16c9dd4de808c016e23400ddb4e0078d7",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\8fe4a00c04be92d298fb\\diagnostics.npz",
+      "sha256": "dcbbaae415199e83b4afafad12b610ed9cbba1a1b5ca738a86aeece11fa00c40",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\909a376d942b4b989e71\\checkpoint.pt",
+      "sha256": "faaf6860cae37a2f45201c7381bbf8aceaf0d88b70230e3ef317b1325efc7638",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\909a376d942b4b989e71\\diagnostics.npz",
+      "sha256": "95aeb3dd903c5b0e58ac88991e41af1732605f73af822514cb84b3bba9f3e3af",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\909de4bb8d8913cc53ae\\checkpoint.pt",
+      "sha256": "71b60d8ac3370ba852085a0fe7f4520239d99a91019c6034310be702cbd5df7f",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\909de4bb8d8913cc53ae\\diagnostics.npz",
+      "sha256": "e90cad6b956ab299348def85f682b658ce7ca7296c485529b69c1154a9af6674",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\9102ce9267ce4b5a240f\\checkpoint.pt",
+      "sha256": "4156dec97858b2e927dd031fdf6dc9e4285bfc3933c2cd0bdb9e5f24a8bc4f6b",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\9102ce9267ce4b5a240f\\diagnostics.npz",
+      "sha256": "4497049f6dac42f59196aad52d60807f1f6307bd8346e07b2b71a8531b6e4c1c",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\952111bb53c25f0d69a7\\checkpoint.pt",
+      "sha256": "dd91007e4ce581766da67d674ad096b3e34d4ae4470bce08716fbfc331de9110",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\952111bb53c25f0d69a7\\diagnostics.npz",
+      "sha256": "39f51976da740cf43496b6845b12e35bd14bd37fabee8fa3d7541594f62cf780",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\95791ec2fba0df92b5f8\\checkpoint.pt",
+      "sha256": "b9be39f3ad934f6127b5fc5ca8ac1533dfdf04666a1881f5889b6938d889570c",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\95791ec2fba0df92b5f8\\diagnostics.npz",
+      "sha256": "34b7a9d5b4beb74383ed81a00bc3dbf86800622ed5cddcb6dd9dd23c0c47c866",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\957a80ddaa0010990e58\\checkpoint.pt",
+      "sha256": "be757585e806cfdc47100ecf8fbe4e106ea63420bab4ed83692b06fff0e915ad",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\957a80ddaa0010990e58\\diagnostics.npz",
+      "sha256": "15e08c587c19c6e025f7aeb3eec68ff0553ad810fa9d45ee89e0b862fe8c9ad1",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\969194383ae9a7322549\\checkpoint.pt",
+      "sha256": "0b8dd6a29fc49110905474ea37d72aefd7dec62e25c0963514faa61e89e61f04",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\969194383ae9a7322549\\diagnostics.npz",
+      "sha256": "88bd38e2e7e1630b8b218d66c1c647e9f4a9236066978f21f8b841df712de987",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\96f9865a5bf6be94337a\\checkpoint.pt",
+      "sha256": "a844c39be0983d67bc03b055017bab396c776509bce7bba87e426e7035f06cf6",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\96f9865a5bf6be94337a\\diagnostics.npz",
+      "sha256": "eccb3f6f53456ee76e40be8483a10fb5db41fdbea3ee712e3434856af9dbbc9a",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\98c092e08c84cc7c4baf\\checkpoint.pt",
+      "sha256": "e1f140d6191419a9764c0e88f068b3dc01592232be6a36ae6b0a9bf5438c6dad",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\9fc29eefd9eb1e288a55\\checkpoint.pt",
+      "sha256": "e60ec5ce1c0b009ab9a693bef64055b17463805feeab5dd6154939857c6d0616",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\9fc29eefd9eb1e288a55\\diagnostics.npz",
+      "sha256": "0df8779f47063b89cc848b048ea06c2cd051b4002a550f5aae88adf8cf0c1900",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\a06ae3249c77f99e5134\\checkpoint.pt",
+      "sha256": "b53c03f0ff7cbdaa448b7b8e7e7f77493dd0691e3d6d8f812e37f22fbc513107",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\a13c1a2919a6e80ab0cc\\checkpoint.pt",
+      "sha256": "1b822966ec730c72cc7001b80751872533473ef982437c259ac70412b651f345",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\a32343e630597ca050bd\\checkpoint.pt",
+      "sha256": "560127ba6042d817558623dbff45d7b3816ecf6f6d3b3563f59fc994f697cb90",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\a32343e630597ca050bd\\diagnostics.npz",
+      "sha256": "a6569c7b04a0b4983b580625f6ce81b868013c6ac60e1860799538175003fed6",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\a4674508039fd112954a\\checkpoint.pt",
+      "sha256": "83e4e88522b1158110748662a9804bb276bc7739944aa217f3c04c9b421635cb",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\a4674508039fd112954a\\diagnostics.npz",
+      "sha256": "de64a78507017c299d046d3ed4b94379dca661043c5d50e39b2d7a33ca5f9d62",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\a4674a4cd4aedf224436\\checkpoint.pt",
+      "sha256": "d04d8b92f15bbc9f0c9cccc12c83ca69d0fe81b631d7d8bce13034d564fe7ba9",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\a4674a4cd4aedf224436\\diagnostics.npz",
+      "sha256": "15e5522d427d39d99ad6e95e2800d1dabd75549ad45128bf5d1544681eb68cf8",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\a72ac4a5c07b8b382c89\\checkpoint.pt",
+      "sha256": "80ee0c7e003290c62fe057095a389a298a417f7f8fc4af2ea2b3f6648d5dca2e",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\a72ac4a5c07b8b382c89\\diagnostics.npz",
+      "sha256": "406a836b2a39c750b5a1c598f85049e100f63d3965cc9f54369032e82b193142",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\a7b9e4c1fb42402dcd6c\\checkpoint.pt",
+      "sha256": "cea678d233c7ded75f9bd1dd39f7de19229324aa6cf8bb59a12db3800c0314ec",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\a837a86c8c803b45bb97\\checkpoint.pt",
+      "sha256": "63bf4e95d8c10f005036cf2fbd858e89d8a48436b051921596a1208430f2bb23",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\a9ca2270b43fa627fad2\\checkpoint.pt",
+      "sha256": "62a7c5d77f3a17b076a6e101bf038cc098a4776b224c2149c89aaea00f78d970",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\a9ca2270b43fa627fad2\\diagnostics.npz",
+      "sha256": "7b101c9d11fe887d4fb3b897abfb11799a277cd244ecc1c913433463186575ce",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\ac772ea16df7e948dacc\\checkpoint.pt",
+      "sha256": "b4c80fd3583469d1d9e3b80bc3059efa96393be8ded75173f6bfa60103b62a60",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\ac772ea16df7e948dacc\\diagnostics.npz",
+      "sha256": "d19287b98f7d138bcf510fb258034ef44337593795d0604fa28ea565e150f667",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\aee075e80c4a2420e0f7\\checkpoint.pt",
+      "sha256": "f2f021cfbb8f13013290fc80fd2971a7b065ff00418b84c7da21334458d30431",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\aee075e80c4a2420e0f7\\diagnostics.npz",
+      "sha256": "7c397513ade833343b0cd5147a3de8a6c38d28b2ce527db4d8dc97844682a7ff",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\aef5603321c3fa285325\\checkpoint.pt",
+      "sha256": "c95e16923aff51f12c610208d4c4c2cb381259460a2c488403b35ed16753fd0c",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\aef5603321c3fa285325\\diagnostics.npz",
+      "sha256": "598edb1073b07c0548b35c71b036f913415a20e6c6327d8feb8a066befbcc832",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\af5dfb705435d77e1fc8\\checkpoint.pt",
+      "sha256": "29a2b6b8c3e77151b81e4c5b236066fa203430fb59e84eb829b592f551f4745e",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\b0178dd0caa356e7a75a\\checkpoint.pt",
+      "sha256": "af1dfaf9ae5e0dbd7c8341670aa3fd47aa6d9bd939cf5672f2872c5a03119be3",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\b0178dd0caa356e7a75a\\diagnostics.npz",
+      "sha256": "3fce20efb40355084703cb2e959cab7d96a0a54a239cf43b7d4c978e5b3cd5e2",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\b039f3dc9b06fa0ba513\\checkpoint.pt",
+      "sha256": "6baab86792725233f800395b927c8072ba55f77d265678403c0c7c83d47402f5",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\b039f3dc9b06fa0ba513\\diagnostics.npz",
+      "sha256": "8408ad9906c08f649e31555503079bfd8fb81bab99c057bf8721515e1f6f1c91",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\b668be16c4cc13bb9dbc\\checkpoint.pt",
+      "sha256": "2dfd519dd7ffe8335ab55b76c577f966125b6e0afa3efa305ed00353f6daa0ca",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\b668be16c4cc13bb9dbc\\diagnostics.npz",
+      "sha256": "8a4747c247db9bfa78118291ce8205cb21940c5794959941d8cba804bba59447",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\b89777b6d9acfc421ada\\checkpoint.pt",
+      "sha256": "4765c8da66e333c9a1c46de2a9b90b5f36ecbd709fd8672f059ab1c0e65eb46a",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\b89777b6d9acfc421ada\\diagnostics.npz",
+      "sha256": "4d36b8039e7f4ffc1aa2eed1353d875668c3004b0d9d0694b6987ecc2f50de39",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\ba9e489abdd1eef94691\\checkpoint.pt",
+      "sha256": "1c9d056c232669fd3bd28c4de4829d3366916a1ce1153cff79e59bfe67edadce",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\ba9e489abdd1eef94691\\diagnostics.npz",
+      "sha256": "f66d7c6c014ef666205836b81a66135153a1834a863d70aa3fceacf7614ebe10",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\badd12d38e89ea19917e\\checkpoint.pt",
+      "sha256": "f17b83e488227643a55bc969ee1f514edccd2f3d0ef10bae4107bd22b6191fab",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\bd28612237956d24e653\\checkpoint.pt",
+      "sha256": "e8d3898d8d6ca5824f0b3c3a5e9474640679d6a5d4db171f01c71feaf6ec44f9",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\bd28612237956d24e653\\diagnostics.npz",
+      "sha256": "e664ed48151b6d62f75370c8de9ac5eaea9ffcb3e5d7d6485914869e820b114f",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\be3262340a673193cc2a\\checkpoint.pt",
+      "sha256": "8977abb54247abfd00b6480b6949b2a2202d3b6888229b0034157fc31670b6fa",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\bf3ce3b6ba01ac7c53b1\\checkpoint.pt",
+      "sha256": "fc745be57df9cb29e5e7b00aefe88bacc33cca3a9891117da9eb44042014da6a",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\bf3ce3b6ba01ac7c53b1\\diagnostics.npz",
+      "sha256": "e50af34c90079906c476762c5399ee7ca22c5b354ecceed738d5f47c30213ef9",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\bf52f84b46327c57b1e0\\checkpoint.pt",
+      "sha256": "36dbb53c7d2799a3ecf9f54e8ef5418acd0cdc51c98e1a5f0b0ceee25effa25e",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\bf52f84b46327c57b1e0\\diagnostics.npz",
+      "sha256": "804f761b99cf4be9b1b9bad6f6c5c6e8b45b08a0b0f83af4f3582994e507b87d",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\c11aa962e8e05d403a7e\\checkpoint.pt",
+      "sha256": "35b3e63b0a23e0f2186c417b51347581d2a508cdab8e206b66c15aff64be4dc1",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\c11aa962e8e05d403a7e\\diagnostics.npz",
+      "sha256": "2e2aa9d54c7ae5ca085406e15b488653d40796327f3d613a665300cfa27d3558",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\c3ce9f2c543a84f84e91\\checkpoint.pt",
+      "sha256": "03782ad2dd58b9ce26f8d6d06cb7430ff2dd83f96fa14a90b3551bc1cc4bc335",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\c6689ef0fc6a4bb8957c\\checkpoint.pt",
+      "sha256": "f7eb9df98cd0828df6dda4b32d62a0dd84cd314123a87a96fc546b14905c5e33",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\c6689ef0fc6a4bb8957c\\diagnostics.npz",
+      "sha256": "b083a23ba6d460eb639e3b93dc7e9d2835e7f63638507ca6ae5b937f08356493",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\c708fa04185ff2e03f6b\\checkpoint.pt",
+      "sha256": "785e652e52d29aba8e353f69a4854aaa9b669680b39a0c3a9a23c04a134bf88e",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\c708fa04185ff2e03f6b\\diagnostics.npz",
+      "sha256": "32cbf33c6ac3043e1068710bedf9f9fa5478670e08da03ae436a65f171a892b6",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\c90309076f2df7ad2c9f\\checkpoint.pt",
+      "sha256": "44c15d2091363a67dc8d472ef96030f1d6db9d6f6f9d3c40f60070be64e67f39",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\c90309076f2df7ad2c9f\\diagnostics.npz",
+      "sha256": "20af9796ce0233e8c181620fddb9b9157d7eae6cb39eb95bd0fd8742144ad720",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\c9f6dca0a0740a24a7e9\\checkpoint.pt",
+      "sha256": "8e3f11880b7b1c3be183d070cee7524a6dbf51b974f525873fd2b70eea8ac192",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\c9f6dca0a0740a24a7e9\\diagnostics.npz",
+      "sha256": "b1fc8e13595171e487acac26d2756d9501a1791ddac896f258358a257fa0dade",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\ca358cc87f8f9965dc0f\\checkpoint.pt",
+      "sha256": "129418b3d2ce873f0268e29449b4ccd8c7d5afbb76748a388473b4ab88feec7a",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\ca358cc87f8f9965dc0f\\diagnostics.npz",
+      "sha256": "3ecf8e0bcc370633313c6020c356f2f00b9c57e78b2017cdec36184d6d6addf9",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\cb920963df24f3a84fbd\\checkpoint.pt",
+      "sha256": "2594e0d653ad6c9ba33f7d24d204a616bb6c6f6a09a35ffeacb6da3d9edb9dec",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\ce8279426caf728bbd25\\checkpoint.pt",
+      "sha256": "43edc8555bfad53ca29cca934cb9569ac7f8ceb2032cda49be78a5f6eeb74ed9",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\ce8279426caf728bbd25\\diagnostics.npz",
+      "sha256": "c7024f4afe090226ce63e9a6b72d36ef56371a768d75c7a03b9b3182a2091145",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\cfb0d48bac523ca7962f\\checkpoint.pt",
+      "sha256": "203ac1a8c79dca5e1660825b934ba11e2f6703d5f41ec723bcc1a52fb95b1377",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\cfb0d48bac523ca7962f\\diagnostics.npz",
+      "sha256": "ba084cad3becaecae250afbe0e1b32e4f4618460b6b3be272843d9d7d63706b2",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\d167bf2ed033a3fd2f75\\checkpoint.pt",
+      "sha256": "5f0efdb847431a467784cd6a32e7f0bcd0b8074964742b38880d7fec87a97bae",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\d167bf2ed033a3fd2f75\\diagnostics.npz",
+      "sha256": "3ec7322f1c8b8bc4e8bd97b976d9079ab0ad0781b735450ee8138b7b51057a39",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\d619970d9248316f83e6\\checkpoint.pt",
+      "sha256": "4e1fbe872a23f84885f13898372677d63d3415f0e09a0d9327203c752cd919be",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\d619970d9248316f83e6\\diagnostics.npz",
+      "sha256": "3d7ef5998f8bbe696213d1c438a34527857fd6787463fe1ae77c9b1119b0b91f",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\d6fc9cbbc0252bb4014f\\checkpoint.pt",
+      "sha256": "241ddb904919b340aeb2c9c4b853836095339581846e4a9b76d42d4fbfc966d0",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\d6fc9cbbc0252bb4014f\\diagnostics.npz",
+      "sha256": "8ab1ebf383b6dbd3648eacc7a4a62635ee922ffa3d3be24031bd46a49ba63350",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\d81ced2670af65ca3342\\checkpoint.pt",
+      "sha256": "43dc8fb5c1ff29558501df11ec1dae5e048282e306f3f50af00a7ed50ec4863f",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\d81ced2670af65ca3342\\diagnostics.npz",
+      "sha256": "360bc8a2cb8f98f91ce0a4007866649d9349ed71304f8b2d60c55dd39918c117",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\d9d61be3ae39603c0de2\\checkpoint.pt",
+      "sha256": "a5fb0a0a487923f2e1d1cb0a6fbd9ffccc39aea27c39de8af882da864f371204",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\d9d61be3ae39603c0de2\\diagnostics.npz",
+      "sha256": "1b5ffecfae1ee6331fc109a1a46c991a790c9f50f3f56cdfbad1a01c63671e61",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\da3c1c4d1ff937e79798\\checkpoint.pt",
+      "sha256": "b5824128c5bfdf08db907e8169a8a4bf77de5443edbc6d6ead0865095c3f4c40",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\da3c1c4d1ff937e79798\\diagnostics.npz",
+      "sha256": "2a70a06a03a29f3f60e5f2785e704595e4336958e40faad85c185b3919a401e7",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\db69303fdf0b2f921b54\\checkpoint.pt",
+      "sha256": "9dea5157292e1a89c9c344b043bfdfb43b657f348ea3d292bd9611339e78351c",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\db69303fdf0b2f921b54\\diagnostics.npz",
+      "sha256": "5168b5326cecd2023dfaee999a3e05776e71c4cbc2663712c1a9a122e74b6576",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\dcd7a8d23054d5366586\\checkpoint.pt",
+      "sha256": "9e0f030aa5b8c6b5349e16ecb407ca754c7e6d6b1479196300cdc352638a2be4",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\dcd7a8d23054d5366586\\diagnostics.npz",
+      "sha256": "a0b12f0897ef09c0118de403f334b63e9473e5680f711fd6c6c0d877996149a0",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\dda10b9615688b913f2a\\checkpoint.pt",
+      "sha256": "6783f800f4c02177fa6665bbaa0aa86395ddaacff59a427cd4a1f9c4911d62bb",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\ddf01c9085785e3e8666\\checkpoint.pt",
+      "sha256": "6a2a0465eb0ea6f7ff506a1ba39dc383a44d6b865dbd9963077f3fb9813efd17",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\dea7dbd0fc0ec784fa79\\checkpoint.pt",
+      "sha256": "6edfc45e2ff40154c8d52607233fb64b8c6b414831dd830147a04bce3266d080",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\dea7dbd0fc0ec784fa79\\diagnostics.npz",
+      "sha256": "007573fac34b70756ea9a722ba3c97b60d32a2b3263186884f5752a1e57162b0",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\deaadde79369beaf94aa\\checkpoint.pt",
+      "sha256": "e66f077f9f10273c88cd7beb3d39b7f5b36367cae1c7dcfa9694ac2d7e63e24e",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\deaadde79369beaf94aa\\diagnostics.npz",
+      "sha256": "05f1bacd9cb37928f55068141ea5577059477ff3535c41848e4c3f5660fa2867",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\e191b241c22d2452456b\\checkpoint.pt",
+      "sha256": "ca25d58f7bc88c90b3b5b1065aaaf8cd0ca0d534845d798b41b5967d5074de41",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\e191b241c22d2452456b\\diagnostics.npz",
+      "sha256": "fa7f3bb3278ff14761038175f189793b05d24ae12ec1419ff8bb2eb7c2eaba29",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\e23b2ebe3e7b85a7ccbc\\checkpoint.pt",
+      "sha256": "5e3c73158748a2b13b09b1bcd77663ca4dd5f694e5532156b9c321da8e92c1c8",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\e23b2ebe3e7b85a7ccbc\\diagnostics.npz",
+      "sha256": "74a0e208958f0c448a8a87d315984da6fb2b449eb212106dd2a7bda5d1d79aea",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\e3963a592fcf2f914449\\checkpoint.pt",
+      "sha256": "54622a5a7cde8ae5d64a5694f8b865b1713c0cb065049498c6d5baa58a958d17",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\e3963a592fcf2f914449\\diagnostics.npz",
+      "sha256": "461cf29495b32e79e6dbc3846263eb028d26ab9b4c874eb3e90f499b5c1f2254",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\e4422c4434b8d92856f1\\checkpoint.pt",
+      "sha256": "629efa1bfa5eef11ca7d310a8bfa88c9f9bbb208b73ded7e03ee8c41ab364f18",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\e4422c4434b8d92856f1\\diagnostics.npz",
+      "sha256": "f7b7c540e868b505214a45c5705b09f9142797b578dbf763f2b71a420c698222",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\e537ac2b0602ca7ef11b\\checkpoint.pt",
+      "sha256": "b3aa353af86faea904096f06e450bfbb8140f24f7b7b35030aeb614df2651dff",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\e537ac2b0602ca7ef11b\\diagnostics.npz",
+      "sha256": "b85789492d07b843556db3773c0852104c6e2c146f844d7b9d0e801388233060",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\e72975260aa7391b75d8\\checkpoint.pt",
+      "sha256": "b5cc10b06775a7cacf42b042c8dbaf84995c63342f8941725f63ce64b8df2713",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\e72975260aa7391b75d8\\diagnostics.npz",
+      "sha256": "775445624a57ef752194085a4b9a724b2ff9464f88ea8bfb841a8e4a0c23704a",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\ec3bb5e9bafd1d71b5ad\\checkpoint.pt",
+      "sha256": "94bff009f45bb6a513d923a07d60ccdd60103eeb8502520adabcee87f859ae9e",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\ec3bb5e9bafd1d71b5ad\\diagnostics.npz",
+      "sha256": "d885a8aedf6856be32476f13c3faf492b281e3b571786d307b7b1af2761a4a37",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\ed64c5a17b70ffd47127\\checkpoint.pt",
+      "sha256": "2842b24707bba3429763b60dc9cb13444f925c94a15a169ffb2ec2a8f9a104f6",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\eeaa56da5bfd6bf164fc\\checkpoint.pt",
+      "sha256": "ed0831e03930faca2ec18b7c8ff5e1e047e6cba00164cb7292c795580dc30fd5",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\eeaa56da5bfd6bf164fc\\diagnostics.npz",
+      "sha256": "868f94f6a15d32938cfe63f4768fad96b74cc3f712509b9da6f08ed05881e674",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\ef7d7ce76a1236787e06\\checkpoint.pt",
+      "sha256": "6194e5d374ef89f9461016262eb841f18017745be8bac2624a37c9671f1af427",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\ef7d7ce76a1236787e06\\diagnostics.npz",
+      "sha256": "4c31403094c8e89fb83fd5baf8e6ed04a66e8b6da8d240b8ac660f341545a365",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\efbf66cd8ec25074f49e\\checkpoint.pt",
+      "sha256": "e9a0974ff48be644bf63632f024029f31d5335f5e3bb79979c9ccfa12335df9f",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\efbf66cd8ec25074f49e\\diagnostics.npz",
+      "sha256": "8936c6688484eb8643a01aff593136ab4969e874fcef041d6ad736ba197a0d3f",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\f099041071b50ac2c786\\checkpoint.pt",
+      "sha256": "2263179c6b1d1eb46fcf8310371ecf64af5d28ff651f574420485de717e8d8ae",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\f099041071b50ac2c786\\diagnostics.npz",
+      "sha256": "b54a572c446a95473607be56693a9d95fcb6cca3b4fbf0ef793cb842044e0039",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\f18df470300068080cc9\\checkpoint.pt",
+      "sha256": "644858d5192553fa79728aa183cabfc6d91babe21adc03a3d9dc80133eaf9fd5",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\f18df470300068080cc9\\diagnostics.npz",
+      "sha256": "c5e6f8f2458e6f0e7995d5f1d6c8d95598b6904f250c24c533ccd565da611ea5",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\f19d55c2bfdbcd932dae\\checkpoint.pt",
+      "sha256": "aa7af35a3b8fe70550ac9021517feb6e274bb38ad6cfbbdfc94df6a50d1827bb",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\f19d55c2bfdbcd932dae\\diagnostics.npz",
+      "sha256": "8b81d2c1f7dbc9b7fdc3ac24ba5939d6e7d6fb4f37b9ac9907e8380b4d5ea03f",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\f3645507be7334d91054\\checkpoint.pt",
+      "sha256": "5556431936c97b5220d6bbe73398fc9c67939b08a4ec44567503dbd25c61dc55",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\f3645507be7334d91054\\diagnostics.npz",
+      "sha256": "5f3a3471cb3af104019185e90e368c8aa54029a6d23f1f798ca535b416b2de6f",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\f41dfc505ec822b57071\\checkpoint.pt",
+      "sha256": "04f88685f10109cb5ab847ab7d3aa5e3bde21cfd37f9414cfec580c51267a6a0",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\f41dfc505ec822b57071\\diagnostics.npz",
+      "sha256": "a5d1236437bbfec2aecd53ce52ae97ae7fec013e9223c37c1ff14656b81e8498",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\f5bdc1b569f185420961\\checkpoint.pt",
+      "sha256": "27f14e0d52468dd9ad3d973c010b9863872a03af58a4399094fb3137fec7b1bc",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\f861a4482a8ab5c0333f\\checkpoint.pt",
+      "sha256": "6c5c9823874b0169d0069dcdf74f05ecf2384b137018e0f8d8cced709169c40e",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\f861a4482a8ab5c0333f\\diagnostics.npz",
+      "sha256": "88b128857bff394dc55d058a8578346c410ba59321d065839b54d1df532b4ca6",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\fa2907e1940ad9b21610\\checkpoint.pt",
+      "sha256": "3238d4a9026992bfaf73ce1925450645e7b585cf08eebde27a2aa1425e56b86d",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\fab50a819f52cb1369d2\\checkpoint.pt",
+      "sha256": "da2500c994f5c39a941d437349054a8db2df7c67b652149df9efb48b484e5015",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\fab50a819f52cb1369d2\\diagnostics.npz",
+      "sha256": "6600f58d3af6eaff5fe50a197b7658c6d01245589ffb327b7111bfc1e92f0c32",
+      "kind": "diagnostics"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\fd309d185aa68290498c\\checkpoint.pt",
+      "sha256": "3c7c7ebc6c2cd23c37288e2ec626414459b19f58c005e6d1cd4171ba8ab836b4",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\confirmation_v3\\fd309d185aa68290498c\\diagnostics.npz",
+      "sha256": "8e213b681c5b6935d35ccc4067f56a52a7f5934b29d669099cd5eaf8df799bbe",
+      "kind": "diagnostics"
+    }
+  ],
+  "figures": [
+    "regret_0.png",
+    "regret_1.png"
+  ],
+  "analysis_script_sha256": "4e1eec71270eeaa625fc671a1ec10cb02972bd7668cfb48a8129097e2b3d6058",
+  "helper_script_sha256": "856ac92400fe3fe5383100203338c77d12fe61a216a3668fdd604c9442f43db3"
+}

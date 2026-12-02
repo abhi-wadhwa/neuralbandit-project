@@ -1,10 +1,10 @@
-# NeuralBandit: Variance Reduction under Drift
+# NeuralBandit: Reward Learning and Selection
 
-A CPU-first research implementation of neural contextual-bandit committees, with audited reproduction choices, selector forgetting, and lower-variance feedback estimators. Independent studies distinguish the original forgetting hypothesis from the later variance-reduction extension.
+A CPU-first research implementation of neural contextual-bandit committees, with audited reproduction choices, selector forgetting, feedback estimators, and controlled reward-fitting experiments. Independent studies separate the original forgetting hypothesis, variance-reduction extensions, and the later learning investigation.
 
-**Status (December 2, 2026):** critical methodology review completed with **129 passing tests and 580 research runs (11.6 million online rounds)**. The original forgetting proposal did not establish an improvement. New marginal-weighting/shared-feedback options were tested separately, then under matched exploration/rate controls and an independent 20-seed cohort. The combined method reduced regret by 8.97% on irregular drift and 14.10% on stationary streams versus matched NB2; marginal weighting alone also improved. Shared feedback's incremental value remains uncertain, and LinUCB remains stronger and faster.
+**Status (December 2, 2026): 160 tests pass.** The v3 investigation completed **360 new research runs / 7.2 million online rounds**, plus matched-feedback and fitting diagnostics. On an independent 20-seed confirmation, unweighted MSE reduced regret by **17.04% on irregular drift and 27.58% on stationary streams** versus the prior marginal-weighted neural method, winning all paired seeds. It also beat the normalized-IPS scale control. LinUCB remained stronger and faster. Unweighted training changes the regression target; this is not a new regret guarantee or a general superiority claim.
 
-Start with the [critical review](docs/methodology_review.md), [executed results](docs/methodology_v2_results.md), and [methodology runbook](docs/methodology_runbook.md). The full historical reproduction, long-horizon main evaluation, and manuscript remain outstanding. Earlier [build/pilot results](docs/results_summary.md) and [compute profile](docs/compute_profile.md) are preserved as historical evidence.
+Start with the [v3 findings and held-out results](docs/v3_results.md), [claims review](docs/v3_claims_review.md), [artifact guide](docs/v3_artifact_guide.md), and [runbook](docs/methodology_runbook.md). The [earlier v2 study](docs/methodology_v2_results.md) retains its 580 runs / 11.6 million rounds, including the inconclusive forgetting/shared-feedback increments. Together these reviews contain 940 research runs / 18.8 million online rounds, excluding earlier pilots and offline diagnostics. The full historical reproduction, long-horizon main evaluation, real-data extension validation, and manuscript remain outstanding.
 
 ## Start here
 
@@ -43,6 +43,7 @@ Available stages are `smoke`, `pilot`, `pipeline`, and `full`. Repeating the sam
 
 - NeuralBandit1/2, discounted EXP3, periodic selector reset, and uniform model selection.
 - Opt-in exact marginal-action neural weighting and EXP4-style shared selector feedback, with independent factorial and matched-control evaluations.
+- Opt-in normalized IPS, unweighted regression, scaled BCE, matched zero-initialized hidden biases, and actual parameter-step diagnostics; defaults remain unchanged.
 - NeuralBandit3 under a documented interpretation of the source's terse feedback attribution.
 - LinUCB, discounted LinUCB with a fixed tunable confidence multiplier, linear Thompson sampling, and Banditron.
 - Indexed synthetic stationary/abrupt/gradual/irregular streams with matched potential rewards across agents.
@@ -68,6 +69,9 @@ The implementation choices are recorded in [reproduction_contract.md](docs/repro
 | `methodology_v2.yaml` | Fixed mechanism comparison: 240 runs, 4.8 million rounds |
 | `sensitivity_v2.yaml` | Exploratory exploration/rate controls: 180 runs, 3.6 million rounds |
 | `confirmation_v2.yaml` | Locked independent short confirmation: 160 runs, 3.2 million rounds |
+| `development_v3.yaml` | Fixed eight-cell learning factorial plus two controls: 200 runs, 4 million rounds |
+| `confirmation_v3.yaml` | Frozen unweighted-MSE confirmation with three controls: 160 runs, 3.2 million rounds |
+| `candidate_v3.yaml` | One-run unweighted-MSE preset using development/demo seed 5020 |
 
 The full reference matrix is **250 million online rounds**. Profile the actual machine and inspect `preflight` output before scheduling it; no fixed runtime is promised. Reference and extension metrics/protocols must remain distinct.
 
@@ -111,4 +115,4 @@ The original project brief is [ARCHITECTURE.md](ARCHITECTURE.md). The analysis p
 - [Besbes, Gur, and Zeevi: Stochastic Multi-Armed-Bandit Problem with Non-stationary Rewards](https://proceedings.neurips.cc/paper_files/paper/2014/file/91ba7292e5388b90b58d0b839a7f19ec-Paper.pdf).
 - [Russac, Vernade, and Cappé: Weighted Linear Bandits for Non-Stationary Environments](https://arxiv.org/abs/1909.09146).
 
-This project evaluates selection-layer forgetting in a neural committee. Forgetting itself is established prior work, and any improvement claim must come from recorded experiments.
+Forgetting, importance weighting, and unweighted reward regression are established ideas. The project's contribution must be described through its controlled evidence and explicit limitations, not an unsupported claim to have invented these mechanisms.

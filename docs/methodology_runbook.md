@@ -2,6 +2,20 @@
 
 Read [methodology_review.md](methodology_review.md) and [methodology_v2_results.md](methodology_v2_results.md) before interpreting a run. The plans distinguish retrospective review, a fixed mechanism study, exploratory sensitivity, and a locked short-horizon confirmation. Do not pool these cohorts and call the result held out.
 
+The newer learning investigation is described in [v3_results.md](v3_results.md), with diagnostic provenance in [v3_artifact_guide.md](v3_artifact_guide.md). Its scientific source hash differs from v2. To reproduce the historical v2 source exactly, use an isolated checkout of commit `2321d315c3b0b775437739bf633010e597d2c099`; current default trajectories are regression-tested for equivalence, but source hashes must remain distinct.
+
+## Run the v3 learning study
+
+The recorded configs fix 200 development runs and 160 confirmation runs, totaling 7.2 million online rounds. The confirmation candidate was selected before its seed cohort was accessed. These commands reproduce the recorded settings in new directories; designing a new candidate requires a new development/confirmation split.
+
+```powershell
+uv run --frozen neuralbandit sweep --config configs/development_v3.yaml --jobs 2 --output runs/reproduced_development_v3 --resume
+uv run --frozen neuralbandit sweep --config configs/confirmation_v3.yaml --jobs 3 --output runs/reproduced_confirmation_v3 --resume
+uv run --frozen neuralbandit run --config configs/candidate_v3.yaml --output runs/my_v3_candidate
+```
+
+The candidate preset runs unweighted MSE with the existing 15-model bank and selected-model EXP3, action exploration .05, and rates [.001,.01,.1]. Its seed 5020 is a development/demo seed; no run with that preset was used to select the method. It changes the supervised risk weighting and does not provide a new regret guarantee. The [analysis protocol](v3_analysis_protocol.md) gives the frozen analyzer commands. To reanalyze the recorded local evidence, use fresh analysis output paths; to analyze regenerated runs, generate a corresponding development selection so its provenance points to those runs.
+
 ## Reproduce the software checks
 
 Run from the project root with Python 3.12:
