@@ -1,0 +1,22 @@
+{
+  "declared_at_utc": "2026-12-02T10:45:41.911393+00:00",
+  "status": "frozen_exploratory_followup",
+  "code_hash": "b9ef631e88bdc6aad8d9ee11a2bd14c679b540ac797dd36ffc3e416ab17ebbcd",
+  "resolved_configs_hash": "946067b49a3aff2478d37057c5b5f67084d17b53ab34bc047eb57181d0c3d9bd",
+  "plan_sha256": "df2faa16eb161b3fcbf256352b6cd8b5e99c41ea6c87f027a2920a9553521b2a",
+  "seeds": [
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019
+  ],
+  "runs": 180,
+  "rounds": 3600000,
+  "outcome_selection_is_not_confirmation": true
+}
