@@ -1,8 +1,10 @@
-# NeuralBandit with Forgetting
+# NeuralBandit: Variance Reduction under Drift
 
-A CPU-first research implementation for testing whether discounting EXP3 model-selection evidence improves adaptation in a neural contextual bandit. The primary comparison changes the selector's retention factor while keeping the neural committee and its selected-action updates fixed.
+A CPU-first research implementation of neural contextual-bandit committees, with audited reproduction choices, selector forgetting, and lower-variance feedback estimators. Independent studies distinguish the original forgetting hypothesis from the later variance-reduction extension.
 
-**Status (December 2, 2026):** implemented and validated with 98 passing tests and 109 completed runs (885,000 online rounds). The short held-out study does not show an improvement from discounting. The full research sweep and manuscript remain outstanding. See the [results summary](docs/results_summary.md) and [compute profile](docs/compute_profile.md).
+**Status (December 2, 2026):** critical methodology review completed with **129 passing tests and 580 research runs (11.6 million online rounds)**. The original forgetting proposal did not establish an improvement. New marginal-weighting/shared-feedback options were tested separately, then under matched exploration/rate controls and an independent 20-seed cohort. The combined method reduced regret by 8.97% on irregular drift and 14.10% on stationary streams versus matched NB2; marginal weighting alone also improved. Shared feedback's incremental value remains uncertain, and LinUCB remains stronger and faster.
+
+Start with the [critical review](docs/methodology_review.md), [executed results](docs/methodology_v2_results.md), and [methodology runbook](docs/methodology_runbook.md). The full historical reproduction, long-horizon main evaluation, and manuscript remain outstanding. Earlier [build/pilot results](docs/results_summary.md) and [compute profile](docs/compute_profile.md) are preserved as historical evidence.
 
 ## Start here
 
@@ -40,6 +42,7 @@ Available stages are `smoke`, `pilot`, `pipeline`, and `full`. Repeating the sam
 ## What is implemented
 
 - NeuralBandit1/2, discounted EXP3, periodic selector reset, and uniform model selection.
+- Opt-in exact marginal-action neural weighting and EXP4-style shared selector feedback, with independent factorial and matched-control evaluations.
 - NeuralBandit3 under a documented interpretation of the source's terse feedback attribution.
 - LinUCB, discounted LinUCB with a fixed tunable confidence multiplier, linear Thompson sampling, and Banditron.
 - Indexed synthetic stationary/abrupt/gradual/irregular streams with matched potential rewards across agents.
@@ -62,6 +65,9 @@ The implementation choices are recorded in [reproduction_contract.md](docs/repro
 | `evaluation.yaml` | Held-out evaluation across synthetic families and CoverType |
 | `ablations.yaml` | Half-life and committee-size sensitivity |
 | `reference.yaml` | Historical comparison: 100 runs at 2.5 million rounds each |
+| `methodology_v2.yaml` | Fixed mechanism comparison: 240 runs, 4.8 million rounds |
+| `sensitivity_v2.yaml` | Exploratory exploration/rate controls: 180 runs, 3.6 million rounds |
+| `confirmation_v2.yaml` | Locked independent short confirmation: 160 runs, 3.2 million rounds |
 
 The full reference matrix is **250 million online rounds**. Profile the actual machine and inspect `preflight` output before scheduling it; no fixed runtime is promised. Reference and extension metrics/protocols must remain distinct.
 

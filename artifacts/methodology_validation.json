@@ -1,0 +1,63 @@
+{
+  "status": "verified",
+  "code_hash": "b9ef631e88bdc6aad8d9ee11a2bd14c679b540ac797dd36ffc3e416ab17ebbcd",
+  "tests_passed": 129,
+  "research_runs": 580,
+  "research_rounds": 11600000,
+  "cohorts": {
+    "fixed_mechanism": {
+      "runs": 240,
+      "seeds": [
+        2000,
+        2009
+      ]
+    },
+    "exploratory_sensitivity": {
+      "runs": 180,
+      "seeds": [
+        2010,
+        2019
+      ]
+    },
+    "locked_short_confirmation": {
+      "runs": 160,
+      "seeds": [
+        3000,
+        3019
+      ]
+    }
+  },
+  "checksum_entries_checked": 2435,
+  "confirmation_primary": {
+    "experiment": "methodology_v2_locked_short_confirmation",
+    "track": "pilot",
+    "environment": "synthetic_irregular",
+    "candidate": "nb2_marginal_shared",
+    "baseline": "nb2_original",
+    "metric": "regret",
+    "primary": true,
+    "effect_direction": "positive favors candidate",
+    "n_pairs": 20,
+    "mean_benefit": 366.51665820118745,
+    "benefit_seed_sd": 230.92401882362296,
+    "median_benefit": 416.6090625225802,
+    "minimum_benefit": -91.65434759160416,
+    "maximum_benefit": 856.2501661434062,
+    "ci_low": 265.6654971777424,
+    "ci_high": 463.59301431410574,
+    "wins": 18,
+    "ties": 0,
+    "losses": 2,
+    "exact_sign_p": 0.0004024505615234375,
+    "holm_secondary_p": null,
+    "seeds": "3000;3001;3002;3003;3004;3005;3006;3007;3008;3009;3010;3011;3012;3013;3014;3015;3016;3017;3018;3019",
+    "seed_benefits": "-26.72389394507036;131.7833849387257;311.6957683621522;856.2501661434062;438.4853540125191;325.2798753298521;469.3178695141123;394.73277103264127;563.6896607112603;45.027710151046904;644.8851434400358;511.8412576890696;443.231609088034;348.69053974080543;182.05123304387143;-91.65434759160416;503.4870365382417;518.6564723478241;312.2983083857366;447.3072450910904"
+  },
+  "secondary_holm_family": 15,
+  "source_and_analysis_frozen_before_confirmation": true,
+  "all_experiments_stopped_after_locked_final_cohort": true,
+  "future_main_seeds": [
+    4000,
+    4009
+  ]
+}

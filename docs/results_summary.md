@@ -1,5 +1,7 @@
 # Recorded validation and pilot results
 
+This page preserves the initial build's evidence and source revision. For the later critical review, 580-run studies, and independent confirmation, see [methodology_v2_results.md](methodology_v2_results.md).
+
 Date: December 2, 2026. These are executed results, not expected outcomes. The implementation is ready for further experiments; the proposed improvement is not established.
 
 ## Build validation

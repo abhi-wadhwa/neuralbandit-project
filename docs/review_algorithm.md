@@ -98,3 +98,67 @@ Avoid reporting only the best seed, accuracy on a stochastic Bernoulli environme
 The extension is opt-in through `importance_weighting: marginal_behavior` and `selector_feedback: shared_action`; both default to the existing estimator. It is restricted to NB2. `Decision.action_propensity` remains the conditional behavior probability for trace compatibility; the cached `network_update_propensity` is the denominator actually used by the neural update, and `marginal_action_propensity` is cached separately. Exported metadata distinguishes them.
 
 The added tests enumerate unbiasedness and covariance reduction, verify shared-update arithmetic, check identical-expert common shifts and reset/discount behavior, compare the cached pre-update probabilities with actual parameter updates, reject incorrect mixtures, enforce scalar-only feedback, check pending checkpoint replay, and verify explicit legacy settings match defaults exactly. This establishes implementation validity. Method superiority remains an empirical question.
+
+## Additional architecture limitation: the even part of each logit is constant
+
+This finding follows directly from the implemented model, independently of study outcomes. For one fixed action network without hidden biases, write its output logit as `z(x)=sum_j v_j sigmoid(w_j^T x)`. Since `sigmoid(-u)=1-sigmoid(u)`,
+
+\[
+z(x)+z(-x)=\sum_j v_j,\qquad
+\frac{z(x)+z(-x)}{2}=\frac12\sum_j v_j.
+\]
+
+Thus its even logit component is constant, at every width and every training state. A trainable **output bias alone** changes the constant to `b_out + sum_j v_j/2` and does not remove this limitation. Nonzero hidden biases generally do remove the restriction.
+
+The synthetic nonlinear generator has action logits `b_a + odd_a(x) + beta_a*x_0*x_1` for dimension at least two, where `beta_a=complexity_scale*interaction_a`. The linear and sine terms are odd under full sign reversal; the product is even and nonconstant. Consequently the no-hidden-bias network cannot represent these logits exactly when `beta_a != 0`.
+
+Under independent Uniform[-1,1] coordinates, even and odd functions are orthogonal in squared-error expectation. For a fixed action, the logit squared error of any such network is bounded below by
+
+\[
+\mathbb E[(z(X)-z^*(X))^2]\geq
+\operatorname{Var}(\beta_a X_0X_1)=\beta_a^2/9.
+\]
+
+For the dimension-one generator, its interaction becomes `X_0^2`; the corresponding bound is `4*beta_a^2/45`. These are **logit approximation bounds**, not direct bounds on Brier error, classification accuracy, or bandit regret. Correct action rankings can require much less than exact conditional-mean modeling. A stochastic mixture of model policies, or a probability ensemble followed by a logit transformation, need not satisfy the same simple fixed-network identity; a linear combination of logits does retain it. Contextual mixtures and online changes must therefore be analyzed separately before claiming a policy-level impossibility.
+
+A small numerical check on a five-hidden-unit network and 200 random three-dimensional contexts gave maximum symmetry residual `2.22e-16`. Adding nonzero hidden biases produced a symmetric-logit-sum range of `0.0552` for the altered action, while the untouched action remained constant to floating-point precision. A four-point target `x_0*x_1` at the square corners has opposite-pair logit sums `+2` and `-2`, which one constant-even network cannot reproduce. This probe is mathematical verification, not a new benchmark result.
+
+**Fair future ablation:** compare source no-bias networks with trainable hidden biases initialized at zero while copying exactly the same initial `W1` and `W2` into every matching model/action. The present `bias: true` constructor draws hidden/output biases between model initializations, shifting subsequent weight draws; simply using the same seed does not currently guarantee matched weights across bias settings. Use separate RNG streams or explicit copied initialization. Prefer a four-way no-bias/output-only/hidden-only/both comparison to isolate the role of hidden biases; zero initialization gives identical initial predictions. Cross the architecture comparison with original and variance-reduced estimators, give both equal tuning opportunities, and use fresh evaluation seeds. Preserve the original no-bias configuration for reproduction. An appended constant input can implement hidden bias, but changes to initialization and output bias must still be documented.
+
+## Post-hoc correction: per-context expert opportunity is not a global-selector benchmark
+
+The stored `selector_opportunity_gap` compares the weighted committee with the expert whose greedy action has the best **hidden expected reward on each particular context**. That comparator can switch experts using evaluator knowledge at every snapshot. A context-independent EXP3 distribution is not generally capable of attaining it, even with ideal learning-rate tuning.
+
+Let `V_tm = mu_t[argmax_a f_tm,a(x_t)]` on the actual evolving committee trajectory. Over a set of diagnostic snapshots, define
+
+\[
+O=\operatorname{mean}_t\max_m V_{tm},\quad
+F=\max_m\operatorname{mean}_t V_{tm},\quad
+Q=\operatorname{mean}_t\sum_m q_{tm}V_{tm}.
+\]
+
+Then total expert opportunity `O-Q` decomposes exactly into
+
+\[
+\underbrace{O-F}_{\text{context-specialist / temporal-switching gap}}+
+\underbrace{F-Q}_{\text{fixed-expert selection gap}}.
+\]
+
+The first term is nonnegative. The second can be negative because a time-varying selector can outperform every fixed expert. The first also includes expert quality changing during learning and across regimes; it is **not** a pure estimate of the benefit of contextual gating. The fixed expert itself is selected in hindsight on the same snapshots, so its value is an optimistic descriptive benchmark.
+
+The completed `runs/methodology_v2` sweep contains 210 neural runs across seven methods, three environments, and ten paired seeds, plus 30 linear baseline runs. `scripts/analyze_expert_coverage.py` reads completed artifacts only and produced `artifacts/methodology_expert_coverage/`: per-run and per-regime tables, paired-seed differences, source hashes, and interpretation notes. It averages the 200 regular-grid pre-update snapshots in each 20,000-round run, excluding the extra forced terminal off-grid sample. These are snapshot means, not exact averages over every online round. All decomposition identities were checked numerically; a two-expert toy check also verifies the possible negative fixed-expert gap.
+
+For the original NB2 and the combined marginal/shared method, mean whole-run gap decompositions were:
+
+| Environment | Method | Total expert opportunity | Specialist/temporal gap | Fixed-expert gap |
+|---|---|---:|---:|---:|
+| Stationary | Original | 0.1018 | 0.0811 | 0.0207 |
+| Stationary | Marginal + shared | 0.1184 | 0.0923 | 0.0261 |
+| Irregular | Original | 0.1472 | 0.1256 | 0.0216 |
+| Irregular | Marginal + shared | 0.1888 | 0.1694 | 0.0195 |
+| Label permutation | Original | 0.1271 | 0.1143 | 0.0129 |
+| Label permutation | Marginal + shared | 0.1533 | 0.1327 | 0.0206 |
+
+On these trajectories, roughly 78–90% of the whole-run opportunity gap comes from the context-specialist/temporal comparator rather than the gap to one fixed expert. Allowing a separate best fixed expert **within each evaluator-known regime** raises the fixed-expert benchmark. Weighting regime values by their snapshot counts within each run and then averaging seeds, the remaining within-regime specialist fractions are 79.7%, 67.5%, and 69.2% for original NB2 on stationary, irregular, and permutation worlds; they are 78.0%, 70.5%, and 64.7% for the combined method. Even within regimes, most of this measured opportunity concerns context/within-regime time variation, while a nontrivial fixed-expert selection gap remains.
+
+The practical correction is to stop interpreting the entire rich-diagnostic opportunity gap as evidence of poorly tuned global EXP3 selection. A better bank can increase the oracle opportunity gap simply by making more good, differently specialized actions available. Moreover, each method's experts train on that method's observed feedback: comparisons of these gaps are **not** alternate runs of independently trained experts or causal attributions of improvement. Per-regime analysis uses hidden boundaries for diagnosis only; they must not become learner inputs. Paired bootstrap intervals in the artifact are exploratory, unadjusted, and based on whole runs, never individual snapshots. These results suggest hypotheses for future architecture/contextual-gating work; they do not validate those future methods.

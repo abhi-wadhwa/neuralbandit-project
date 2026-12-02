@@ -1,5 +1,7 @@
 # Experiment protocol
 
+**December 2 methodology amendment:** seeds 100–102 have been inspected. The separately frozen [mechanism plan](methodology_v2_plan.md) uses 2000–2009; [exploratory sensitivity](sensitivity_v2_plan.md) uses 2010–2019; [locked short confirmation](confirmation_v2_plan.md) uses 3000–3019. Future long-horizon main evaluation/ablation configs now reserve 4000–4009. This document's earlier forgetting-only plan remains historical context, not a prospective claim about these studies. See the [critical review](methodology_review.md).
+
 This file defines the planned analysis before final evaluation. It is not a claim that any experiment has completed. The resolved run configs, frozen tuning selection, and artifact manifests govern the actual executed matrix; departures must be reported.
 
 ## Scientific scope

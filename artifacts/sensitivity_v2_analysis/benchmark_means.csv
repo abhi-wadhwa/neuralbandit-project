@@ -1,0 +1,3 @@
+experiment,track,environment,method,n_seeds,reward_mean,regret_mean,reward_rate_mean,regret_rate_mean,elapsed_seconds_mean,rounds_per_second_mean
+methodology_v2_exploration_rate_sensitivity,pilot,synthetic_irregular,linucb,10,12121.3,2895.980305012576,0.606065,0.14479901525062883,0.949326069932431,21071.75820520962
+methodology_v2_exploration_rate_sensitivity,pilot,synthetic_stationary,linucb,10,14119.2,604.5301596302872,0.70596,0.030226507981514363,1.0040823600254953,20124.38799344266

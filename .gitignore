@@ -14,3 +14,5 @@ artifacts/sources/*.png
 artifacts/sources/*.zip
 artifacts/smoke_review*/
 artifacts/*.log
+artifacts/methodology_review_initial/
+artifacts/methodology_v2_smoke_analysis*/

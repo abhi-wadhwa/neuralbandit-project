@@ -1,5 +1,13 @@
 # Algorithm implementation notes
 
+## Version 2 opt-in estimator changes
+
+NB2 now supports independent `importance_weighting: marginal_behavior` and `selector_feedback: shared_action` options. Defaults retain the reference implementation below. For pre-update expert policies `pi_m`, selector probabilities `q`, and mixture `p=sum_m q_m*pi_m`, marginal weighting uses the observed action's `p(a)` for neural training. Shared feedback gives every selector weight the score `reward*pi_m(a)/p(a)`. Both options are restricted to NB2. Their conditional-expectation derivations, assumptions, source attribution, and exact-enumeration tests are in [review_algorithm.md](review_algorithm.md).
+
+`Decision.action_propensity` remains conditional on the sampled model. The cache and optional full trace separately record `network_update_propensity` and, where computed by the extension, `marginal_action_propensity`. These values must not be confused. Sparse evaluator snapshots record exact mixture probabilities independently of training, and never supply hidden expected rewards to the learner.
+
+The [critical review](methodology_review.md) and [new results](methodology_v2_results.md) govern empirical claims. A variance-reduction argument is not a regret-improvement guarantee.
+
 The main neural comparison uses one implementation with only the selector's retention factor changed. Algorithms consume contexts and selected rewards; they never receive dataset labels, regime IDs, unselected rewards, or change schedules.
 
 ## Neural networks and computational backend

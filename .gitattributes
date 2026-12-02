@@ -4,3 +4,7 @@
 *.npz binary
 *.zip binary
 *.whl binary
+# Preserve executed analysis/config bytes and checksummed generated artifacts.
+scripts/** -text whitespace=cr-at-eol
+configs/** -text whitespace=cr-at-eol
+artifacts/** -text whitespace=cr-at-eol

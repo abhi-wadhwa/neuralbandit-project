@@ -1,0 +1,438 @@
+{
+  "status": "retrospective_mechanism_diagnostic_not_method_evaluation",
+  "variance_audit": {
+    "q": [
+      0.1,
+      0.3,
+      0.6
+    ],
+    "expert_policies": [
+      [
+        0.9966666666666667,
+        0.0016666666666666668,
+        0.0016666666666666668
+      ],
+      [
+        0.0016666666666666668,
+        0.9966666666666667,
+        0.0016666666666666668
+      ],
+      [
+        0.0016666666666666668,
+        0.9966666666666667,
+        0.0016666666666666668
+      ]
+    ],
+    "action_probabilities": [
+      0.10116666666666668,
+      0.8971666666666667,
+      0.0016666666666666668
+    ],
+    "gradient": {
+      "mean": [
+        0.2,
+        -0.29999999999999993,
+        0.4
+      ],
+      "original_variance": [
+        21.564013377926422,
+        5.3912709030100325,
+        95.84
+      ],
+      "rao_blackwell_variance": [
+        0.35538714991762754,
+        0.010315809028422813,
+        95.84
+      ],
+      "covariance_improvement_eigenvalues": [
+        2.220446049250313e-16,
+        5.380955093981607,
+        21.208626228008793
+      ]
+    },
+    "selector": {
+      "mean": [
+        0.20083333333333336,
+        0.7978333333333334,
+        0.7978333333333333
+      ],
+      "original_variance": [
+        0.3691659722222222,
+        1.4899619722222224,
+        0.42671197222222224
+      ],
+      "rao_blackwell_variance": [
+        0.3524402492111321,
+        0.07208881514801127,
+        0.07208881514801127
+      ],
+      "covariance_improvement_eigenvalues": [
+        2.8709199260476125e-16,
+        0.01709700342048718,
+        1.7721250337390249
+      ]
+    }
+  },
+  "saturation_probes": [
+    {
+      "run_id": "0f51617b41a052a6e5b0",
+      "algorithm": "nb2_original",
+      "seed": 11,
+      "rounds": 20000,
+      "learning_rate": 0.01,
+      "fraction_predictions_outside_1e3": 0.5712611607142857,
+      "fraction_predictions_outside_1e6": 0.3696986607142857,
+      "selector_mass": 0.4994950115664551
+    },
+    {
+      "run_id": "0f51617b41a052a6e5b0",
+      "algorithm": "nb2_original",
+      "seed": 11,
+      "rounds": 20000,
+      "learning_rate": 0.1,
+      "fraction_predictions_outside_1e3": 0.8570870535714286,
+      "fraction_predictions_outside_1e6": 0.7852120535714285,
+      "selector_mass": 0.22202524297616022
+    },
+    {
+      "run_id": "0f51617b41a052a6e5b0",
+      "algorithm": "nb2_original",
+      "seed": 11,
+      "rounds": 20000,
+      "learning_rate": 1.0,
+      "fraction_predictions_outside_1e3": 0.8994419642857143,
+      "fraction_predictions_outside_1e6": 0.8694754464285714,
+      "selector_mass": 0.27847974545738485
+    },
+    {
+      "run_id": "1a8697e0ec729568702c",
+      "algorithm": "nb2_uniform",
+      "seed": 11,
+      "rounds": 20000,
+      "learning_rate": 0.01,
+      "fraction_predictions_outside_1e3": 0.5999441964285714,
+      "fraction_predictions_outside_1e6": 0.37974330357142855,
+      "selector_mass": 0.3333333333333333
+    },
+    {
+      "run_id": "1a8697e0ec729568702c",
+      "algorithm": "nb2_uniform",
+      "seed": 11,
+      "rounds": 20000,
+      "learning_rate": 0.1,
+      "fraction_predictions_outside_1e3": 0.8512276785714286,
+      "fraction_predictions_outside_1e6": 0.7922991071428571,
+      "selector_mass": 0.3333333333333333
+    },
+    {
+      "run_id": "1a8697e0ec729568702c",
+      "algorithm": "nb2_uniform",
+      "seed": 11,
+      "rounds": 20000,
+      "learning_rate": 1.0,
+      "fraction_predictions_outside_1e3": 0.925390625,
+      "fraction_predictions_outside_1e6": 0.9189732142857143,
+      "selector_mass": 0.3333333333333333
+    },
+    {
+      "run_id": "37d679fcc0f872163641",
+      "algorithm": "nb2_reset",
+      "seed": 10,
+      "rounds": 20000,
+      "learning_rate": 0.01,
+      "fraction_predictions_outside_1e3": 0.5994977678571428,
+      "fraction_predictions_outside_1e6": 0.3410714285714286,
+      "selector_mass": 0.3333333333333333
+    },
+    {
+      "run_id": "37d679fcc0f872163641",
+      "algorithm": "nb2_reset",
+      "seed": 10,
+      "rounds": 20000,
+      "learning_rate": 0.1,
+      "fraction_predictions_outside_1e3": 0.8570870535714286,
+      "fraction_predictions_outside_1e6": 0.7779017857142857,
+      "selector_mass": 0.3333333333333333
+    },
+    {
+      "run_id": "37d679fcc0f872163641",
+      "algorithm": "nb2_reset",
+      "seed": 10,
+      "rounds": 20000,
+      "learning_rate": 1.0,
+      "fraction_predictions_outside_1e3": 0.9181919642857143,
+      "fraction_predictions_outside_1e6": 0.9049665178571429,
+      "selector_mass": 0.3333333333333333
+    },
+    {
+      "run_id": "4a716b9a2f516ae4adf1",
+      "algorithm": "nb2_discounted",
+      "seed": 10,
+      "rounds": 20000,
+      "learning_rate": 0.01,
+      "fraction_predictions_outside_1e3": 0.5510602678571429,
+      "fraction_predictions_outside_1e6": 0.35446428571428573,
+      "selector_mass": 0.2932632519660026
+    },
+    {
+      "run_id": "4a716b9a2f516ae4adf1",
+      "algorithm": "nb2_discounted",
+      "seed": 10,
+      "rounds": 20000,
+      "learning_rate": 0.1,
+      "fraction_predictions_outside_1e3": 0.8578125,
+      "fraction_predictions_outside_1e6": 0.8254464285714286,
+      "selector_mass": 0.35980660662236963
+    },
+    {
+      "run_id": "4a716b9a2f516ae4adf1",
+      "algorithm": "nb2_discounted",
+      "seed": 10,
+      "rounds": 20000,
+      "learning_rate": 1.0,
+      "fraction_predictions_outside_1e3": 0.9080357142857143,
+      "fraction_predictions_outside_1e6": 0.9024553571428572,
+      "selector_mass": 0.34693014141162787
+    },
+    {
+      "run_id": "5f54054187ea9d897c29",
+      "algorithm": "nb2_discounted",
+      "seed": 11,
+      "rounds": 20000,
+      "learning_rate": 0.01,
+      "fraction_predictions_outside_1e3": 0.5912946428571428,
+      "fraction_predictions_outside_1e6": 0.3498325892857143,
+      "selector_mass": 0.5615723446503653
+    },
+    {
+      "run_id": "5f54054187ea9d897c29",
+      "algorithm": "nb2_discounted",
+      "seed": 11,
+      "rounds": 20000,
+      "learning_rate": 0.1,
+      "fraction_predictions_outside_1e3": 0.8446986607142857,
+      "fraction_predictions_outside_1e6": 0.7851004464285715,
+      "selector_mass": 0.2167621822858743
+    },
+    {
+      "run_id": "5f54054187ea9d897c29",
+      "algorithm": "nb2_discounted",
+      "seed": 11,
+      "rounds": 20000,
+      "learning_rate": 1.0,
+      "fraction_predictions_outside_1e3": 0.9084821428571429,
+      "fraction_predictions_outside_1e6": 0.8782366071428571,
+      "selector_mass": 0.22166547306376036
+    },
+    {
+      "run_id": "6bc6b50a6338aa7e8366",
+      "algorithm": "nb2_original",
+      "seed": 12,
+      "rounds": 20000,
+      "learning_rate": 0.01,
+      "fraction_predictions_outside_1e3": 0.5219308035714286,
+      "fraction_predictions_outside_1e6": 0.3000558035714286,
+      "selector_mass": 0.130198787435848
+    },
+    {
+      "run_id": "6bc6b50a6338aa7e8366",
+      "algorithm": "nb2_original",
+      "seed": 12,
+      "rounds": 20000,
+      "learning_rate": 0.1,
+      "fraction_predictions_outside_1e3": 0.88359375,
+      "fraction_predictions_outside_1e6": 0.7779017857142857,
+      "selector_mass": 0.6546134703039571
+    },
+    {
+      "run_id": "6bc6b50a6338aa7e8366",
+      "algorithm": "nb2_original",
+      "seed": 12,
+      "rounds": 20000,
+      "learning_rate": 1.0,
+      "fraction_predictions_outside_1e3": 0.9193638392857143,
+      "fraction_predictions_outside_1e6": 0.9155691964285714,
+      "selector_mass": 0.21518774226019485
+    },
+    {
+      "run_id": "80cc237addec7850fe3a",
+      "algorithm": "nb2_reset",
+      "seed": 11,
+      "rounds": 20000,
+      "learning_rate": 0.01,
+      "fraction_predictions_outside_1e3": 0.5583147321428571,
+      "fraction_predictions_outside_1e6": 0.3606026785714286,
+      "selector_mass": 0.3333333333333333
+    },
+    {
+      "run_id": "80cc237addec7850fe3a",
+      "algorithm": "nb2_reset",
+      "seed": 11,
+      "rounds": 20000,
+      "learning_rate": 0.1,
+      "fraction_predictions_outside_1e3": 0.8571428571428571,
+      "fraction_predictions_outside_1e6": 0.7852120535714285,
+      "selector_mass": 0.3333333333333333
+    },
+    {
+      "run_id": "80cc237addec7850fe3a",
+      "algorithm": "nb2_reset",
+      "seed": 11,
+      "rounds": 20000,
+      "learning_rate": 1.0,
+      "fraction_predictions_outside_1e3": 0.8995535714285714,
+      "fraction_predictions_outside_1e6": 0.8712611607142857,
+      "selector_mass": 0.3333333333333333
+    },
+    {
+      "run_id": "8f5f2fd5efb7b3f0eb74",
+      "algorithm": "nb2_original",
+      "seed": 10,
+      "rounds": 20000,
+      "learning_rate": 0.01,
+      "fraction_predictions_outside_1e3": 0.5994977678571428,
+      "fraction_predictions_outside_1e6": 0.3411830357142857,
+      "selector_mass": 0.5193234276596775
+    },
+    {
+      "run_id": "8f5f2fd5efb7b3f0eb74",
+      "algorithm": "nb2_original",
+      "seed": 10,
+      "rounds": 20000,
+      "learning_rate": 0.1,
+      "fraction_predictions_outside_1e3": 0.8574776785714285,
+      "fraction_predictions_outside_1e6": 0.79140625,
+      "selector_mass": 0.12234444260217606
+    },
+    {
+      "run_id": "8f5f2fd5efb7b3f0eb74",
+      "algorithm": "nb2_original",
+      "seed": 10,
+      "rounds": 20000,
+      "learning_rate": 1.0,
+      "fraction_predictions_outside_1e3": 0.91953125,
+      "fraction_predictions_outside_1e6": 0.9064732142857143,
+      "selector_mass": 0.35833212973814643
+    },
+    {
+      "run_id": "94a8117965afb8309fc8",
+      "algorithm": "nb2_uniform",
+      "seed": 10,
+      "rounds": 20000,
+      "learning_rate": 0.01,
+      "fraction_predictions_outside_1e3": 0.5998883928571429,
+      "fraction_predictions_outside_1e6": 0.3765625,
+      "selector_mass": 0.3333333333333333
+    },
+    {
+      "run_id": "94a8117965afb8309fc8",
+      "algorithm": "nb2_uniform",
+      "seed": 10,
+      "rounds": 20000,
+      "learning_rate": 0.1,
+      "fraction_predictions_outside_1e3": 0.8678013392857142,
+      "fraction_predictions_outside_1e6": 0.7830357142857143,
+      "selector_mass": 0.3333333333333333
+    },
+    {
+      "run_id": "94a8117965afb8309fc8",
+      "algorithm": "nb2_uniform",
+      "seed": 10,
+      "rounds": 20000,
+      "learning_rate": 1.0,
+      "fraction_predictions_outside_1e3": 0.9101004464285715,
+      "fraction_predictions_outside_1e6": 0.9087611607142857,
+      "selector_mass": 0.3333333333333333
+    },
+    {
+      "run_id": "99b2e6e82ce4c4f78cd7",
+      "algorithm": "nb2_discounted",
+      "seed": 12,
+      "rounds": 20000,
+      "learning_rate": 0.01,
+      "fraction_predictions_outside_1e3": 0.5288504464285714,
+      "fraction_predictions_outside_1e6": 0.301171875,
+      "selector_mass": 0.3111736123859633
+    },
+    {
+      "run_id": "99b2e6e82ce4c4f78cd7",
+      "algorithm": "nb2_discounted",
+      "seed": 12,
+      "rounds": 20000,
+      "learning_rate": 0.1,
+      "fraction_predictions_outside_1e3": 0.8571986607142857,
+      "fraction_predictions_outside_1e6": 0.7891183035714285,
+      "selector_mass": 0.3621962699323568
+    },
+    {
+      "run_id": "99b2e6e82ce4c4f78cd7",
+      "algorithm": "nb2_discounted",
+      "seed": 12,
+      "rounds": 20000,
+      "learning_rate": 1.0,
+      "fraction_predictions_outside_1e3": 0.9143973214285714,
+      "fraction_predictions_outside_1e6": 0.913671875,
+      "selector_mass": 0.3266301176816801
+    },
+    {
+      "run_id": "ed00214fc57eb7b1fc35",
+      "algorithm": "nb2_reset",
+      "seed": 12,
+      "rounds": 20000,
+      "learning_rate": 0.01,
+      "fraction_predictions_outside_1e3": 0.52265625,
+      "fraction_predictions_outside_1e6": 0.3009486607142857,
+      "selector_mass": 0.3333333333333333
+    },
+    {
+      "run_id": "ed00214fc57eb7b1fc35",
+      "algorithm": "nb2_reset",
+      "seed": 12,
+      "rounds": 20000,
+      "learning_rate": 0.1,
+      "fraction_predictions_outside_1e3": 0.8827566964285715,
+      "fraction_predictions_outside_1e6": 0.7896763392857142,
+      "selector_mass": 0.3333333333333333
+    },
+    {
+      "run_id": "ed00214fc57eb7b1fc35",
+      "algorithm": "nb2_reset",
+      "seed": 12,
+      "rounds": 20000,
+      "learning_rate": 1.0,
+      "fraction_predictions_outside_1e3": 0.9193638392857143,
+      "fraction_predictions_outside_1e6": 0.9155133928571428,
+      "selector_mass": 0.3333333333333333
+    },
+    {
+      "run_id": "f3478b86550667cc9d09",
+      "algorithm": "nb2_uniform",
+      "seed": 12,
+      "rounds": 20000,
+      "learning_rate": 0.01,
+      "fraction_predictions_outside_1e3": 0.5436941964285714,
+      "fraction_predictions_outside_1e6": 0.29977678571428573,
+      "selector_mass": 0.3333333333333333
+    },
+    {
+      "run_id": "f3478b86550667cc9d09",
+      "algorithm": "nb2_uniform",
+      "seed": 12,
+      "rounds": 20000,
+      "learning_rate": 0.1,
+      "fraction_predictions_outside_1e3": 0.8691964285714285,
+      "fraction_predictions_outside_1e6": 0.7884486607142858,
+      "selector_mass": 0.3333333333333333
+    },
+    {
+      "run_id": "f3478b86550667cc9d09",
+      "algorithm": "nb2_uniform",
+      "seed": 12,
+      "rounds": 20000,
+      "learning_rate": 1.0,
+      "fraction_predictions_outside_1e3": 0.906640625,
+      "fraction_predictions_outside_1e6": 0.9049665178571429,
+      "selector_mass": 0.3333333333333333
+    }
+  ]
+}

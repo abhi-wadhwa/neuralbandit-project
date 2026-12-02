@@ -1,0 +1,42 @@
+schema_version: 1
+experiment: candidate_marginal_development
+track: pilot
+seeds:
+- 2020
+horizon: 20000
+device: cpu
+threads_per_worker: 1
+environment:
+  name: synthetic
+  family: irregular
+  context_dim: 20
+  num_actions: 7
+  reward: bernoulli_nonlinear
+  irregular_min_dwell: 4000
+  irregular_max_dwell: 7000
+  label: synthetic_irregular
+agent:
+  name: neuralbandit2
+  action_exploration: 0.05
+  committee:
+    hidden_sizes:
+    - 1
+    - 5
+    - 25
+    - 50
+    - 100
+    learning_rates:
+    - 0.001
+    - 0.010000000000000002
+    - 0.1
+  selector:
+    kind: exp3
+    model_exploration: 0.1
+  importance_weighting: marginal_behavior
+  selector_feedback: selected_model
+  label: nb2_marginal
+logging:
+  interval: 100
+  checkpoint_interval: 5000
+  full_round_trace: false
+  diagnostics: true

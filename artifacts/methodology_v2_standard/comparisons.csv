@@ -1,0 +1,22 @@
+experiment,track,environment,baseline,candidate,metric,n_pairs,mean_difference,ci_low,ci_high,direction,primary_candidate
+methodology_v2_fixed_mechanism_study,pilot,synthetic_irregular,nb2_original,linucb,cumulative_reward,10,1397.4,1187.3875000000003,1635.8075,positive favors candidate,False
+methodology_v2_fixed_mechanism_study,pilot,synthetic_irregular,nb2_original,nb2_discounted,cumulative_reward,10,-125.6,-305.5025,54.90499999999992,positive favors candidate,False
+methodology_v2_fixed_mechanism_study,pilot,synthetic_irregular,nb2_original,nb2_marginal,cumulative_reward,10,164.1,-38.5,421.10499999999996,positive favors candidate,False
+methodology_v2_fixed_mechanism_study,pilot,synthetic_irregular,nb2_original,nb2_marginal_shared,cumulative_reward,10,165.1,24.7,372.8074999999999,positive favors candidate,False
+methodology_v2_fixed_mechanism_study,pilot,synthetic_irregular,nb2_original,nb2_shared,cumulative_reward,10,78.1,-83.30249999999998,253.20499999999993,positive favors candidate,False
+methodology_v2_fixed_mechanism_study,pilot,synthetic_irregular,nb2_original,nb2_uniform,cumulative_reward,10,-468.3,-691.5074999999999,-253.49500000000006,positive favors candidate,False
+methodology_v2_fixed_mechanism_study,pilot,synthetic_irregular,nb2_original,nb2_uniform_marginal,cumulative_reward,10,-127.9,-384.9025,213.20749999999987,positive favors candidate,False
+methodology_v2_fixed_mechanism_study,pilot,synthetic_permutation,nb2_original,linucb,cumulative_reward,10,1006.7,816.0,1186.2025,positive favors candidate,False
+methodology_v2_fixed_mechanism_study,pilot,synthetic_permutation,nb2_original,nb2_discounted,cumulative_reward,10,-174.1,-317.2025,-51.2,positive favors candidate,False
+methodology_v2_fixed_mechanism_study,pilot,synthetic_permutation,nb2_original,nb2_marginal,cumulative_reward,10,342.4,199.49500000000003,500.70249999999993,positive favors candidate,False
+methodology_v2_fixed_mechanism_study,pilot,synthetic_permutation,nb2_original,nb2_marginal_shared,cumulative_reward,10,340.8,116.29500000000004,577.1025,positive favors candidate,False
+methodology_v2_fixed_mechanism_study,pilot,synthetic_permutation,nb2_original,nb2_shared,cumulative_reward,10,-14.3,-196.40249999999997,157.60249999999996,positive favors candidate,False
+methodology_v2_fixed_mechanism_study,pilot,synthetic_permutation,nb2_original,nb2_uniform,cumulative_reward,10,-385.7,-611.7,-184.79000000000016,positive favors candidate,False
+methodology_v2_fixed_mechanism_study,pilot,synthetic_permutation,nb2_original,nb2_uniform_marginal,cumulative_reward,10,-163.1,-258.0,-58.69500000000008,positive favors candidate,False
+methodology_v2_fixed_mechanism_study,pilot,synthetic_stationary,nb2_original,linucb,cumulative_reward,10,2481.9,2026.5974999999999,2896.4,positive favors candidate,False
+methodology_v2_fixed_mechanism_study,pilot,synthetic_stationary,nb2_original,nb2_discounted,cumulative_reward,10,-383.5,-611.2,-184.79750000000004,positive favors candidate,False
+methodology_v2_fixed_mechanism_study,pilot,synthetic_stationary,nb2_original,nb2_marginal,cumulative_reward,10,426.3,33.39250000000006,809.5099999999999,positive favors candidate,False
+methodology_v2_fixed_mechanism_study,pilot,synthetic_stationary,nb2_original,nb2_marginal_shared,cumulative_reward,10,455.2,-114.90749999999994,1005.6049999999999,positive favors candidate,False
+methodology_v2_fixed_mechanism_study,pilot,synthetic_stationary,nb2_original,nb2_shared,cumulative_reward,10,186.0,-32.9,503.0124999999998,positive favors candidate,False
+methodology_v2_fixed_mechanism_study,pilot,synthetic_stationary,nb2_original,nb2_uniform,cumulative_reward,10,-687.3,-1094.2075,-367.88750000000016,positive favors candidate,False
+methodology_v2_fixed_mechanism_study,pilot,synthetic_stationary,nb2_original,nb2_uniform_marginal,cumulative_reward,10,-543.5,-1323.8224999999998,103.9074999999999,positive favors candidate,False

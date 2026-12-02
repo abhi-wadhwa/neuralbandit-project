@@ -1,5 +1,7 @@
 # Compute profile and execution
 
+This is the initial build's planning profile. New estimator runtime comparisons are in [methodology_v2_results.md](methodology_v2_results.md); the historical estimates below do not benchmark those extensions.
+
 The project was exercised locally on Windows with Python 3.12, 16 logical processors, and roughly 16 GiB RAM. Runs use CPU float64 and one BLAS thread per worker. Two concurrent workers completed the pilot and tuning/evaluation workflows successfully.
 
 ## Measured throughput
