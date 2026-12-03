@@ -1,0 +1,128 @@
+﻿\section{Results}
+\subsection{Historical reference benchmark}
+\IfFileExists{sections/reference_results.tex}
+{\input{sections/reference_results}}
+{The complete reference matrix is still executing. No partial source
+comparison is presented as a completed reproduction.}
+
+\subsection{Weighting ablations and independent confirmation}
+The original development factorial selected unweighted MSE without
+hidden biases. Its equal-task regret/round was .121532 versus
+.155568 for \mips{}; the other unweighted cells scored
+.122048--.122960 and normalized cells .156552--.159927.
+These selection outcomes do not establish a universal preference
+for MSE or bias-free networks. The supplement reports all eight cells.
+
+All 160 weighting-confirmation runs completed.
+Table~\ref{tab:confirmation} summarizes their independent 20-seed cohort.
+Against \mips{}, \unw{} reduced irregular regret by 654.44
+(17.04\%), paired 95\% interval [571.81,735.41], 20/20 wins,
+sign \(p=1.907\times10^{-6}\), meeting the frozen support rule.
+The stationary reduction was 733.85 (27.58\%), interval
+[628.30,841.47], Holm-adjusted \(p=1.717\times10^{-5}\).
+Against \nips{}, reductions were 707.64 irregular and 813.49
+stationary, with 20/20 wins on each task and the same adjusted
+\(p\). Normalization alone did not improve the anchor:
+its adjusted \(p=.0828\) in both environments and its mean
+regret was slightly higher.
+
+\begin{table*}[t]
+\caption{Weighting confirmation: mean expected pseudo-regret
+\(\pm\) seed SD and mean elapsed seconds per 20,000 rounds
+(\(n=20\)). Bold identifies the selected neural intervention.
+Time includes diagnostics and shared-host contention.}
+\label{tab:confirmation}
+\centering
+\begin{tabular}{lrrrr}
+\toprule
+&\multicolumn{2}{c}{Cumulative regret}&\multicolumn{2}{c}{Seconds}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Method & Irregular & Stationary & Irregular & Stationary\\
+\midrule
+\tablerows{generated/confirmation_rows.tex}
+\bottomrule
+\end{tabular}
+\end{table*}
+
+LinUCB beat \unw{} in every paired seed of this cohort.
+Its advantage was 321.50 regret under irregular drift
+(interval [264.68,379.84]) and 1287.45 under stationarity
+([1190.02,1386.09]); both secondary tests survived correction.
+The weakly nonlinear stationary worlds favor a useful regularized
+linear representation. These observations motivated a new cohort
+with stronger nonlinearity and real classification data.
+
+\begin{table}[t]
+\caption{Weighting-cohort irregular diagnostics. Sat.\ is
+selector-weighted output saturation at threshold \(10^{-6}\),
+in percent. Prediction MSE uses true reward means. Mean step
+averages parameter-step norms; max step averages seed-wise
+maxima. Saved diagnostic snapshots are not independent replicates.}
+\label{tab:diagnostics}
+\centering
+\begin{tabular}{lrrrr}
+\toprule
+Method & Sat.\ (\%) & Pred. MSE & Mean step & Max step\\
+\midrule
+\tablerows{generated/diagnostic_rows.tex}
+\bottomrule
+\end{tabular}
+\end{table}
+
+Both \nips{} and \unw{} remove measured extreme-output saturation,
+yet their regret differs substantially (Table~\ref{tab:diagnostics}).
+\unw{} has a larger mean parameter step than \nips{} but a smaller
+maximum; smaller average steps are therefore an incomplete explanation.
+Its prediction-MSE reduction is not a calibration guarantee.
+Its timing advantage over \mips{} partly reflects avoiding full-bank
+action advice; conditional NB2 already uses sampled-model advice.
+
+\subsection{Direct comparison and broader tasks}
+\IfFileExists{sections/direct_results.tex}
+{\input{sections/direct_results}}
+{The fixed six-task direct-comparison matrix is still executing.
+Final inference requires all 600 planned runs and independent validation.}
+
+\subsection{Independent committee-size confirmation}
+Development selected width 25 at three rates, with regret/round
+.155930 versus .163368 for the fifteen-member \unw{} anchor.
+The locked 160-run confirmation reduced equal-task aggregate regret
+by 142.63 (4.44\%), paired interval [14.66,250.05]
+(Table~\ref{tab:optimization}). However, the smaller bank won only
+8/10 seed clusters and sign \(p=.109375\).
+It \emph{did not meet the predeclared support rule}.
+The positive mean and bootstrap interval do not override that rule;
+neither equivalence nor noninferiority was tested.
+
+\begin{table*}[t]
+\caption{Committee-size confirmation: equal-weight means over four
+synthetic tasks, ten fresh seed clusters, 20,000 rounds per task.
+Reward-parameter counts exclude selector state; LinUCB's count
+also excludes covariance state. Times are descriptive shared-host
+measurements, not isolated throughput or memory benchmarks.}
+\label{tab:optimization}
+\centering
+\begin{tabular}{lrrrr}
+\toprule
+Method & Members & Reward parameters & Mean regret & Seconds\\
+\midrule
+\tablerows{generated/optimization_v5_rows.tex}
+\bottomrule
+\end{tabular}
+\end{table*}
+
+Mean reductions versus full15 were 158.81 on default irregular,
+120.70 on high-nonlinearity irregular, 171.38 on default stationary,
+and 119.65 on high-nonlinearity stationary streams. None of the four
+task-specific sign tests survived Holm adjustment.
+The compact method nevertheless beat matched conditional NB2 by
+1441.12 aggregate regret (31.96\%), with 10/10 wins and adjusted
+\(p=.02734\). LinUCB beat the compact method by 821.25 aggregate
+regret, also in all ten clusters with adjusted \(p=.02734\).
+
+The exact structural benefit is 86.19\% fewer trainable weights.
+Mean elapsed time was 2.95 versus 7.93 seconds, a descriptive
+62.74\% reduction on this execution. This is a promising
+resource tradeoff with unconfirmed regret superiority over
+full15 \unw{}, not evidence that shrinking a committee
+generally preserves quality.

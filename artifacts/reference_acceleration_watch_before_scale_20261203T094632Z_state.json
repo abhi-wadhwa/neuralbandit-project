@@ -1,0 +1,43 @@
+{
+  "kind": "operational_reference_completion_supervision",
+  "started_at_utc": "2026-12-03T09:32:31.035718+00:00",
+  "supervisor_pid": 44612,
+  "supervisor_script_sha256": "ccd7aa2e6fa31b2130e8b45fe131f34dd61dcd81704b33fb028470a85efe9e8b",
+  "coordinator_pid": 38856,
+  "coordinator_created": 1796290310.748372,
+  "coordinator_command": [
+    "C:\\Users\\abhim\\.jarvis\\python\\cpython-3.12.14-windows-x86_64-none\\python.exe",
+    "C:\\Users\\abhim\\Documents\\neuralbandit-project\\scripts\\reference_acceleration_run.py",
+    "resume",
+    "--jobs",
+    "3"
+  ],
+  "source_hash": "d8ea6a42b9a19d5cf1a067c226775260936c642d0a8bec5ee0e1f4a3c585c653",
+  "final_phases": [],
+  "status": "monitoring",
+  "updated_at_utc": "2026-12-03T09:46:33.017127+00:00",
+  "progress": {
+    "completed_runs": 8,
+    "recorded_rounds": 25100000,
+    "failed_runs": []
+  },
+  "coordinator_alive": true,
+  "workers": [
+    {
+      "pid": 41164,
+      "rss_bytes": 82472960,
+      "private_commit_bytes": 158576640
+    },
+    {
+      "pid": 30968,
+      "rss_bytes": 114388992,
+      "private_commit_bytes": 189005824
+    },
+    {
+      "pid": 3188,
+      "rss_bytes": 114778112,
+      "private_commit_bytes": 190689280
+    }
+  ],
+  "available_physical_bytes": 486400000
+}

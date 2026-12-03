@@ -1,0 +1,29 @@
+{
+  "kind": "operational_reference_completion_supervision",
+  "started_at_utc": "2026-12-03T08:53:53.615595+00:00",
+  "supervisor_pid": 10940,
+  "supervisor_script_sha256": "ccd7aa2e6fa31b2130e8b45fe131f34dd61dcd81704b33fb028470a85efe9e8b",
+  "coordinator_pid": 24932,
+  "coordinator_created": 1796287695.3067555,
+  "coordinator_command": [
+    "C:\\Users\\abhim\\.jarvis\\python\\cpython-3.12.14-windows-x86_64-none\\python.exe",
+    "C:\\Users\\abhim\\Documents\\neuralbandit-project\\scripts\\reference_acceleration_run.py",
+    "resume",
+    "--jobs",
+    "6"
+  ],
+  "source_hash": "d8ea6a42b9a19d5cf1a067c226775260936c642d0a8bec5ee0e1f4a3c585c653",
+  "final_phases": [],
+  "status": "failed_requires_review",
+  "updated_at_utc": "2026-12-03T09:12:57.768755+00:00",
+  "progress": {
+    "completed_runs": 4,
+    "recorded_rounds": 21000000,
+    "failed_runs": []
+  },
+  "coordinator_alive": false,
+  "workers": [],
+  "available_physical_bytes": 869187584,
+  "failed_at_utc": "2026-12-03T09:12:57.769759+00:00",
+  "error": "RuntimeError('Reference coordinator exited before automatic analysis completed')"
+}

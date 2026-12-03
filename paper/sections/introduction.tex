@@ -1,0 +1,37 @@
+﻿\section{Introduction}
+Recommendation and advertising systems learn mainly from items they
+expose. Contextual bandits formalize this interaction between prediction
+and exploration; personalized news recommendation is a canonical
+example \cite{li2010contextual}. Neural predictors can express nonlinear
+reward functions, but flexibility alone does not ensure effective
+learning from sparse, adaptively collected feedback.
+
+Allesiardo et al.\ combine a committee of neural reward predictors
+with a bandit selector over network configurations \cite{allesiardo2014}.
+Two learning problems interact: fitting useful predictors and selecting
+among them. An apparent selector failure may arise from poor fitting,
+while a context-dependent best-member oracle may demand more than
+a global selector can achieve.
+We first ask which reward-learning changes improve this method
+when exploration and selector mechanics remain fixed.
+We then evaluate smaller committees under the same selector rule.
+
+We study ordinary half-squared-error fitting on the observed action,
+called \unw{}, against conditional and marginal inverse-propensity
+weighting (IPS). A normalized IPS control tests whether dividing
+updates by \(K\) reproduces the gain while retaining the corrected
+risk. Loss and hidden-bias ablations, followed
+by fixed-feedback probes, test competing explanations. A separate
+development/confirmation study examines whether three members can
+replace the original fifteen.
+
+Our contribution is an audited implementation, a precise account of
+the update targets, and a sequence of distinct evaluations:
+the historical reference benchmark, independent weighting
+confirmation, direct comparisons under stronger nonlinearity and
+CoverType streams, and committee-size confirmation.
+The data and protocols constrain the claims: unweighted regression is
+established practice, a smaller committee is not automatically better,
+and measured prediction error is not calibrated uncertainty.
+These are synthetic and classification-stream experiments motivated
+by Web feedback problems, not a deployment study on recommendation traffic.

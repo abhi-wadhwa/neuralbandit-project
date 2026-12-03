@@ -1,0 +1,109 @@
+schema_version: 1
+experiment: optimization_v5_development
+track: extension
+seeds:
+- 9000
+- 9001
+- 9002
+- 9003
+- 9004
+horizon: 10000
+device: cpu
+threads_per_worker: 1
+environment:
+  name: synthetic
+  family: stationary
+  context_dim: 20
+  num_actions: 7
+  reward: bernoulli_nonlinear
+  irregular_min_dwell: 4000
+  irregular_max_dwell: 7000
+environments:
+- label: synthetic_stationary_default
+  family: stationary
+  nonlinear_scale: 1.0
+- label: synthetic_stationary_high
+  family: stationary
+  nonlinear_scale: 4.0
+- label: synthetic_irregular_default
+  family: irregular
+  nonlinear_scale: 1.0
+- label: synthetic_irregular_high
+  family: irregular
+  nonlinear_scale: 4.0
+agent:
+  name: neuralbandit2
+  action_exploration: 0.05
+  committee:
+    hidden_sizes:
+    - 1
+    - 5
+    - 25
+    - 50
+    - 100
+    learning_rates:
+    - 0.001
+    - 0.010000000000000002
+    - 0.1
+    hidden_bias: false
+    output_bias: false
+    bias_initialization: zero
+    loss: half_squared_error
+    loss_scale: 1.0
+    track_update_norms: true
+  selector:
+    kind: exp3
+    model_exploration: 0.1
+  selector_feedback: selected_model
+logging:
+  interval: 500
+  checkpoint_interval: 5000
+  diagnostics: true
+  full_round_trace: false
+variants:
+- label: full15_unweighted
+  overrides:
+    agent:
+      importance_weighting: none
+      committee:
+        hidden_sizes:
+        - 1
+        - 5
+        - 25
+        - 50
+        - 100
+        learning_rates:
+        - 0.001
+        - 0.010000000000000002
+        - 0.1
+- label: single25
+  overrides:
+    agent:
+      importance_weighting: none
+      committee:
+        hidden_sizes:
+        - 25
+        learning_rates:
+        - 0.01
+- label: three_rates
+  overrides:
+    agent:
+      importance_weighting: none
+      committee:
+        hidden_sizes:
+        - 25
+        learning_rates:
+        - 0.001
+        - 0.01
+        - 0.1
+- label: three_widths
+  overrides:
+    agent:
+      importance_weighting: none
+      committee:
+        hidden_sizes:
+        - 5
+        - 25
+        - 100
+        learning_rates:
+        - 0.01

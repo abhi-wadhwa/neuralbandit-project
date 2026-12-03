@@ -1,0 +1,125 @@
+\section{Mechanism Diagnostics}
+Online interventions alter subsequent actions and observations.
+Their contrasts estimate total algorithm effects, not isolated
+optimization mechanisms. We therefore complement them with
+fixed-feedback and privileged fitting probes. These development
+diagnostics are descriptive and are not additional confirmation
+replicates.
+
+\subsection{Identical selected-feedback logs}
+For four stationary development worlds, we generate 4000
+training contexts with selected Bernoulli rewards and 1024
+independent test contexts. Every compared model receives the
+same immutable \((x,a,r,p)\) log for a world/logger.
+Logging is either uniform or context-dependent:
+\begin{equation}
+ p_{\mathrm{log}}(a\mid x)=.05/K+
+ .95\,\operatorname{softmax}_a\!\left(
+    \frac{x^\top W}{.2\sqrt d}\right),
+\end{equation}
+where \(W\) is generated independently of reward parameters and
+learners. Test conditional means remain evaluator-only.
+The eight factorial cells and a summed-IPS anchor produce
+72 committee fits; eight ridge controls fit precisely the same
+selected observations with regularization one and an intercept.
+Ridge uses its original scores for ranking and clipped
+probabilities for proper-score diagnostics.
+
+The representative member is fixed \emph{before} fitting at
+width 25 and rate .01. All fifteen members and mean-prediction
+ensembles are also retained, avoiding selection of a favorable
+probe model. Every uniform-log normalized/unweighted pair has
+bitwise identical final weights and predictions: 16 exact
+equivalence checks. Table~\ref{tab:replay} shows the representative
+results and the separate replay-budget follow-up.
+
+\begin{table}[t]
+\caption{Fixed-feedback greedy-policy regret per test context,
+averaged over four worlds. Neural results use the predeclared
+width-25/rate-.01 member. Ten-pass fitting is a separate,
+exploratory follow-up on the same already-inspected logs.
+Ridge is an offline fitting control, not online LinUCB.}
+\label{tab:replay}
+\centering
+\begin{tabular}{lrr}
+\toprule
+Fitting rule & Uniform log & Biased log\\
+\midrule
+\tablerows{generated/replay_rows.tex}
+\bottomrule
+\end{tabular}
+\end{table}
+
+The representative neural--ridge gap persists without a selector
+or policy-induced differences in training data. Thus selector
+credit assignment cannot be its sole explanation in this
+diagnostic. The representative has no saturation at the
+.01/.99 threshold, yet fits poorly. This threshold is looser
+than the online \(10^{-6}\) threshold; their percentages should
+not be directly compared.
+
+Under biased logging, normalized IPS changes mean representative
+step norm only from .003237 to .003248, while the mean of the
+per-world maximum increases from .004762 to .084254,
+approximately 17.7-fold. Its importance-weight effective sample
+size, \((\sum_i w_i)^2/\sum_i w_i^2\), is 451--533 out of 4000.
+This is a weight-dispersion diagnostic, not a guarantee about
+prediction precision. Wide, high-rate models reveal additional
+failure modes: biased summed IPS saturates roughly 81\%, 95\%
+and 100\% of outputs for widths 25, 50 and 100 at rate .1.
+The stable representative alone would conceal those outcomes.
+
+\subsection{More fitting without more labels}
+After observing the initial replay results, we froze one
+additional exploratory comparison: one versus ten SGD passes
+for the same width-25/.01 unweighted MSE model. The first pass
+retains original order; later passes use fixed seeded shuffles.
+Only passes one and ten are evaluated. No optimizer search,
+new labels, or oracle-based early stopping is introduced.
+
+All eight first-pass models reproduce the earlier representative
+weights and predictions bitwise. Ten passes reduce uniform-log
+regret from .1257 to .0810 and biased-log regret from .1309 to
+.1008, improving each paired world. This closes approximately
+49\% and 34\% of the initial neural--ridge gaps, respectively,
+at ten times the gradient-update budget. Repeated passes reuse
+the same noisy labels rather than obtain fresh outcomes.
+The result identifies a fitting-budget contribution for these
+stationary logs; it neither establishes an online replay gain
+nor resolves which replay ages are appropriate after drift.
+
+\subsection{Width and representational constraints}
+Nominal learning rate is not a width-invariant measure of
+functional step size. For a selected-action logit
+\(z=\sum_j u_jh_j\), \(h_j=\sigma(w_j^\top x)\), without biases,
+\begin{equation}
+ \|\nabla_\theta z\|^2
+ =\|h\|^2+\|x\|^2\sum_j[u_jh_j(1-h_j)]^2.
+\end{equation}
+A first-order step changes the logit by approximately
+\begin{equation}
+ \Delta z \simeq -\eta_m w_t\,\partial_z\ell\,
+                       \|\nabla_\theta z\|^2.
+\end{equation}
+Since \(\|h\|^2\) grows with width, the same nominal rate need
+not have comparable effects across members. Initialization-only
+probes on ten development seeds and 512 contexts per seed give
+approximately 69 times larger MSE local response at width 100
+than width 1 at rate .01; BCE/4 gives approximately 99 times.
+The formula was checked against automatic differentiation.
+These are local linearized sensitivities, not measurements of
+finite online function changes.
+
+To assess capacity separately, a privileged oracle diagnostic
+fits width-25 networks to noiseless means for all actions on
+8192 training contexts, with 8192 independent test contexts.
+With matched initialization, MSE and 400 Adam minibatch steps,
+the bias-free network attains regret .00375 in the low-complexity
+stationary regime. Hidden biases improve this only to .00344.
+In the higher-complexity regime they improve regret from .03825
+to .02705. These ten-world averages show useful policy
+representability. The larger hidden-bias gain is consistent with
+greater representational demands, but does not isolate parity
+from optimization. Because feedback, optimization
+and reuse all differ from online SGD, the probe cannot show
+that Adam alone repairs the online method.

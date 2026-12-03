@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "checks": 8,
+  "research_inputs_read": false,
+  "final_slides_written": false,
+  "default_missing_gate_refusal": true,
+  "default_exit_code": 1,
+  "missing_gate": "paper/followup_asset_manifest.json",
+  "input_sha256": {
+    "presentation/make_assets.py": "f0cf870b0095748f525733fb8ecb4cc160b7a1b967145b8f351ab4c02ec91a8a",
+    "presentation/README.md": "e8f9303d2a207433c42d90cbf185b1e35ef50dba8023f9da5c87814936df9b5d"
+  },
+  "scope": "Template and gate preparation only; final follow-up slides remain gated on complete reference evidence. Adverse V4 comparison is data-bound and its denominator is checked."
+}

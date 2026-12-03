@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "scope": "Synthetic deterministic rejection fixtures; no scientific experiments",
+  "checks": [
+    "valid deterministic metrics accepted",
+    "changed checkpoint code_hash rejected",
+    "changed checkpoint config_hash rejected",
+    "changed checkpoint run_id rejected",
+    "changed checkpoint seed rejected",
+    "checkpoint world mismatch rejected",
+    "absent accelerated provenance rejected",
+    "incomplete terminal execution segment rejected",
+    "partial checkpoint mislabeled full rejected",
+    "nonfinite reward rejected",
+    "cross-method paired-world mismatch rejected",
+    "valid partial snapshot has no final-window outcome"
+  ],
+  "checker_sha256": "dc424d32b4ca727d65273a08ea009e53a3daedca5aee6ea91754fc529188652c",
+  "test_script_sha256": "8c80b62f3f8770cdcb0173a4b6057b00255acc789e2864bb31390d0750609de1"
+}

@@ -1,0 +1,21 @@
+{
+  "checked_at_utc": "2026-12-03T09:33:22.434902+00:00",
+  "status": "passed",
+  "checks": [
+    "accept exact bound bytes",
+    "reject incorrect receipt hash",
+    "reject change during extraction",
+    "reject incomplete reference gate despite passed label",
+    "completed V4 and V5 evidence hashes revalidated",
+    "four publication tables and macros byte identical after guard tightening"
+  ],
+  "revalidated_inputs": 5076,
+  "generated_outputs": {
+    "extension_v4_rows.tex": "467aeb4ad96668bfb346a06f2afa2e11e8846f210043f442c8de7973597d2101",
+    "extension_v4_effect_rows.tex": "d520b4c96bbff9454b603c20c5e86dc3ad5b0a7de200dcdd5f3a5aa6663a8dc9",
+    "extension_v4_primary.tex": "ab8da5dbe85ef6ba4ddf144a3f70498a3875749741d6cf98cdc690f9f36ef7bb",
+    "optimization_v5_rows.tex": "5086be6a75a7eb2e0c82b3631426349a97b4258595fd92cad8f0e51c5619435f"
+  },
+  "script_sha256": "a9fcfae954fd41fc9cbf22fba3a40313522df4e83f203da31c35e4ab28266a2c",
+  "scope": "V4/V5 extraction and integrity guards; final reference extraction remains gated"
+}

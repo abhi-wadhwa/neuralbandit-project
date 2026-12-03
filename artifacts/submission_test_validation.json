@@ -1,0 +1,11 @@
+{
+  "status": "recorded_pass",
+  "kind": "retained_existing_test_output",
+  "captured_at_utc": "2026-12-03T09:35:25.047703+00:00",
+  "original_log_modified_at_utc": "2026-12-03T08:42:12.604329+00:00",
+  "passed_tests": 195,
+  "reported_seconds": 33.41,
+  "log": "artifacts/validation/submission_v5_pytest.txt",
+  "log_sha256": "8bdbc4dd72e2de2b3725a42a5ab6606a2ba5a5de63c651dc4c9d5d94e8f0a6df",
+  "scope": "Preserves the earlier executed full-suite output; not a claim that subsequent publication-packaging edits were included in that run. Final release checks are separate."
+}

@@ -1,0 +1,28 @@
+{
+  "created_at_utc": "2026-12-03T12:32:14.988120+00:00",
+  "status": "complete_reference_publication_assets",
+  "scope": "Typesetting/extraction only; no new learners or experimental selection",
+  "completed_runs": 100,
+  "rounds": 250000000,
+  "scientific_source_hash": "d8ea6a42b9a19d5cf1a067c226775260936c642d0a8bec5ee0e1f4a3c585c653",
+  "inputs_sha256": {
+    "artifacts/reference_v4_independent_validation.json": "f519f39a2bde51565e05f099a04337a2780952121497b5ee3afff6a731803727",
+    "artifacts/reference_v4_analysis/curve_data.csv": "39a72d9de8dd443f0ea6277262796dfba2d58d7cb4c45e5296867183cc9682c0",
+    "artifacts/reference_v4_analysis/method_means.csv": "d4bbe45c1ffe89928dca87ea0e8e9888ba35ec83f1c9aff458485a30dbfbe402",
+    "scripts/reference_v4_publication.py": "101b8463d918978deebde8557ff9c2d8cc6c670ced48df768c36570aac47cc5b"
+  },
+  "outputs_sha256": {
+    "captions.txt": "d09f885757d22ca3b9f0713c1bff538dba423d0feb5d9e1ac7fc72ff5f0030a8",
+    "reference_mistake_curves.pdf": "a7db0e77b96f8b5754645c18d1c63fb3e56ea9f1c0bb24c5a8d5052c1529b100",
+    "reference_mistake_curves.png": "2e0f0af39fe24fa84c081f10a6b722b42048657125e963382a0ec09058a76987",
+    "source_accuracy_comparison.csv": "f70feec3de86952ed5e612dac3134c48b06aa69e76d3e83fefc2387d56ba851b",
+    "source_accuracy_rows.tex": "07cf967512345da2c94f568cbaa55bfce296e6063de50ea4fe5150a90fc69878"
+  },
+  "figure_caption": "Full reference reproduction attempt: ten seeds per learned method and condition, 2.5 million rounds. Solid lines show mean cumulative perfect-label mistakes; bands show plus/minus one sample standard deviation across seeds, not confidence intervals. The dashed uniform-action curve is the analytic expectation (6/7)t, with no measured variance band. These mistakes are not the original offline-classifier regret; the original classifier predictions are unavailable. The horizon is inferred from the source figure. Completion does not imply agreement with the source ranking.",
+  "table_caption": "Accuracy over the final 100,000 predictions, in percent. Reproduced entries are mean plus/minus sample standard deviation over ten seeds. Source stationary values are rounded percentages from the original paper; the difference column is reproduced minus source, in percentage points. No numerical source drift accuracy is supplied.",
+  "analytic_baseline": {
+    "action_probability": 0.14285714285714285,
+    "expected_mistakes_per_round": 0.8571428571428571,
+    "variance_band": false
+  }
+}

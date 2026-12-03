@@ -1,0 +1,23 @@
+{
+  "status": "preparation_checks_passed_not_final",
+  "packaging_self_tests": 9,
+  "presentation_preparation_checks": 8,
+  "missing_final_gate_refused": true,
+  "final_output_directory_created": false,
+  "fresh_extracted_compilation_executed": false,
+  "source_snapshot_created": false,
+  "scientific_experiments_run": false,
+  "input_sha256": {
+    "scripts/package_submission.py": "a378d3ac41e30f619150d30fe5059e7fbe5351ed74d84f69da565a7c073e7c5f",
+    "docs/SUBMISSION_PACKAGING.md": "a3a1374314fb5ecb9fb8a38b134ab11b3916c117f8fc9ab7b9ff45645234481a",
+    "presentation/make_assets.py": "f0cf870b0095748f525733fb8ecb4cc160b7a1b967145b8f351ab4c02ec91a8a"
+  },
+  "limits": [
+    "Final packaging remains gated on complete reference evidence, current publication assets and visual QA.",
+    "Extracted PDF compilation/text/render comparison is prepared but must run only after final PDFs and packages exist."
+  ],
+  "git_blob_eol_mismatch_rejected_in_temporary_fixture": true,
+  "git_blob_exact_bytes_verified_in_temporary_fixture": true,
+  "rechecked_at_utc": "2026-12-03T10:43:28.845882+00:00",
+  "notes_and_demo_backup_included": true
+}

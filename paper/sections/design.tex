@@ -1,0 +1,103 @@
+﻿\section{Experimental Design}
+\subsection{Tasks and information boundary}
+Synthetic worlds have \(d=20\), \(K=7\), independent
+\(\mathrm{Uniform}[-1,1]\) context coordinates, and Bernoulli rewards.
+Reward logits combine linear, sinusoidal, and pair-interaction terms
+(full generator in the supplement). The nonlinear coefficient is
+\(s/4\) in even regimes and \(s\) in odd regimes, for scale
+\(s\in\{1,4\}\). Stationary worlds remain in regime zero;
+irregular worlds resample parameters after independent integer dwell
+lengths uniform on [4000,7000]. Scale and drift are crossed
+configuration factors; regime changes also change the nonlinear
+coefficient, so family contrasts do not isolate drift at identical
+difficulty. Neither factor guarantees neural superiority.
+
+Methods share contexts, reward parameters, and potential outcomes
+within each seed/task. Only contexts and selected-action rewards
+enter learners; conditional means and unchosen rewards remain
+evaluator-only. Initialization, action sampling, and model sampling
+use separate random streams. Pairing does not force identical
+observations after policies diverge.
+
+\begin{table}[t]
+\caption{Separate study matrices. Seeds are replicates per task;
+\(T\) is rounds per run. All planned runs completed.
+Development and confirmation are never pooled.}
+\label{tab:studies}
+\centering
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lrrrr}
+\toprule
+Study & Tasks & Seeds & \(T\) & Runs\\
+\midrule
+Reference & 2 & 10 & 2.5M & 100\\
+V3 development & 2 & 10 & 20k & 200\\
+V3 confirmation & 2 & 20 & 20k & 160\\
+V4 synthetic & 4 & 20 & 20k & 400\\
+V4 CoverType & 2 & 20 & 50k & 200\\
+V5 development & 4 & 5 & 10k & 80\\
+V5 confirmation & 4 & 10 & 20k & 160\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Separate reference, selection, and extension studies}
+The reference compares NB2, NB3, Banditron, LinUCB, and linear
+contextual Thompson sampling under the historical contract.
+Its accuracy comparisons and whole-seed bootstrap intervals are
+descriptive (10,000 resamples, analysis seed 2026).
+
+The weighting study (V3) uses scale one. Shared V3--V5 full-bank settings are rates
+\(\{.001,.01,.1\}\), \(\epsilon=.05\), and \(\gamma=.1\);
+only the declared V5 candidates reduce the bank.
+Float64 weights start uniformly in \([-.5,.5]\). Ten methods
+comprise the eight weighting/loss/bias cells, \mips{}, and LinUCB.
+Selection minimizes seed-mean final regret per round, averaging
+tasks equally; exact ties are lexicographic. A candidate must
+strictly beat \mips{}. The selected unweighted MSE/no-bias method
+is confirmed against \mips{}, \nips{}, and LinUCB on fresh seeds.
+LinUCB uses disjoint intercept regressors, regularization one,
+and exploration coefficient one, without task-specific tuning.
+Its exploration differs from the neural policy: averaging over
+action randomization, fixed uniform exploration imposes expected
+regret at least \(\epsilon[\max_a\mu_t(x,a)-K^{-1}\sum_a\mu_t(x,a)]\)
+per context. This is not a bound on every realized trajectory,
+nor the logged greedy-to-uniform exploration-cost diagnostic.
+
+The direct-comparison study (V4) fixes five methods: matched conditional NB2, \mips{}, \nips{},
+\unw{}, and LinUCB. Its synthetic tasks cross scale and drift.
+Its CoverType extension excludes a fixed 10\% calibration partition,
+uses 94 encoded features, and shifts labels every 10,000 rounds
+in the abrupt condition. These 50k streams differ from the
+historical benchmark. CoverType mistakes are not pooled with
+synthetic pseudo-regret; its seeds randomize one dataset, not a
+population of datasets. Matched NB2 uses extension hyperparameters,
+not the historical exploration and learning rates.
+
+The committee-size study (V5) evaluates the full bank and three smaller banks specified above
+on all four synthetic tasks. Selection uses equal-task mean regret,
+with fewer parameters breaking only exact ties, then lexicographic
+order. Failure to beat the full-bank anchor stops the study.
+The qualifying bank faces that anchor, matched NB2, and LinUCB
+on fresh seeds. Transfer from 10k development to 20k confirmation
+was declared before development outcomes. Runtime never selects
+a method. Seed namespaces are disjoint across all study stages.
+
+\subsection{Endpoints and uncertainty}
+Primaries are V3 irregular \mips{} minus \unw{}, V4 default-scale
+irregular NB2 minus \unw{}, and V5 equal-task full-bank minus
+selected-bank regret. V5 has ten independent seed clusters, each
+holding four dependent task outcomes together. Each primary uses
+10,000 whole-seed bootstrap resamples (seed 1729), a 95\% percentile
+interval \cite{efron1979}, and a two-sided exact sign test excluding
+ties. Support requires positive mean, positive interval lower
+bound, and sign-test \(p<.05\). Mean effect and sign probability
+are distinct estimands.
+
+The respective V3/V4/V5 secondary families contain 9/23/14
+sign tests, Holm-adjusted within study \cite{holm1979}; intervals
+remain unadjusted. Rounds, members, and snapshots are not
+replicates. Timing includes diagnostics and shared-host contention.
+Plans were frozen locally before their respective outcomes,
+not publicly preregistered; no outcome-dependent extra seeds or
+confirmation retuning is permitted.

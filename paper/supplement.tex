@@ -1,0 +1,65 @@
+﻿\documentclass[sigconf,anonymous,review,nonacm,balance=false]{acmart}
+\setcopyright{none}
+\settopmatter{printacmref=false,printfolios=true}
+\acmConference[Supplementary material]{Supplementary material}{}{}
+\acmYear{2026}
+\acmDOI{}
+\acmISBN{}
+\usepackage{algorithm}
+\usepackage{algpseudocode}
+\usepackage{mathtools}
+\usepackage{microtype}
+\emergencystretch=2em
+\input{metadata}
+\newcommand{\mips}{\textsc{M-IPS}}
+\newcommand{\nips}{\textsc{N-IPS}}
+\newcommand{\unw}{\textsc{UNW}}
+\newcommand{\nb}{\textsc{NB2}}
+\newcommand{\E}{\mathbb{E}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\ind}{\mathbf{1}}
+\DeclareMathOperator*{\argmax}{arg\,max}
+\newtheorem{proposition}{Proposition}
+\makeatletter
+\newcommand{\tablerows}[1]{\@@input #1 }
+\makeatother
+\begin{document}
+\title{Supplement: Methods, Ablations, and Diagnostics}
+\begin{abstract}
+This companion preserves the complete methods, eight-cell development
+factorial, independent confirmation, and fixed-feedback diagnostics of
+the synthetic weighting study (the repository's v3 cohort).
+Its 360 online runs and diagnostic observations are separate from the
+later direct-comparison and committee-size cohorts. Results and test
+families are not pooled across studies. Tables and learning curves
+are extracted from the same archived observations as the main paper.
+\IfFileExists{generated/reference_v4_class_balance_rows.tex}{
+A final, separately labeled section reports an exploratory
+class-balance diagnostic on the complete historical reference cohort.
+}{}
+\end{abstract}
+\maketitle
+\section{Scope and endpoint}
+The learner observes a context, selects an action, and sees only that
+action's reward. The online endpoint is cumulative expected
+pseudo-regret on the realized action path,
+\begin{equation}
+ \mathcal R_T=\sum_{t=1}^{T}
+ \left[\max_a\mu_t(x_t,a)-\mu_t(x_t,A_t)\right].
+ \label{eq:regret}
+\end{equation}
+Conditional means used to evaluate this quantity never enter the
+learner. The weighting-study sections below report the original
+synthetic cohort. Their anchor means marginal IPS, not the original
+conditional-update method, and their LinUCB seed-wise statements
+refer to that cohort. The separately labeled reference diagnostic
+uses classification accuracy and recall instead of this endpoint.
+\input{supplement_sections/method}
+\input{supplement_sections/design}
+\input{supplement_sections/results}
+\input{supplement_sections/diagnostics}
+\IfFileExists{generated/reference_v4_class_balance_rows.tex}
+{\input{supplement_sections/reference_class_balance}}{}
+\bibliographystyle{ACM-Reference-Format}
+\bibliography{references}
+\end{document}

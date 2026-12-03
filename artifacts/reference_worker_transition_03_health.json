@@ -1,0 +1,88 @@
+{
+  "advanced_runs": [
+    "1e1e33d973c2bb8d2575"
+  ],
+  "all_frozen_hashes_verified": true,
+  "available_physical_bytes": 534339584,
+  "checked_at_utc": "2026-12-03T09:27:04.659894+00:00",
+  "process_record": {
+    "amendment": "artifacts\\reference_v4_execution_amendment.json",
+    "pid": 34584,
+    "started_at_utc": "2026-12-03T09:25:23.107144+00:00",
+    "status": "running",
+    "workers": 1
+  },
+  "status": "passed",
+  "transition_script_path": "scripts/reference_acceleration_resume_held.py",
+  "transition_script_sha256": "60f3711c5a05acafe6be442c8cdc5515f7a744a4af6ff10a9c146b250b7a0efb",
+  "validated_checkpoint_progress": [
+    {
+      "rounds": 2500000,
+      "run_id": "d0a0b9c5aecfa08b818f",
+      "sha256": "c52f1c0b2053de9142a85ba2d84ef77370c64bf22ce8abb53fe13df04697de72"
+    },
+    {
+      "rounds": 2500000,
+      "run_id": "1b5230c892e177ad4df6",
+      "sha256": "c69d77578714f106db15fa360638990d294ed87edd5c9b936930982dbe9933ef"
+    },
+    {
+      "rounds": 2500000,
+      "run_id": "653229252c865641f567",
+      "sha256": "ef1a2f8856bebaa05cefd29dc5cc6476832be7d17eb8fd3ffa452813c6fd5a70"
+    },
+    {
+      "rounds": 2500000,
+      "run_id": "0b6b158bf65ff6ddb0cb",
+      "sha256": "9b74622cac7a2919afbd753b561f2ea401dd5454fde637a6a35481d30788aac1"
+    },
+    {
+      "rounds": 2200000,
+      "run_id": "1e1e33d973c2bb8d2575",
+      "sha256": "899e86a26a2c12c03c0293cc1b3c48381ebd47b88e8c2058272058ab42bb8e4e"
+    },
+    {
+      "rounds": 1800000,
+      "run_id": "8c069d02cceb78ab3ba4",
+      "sha256": "be7973425004af3d36db13feacfdc5cc362430cfa1b048d95ff93a475eb4cf9f"
+    },
+    {
+      "rounds": 1800000,
+      "run_id": "a519c37d71c983df9033",
+      "sha256": "3b18a38902b739e759dd70e3b7b741987e887fc19d13edca4656f5f6f8a8f4b5"
+    },
+    {
+      "rounds": 1800000,
+      "run_id": "1710b8f30ae3e31b6ee9",
+      "sha256": "c21d3e8d42fb44e55d33ea83650e14c43ce81a7452718edbc8b7da2921ff7640"
+    },
+    {
+      "rounds": 1800000,
+      "run_id": "76eb900b2b14c3a6a3f9",
+      "sha256": "716dc818d76c96c30c070de7d47c31ede6a346a046026e21e61480a9bf1d8918"
+    },
+    {
+      "rounds": 1700000,
+      "run_id": "2f2980f251d16d2e0ae1",
+      "sha256": "8ae21e85ce9fa71dc5b76a0733d058e4e2a09a86ccb77a99a116a7d9e26033ef"
+    }
+  ],
+  "workers": [
+    {
+      "command": [
+        "C:\\Users\\abhim\\.jarvis\\python\\cpython-3.12.14-windows-x86_64-none\\python.exe",
+        "C:\\Users\\abhim\\Documents\\neuralbandit-project\\scripts\\reference_acceleration_run.py",
+        "resume",
+        "--jobs",
+        "1"
+      ],
+      "created": 1796289921.8507688,
+      "is_coordinator": true,
+      "parent_pid": 29376,
+      "peak_working_set_bytes": 486150144,
+      "pid": 34584,
+      "priority": 16384,
+      "rss_bytes": 168517632
+    }
+  ]
+}

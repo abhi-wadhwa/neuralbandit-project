@@ -1,0 +1,28 @@
+{
+  "declared_at_utc": "2026-12-03T08:17:55.149646+00:00",
+  "status": "exploratory_plan_before_class_specific_outcomes",
+  "timing": "Declared after reference execution began and partial aggregate rewards existed, but before computing or inspecting class-specific recall. This is not original preregistration.",
+  "scope": "Class-imbalance diagnosis only; outside every frozen primary/secondary inferential family",
+  "cohort": "All100 reference runs, after independent final publication gate passes",
+  "window": "Final100000 rounds only, matching the source-comparison accuracy window",
+  "labels": "Observed true action class0..6 after any circular relabeling. The final100000 window is inside the last regime, so relabeling is a fixed permutation and macro-recall also equals canonical-cover-class macro-recall.",
+  "metrics": [
+    "Per-class support count",
+    "Per-class recall: sum(correctness reward for true class c)/number of true-class-c rounds",
+    "Macro recall: arithmetic mean of all seven class recalls",
+    "Micro accuracy: total correctness rewards/100000; must equal existing final-window accuracy"
+  ],
+  "aggregation": "Equal-weight mean and sample SD over the ten paired seeds for each method/environment. Descriptive results only; no p-values or new primary endpoint.",
+  "zero_support": "Report macro recall as unavailable if any of seven classes has zero support; never silently omit classes or change the window",
+  "reconstruction": "Use checksummed cached zero-based labels; regenerate the recorded NumPy SeedSequence([shuffle_seed,202]) permutation and verify its full stream_indices_sha256; apply recorded start_offset, fixed wraparound, and searchsorted(change_rounds,t,side=right) circular shift. Contexts and neural learners need not be reconstructed.",
+  "checks_before_analysis": [
+    "Raw dataset and label-array checksums",
+    "Exact stream permutation checksum",
+    "Recorded source/manifest identity",
+    "Compare reconstructed labels with the unchanged source environment's label pathway at random positions, wrap boundaries and drift boundaries, without invoking learners"
+  ],
+  "no_selection": "Report all methods and all seven classes. Do not tune a model, choose a favorable window, replace micro accuracy, or use this diagnostic to label an exploratory gain confirmatory.",
+  "reference_plan_sha256": "e91d9225e5514492cd89cc7ccd5ab361170bbfdf2574064ea13fedc5ef57a746",
+  "reference_config_sha256": "78d26ab950424c302958bdea5f7f9144783c24de0f8c8b99a187c3a2b244ed24",
+  "publication_script_sha256": "101b8463d918978deebde8557ff9c2d8cc6c670ced48df768c36570aac47cc5b"
+}

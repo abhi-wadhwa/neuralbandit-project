@@ -1,0 +1,67 @@
+{
+  "checked_at_utc": "2026-12-03T08:11:12.863429+00:00",
+  "status": "incomplete_progress_only",
+  "publication_gate_passed": false,
+  "planned_runs": 100,
+  "completed_runs": 0,
+  "checked_checkpoints": 2,
+  "missing_checkpoint_runs": 98,
+  "planned_rounds": 250000000,
+  "checkpoint_rounds_observed": 3100000,
+  "scientific_source_hash": "d8ea6a42b9a19d5cf1a067c226775260936c642d0a8bec5ee0e1f4a3c585c653",
+  "execution_backend": "nb3_equivalent_batched_numpy_v1",
+  "input_sha256": {
+    "artifacts/reference_v4_plan.json": "e91d9225e5514492cd89cc7ccd5ab361170bbfdf2574064ea13fedc5ef57a746",
+    "configs/reference_v4.yaml": "78d26ab950424c302958bdea5f7f9144783c24de0f8c8b99a187c3a2b244ed24",
+    "scripts/reference_v4_study.py": "6f65ecd0965b620e650d9cdd21b8f0383b32a25baace69ba98e81550f24f4ebb",
+    "src/neuralbandit/runner.py": "df8cc6c5a348bd9588fb9a4576726ce923b6c9583fa043047cb20261e995deab",
+    "docs/reproduction_contract.md": "20dcaff4d5bffdde831b4ffbff9ae6ce3ea97e8285734dfcf57756c25e81bced",
+    "artifacts/sources/neuralbandit_1409.8191.pdf": "a24dba32c9b328aa0c97acc815f4447ac5a2b58d75328a61abe32f7af3ac1413",
+    "artifacts/reference_v4_execution_amendment.json": "9c7fba7d727ee87b5964c48431d3975d84baa772ec30ef4dfc1e5ef33a67caea",
+    "artifacts/reference_acceleration_checkpoint_validation.json": "fb691e24290a90d482d14336dfa168c95874f3455681aa95b1f86772afb7da44",
+    "artifacts/reference_acceleration_tests.json": "0e47ff78ad87c8f4d0f332f7c2b689b5b889e060fed3dccb045b0b9d2d748101",
+    "scripts/reference_acceleration_checkpoint.py": "a3f633c8b05b2c8ea9a4122fdf7c6b25997bd892e7363df773c49a597e21460e",
+    "scripts/reference_acceleration_probe.py": "692de98f7b0ac8d56bbbc097e2f2031d12828d02bd24b484c01bc51eac679abc",
+    "scripts/reference_acceleration_run.py": "e37652d6c26512b1e42641130cca7b53b400b329deda5a786171a2be097cf3ec",
+    "scripts/reference_acceleration_tests.py": "f7c798a0cccd8e7e6586d5397431b033d763a17ea75573d815885e0f5d4449b2",
+    "runs/reference_v4/d0a0b9c5aecfa08b818f/summary.json": "6eef276b5a3df54cdfac691aadc4a0aa0288e87a30831d94c6588f8c5731165b",
+    "runs/reference_v4/d0a0b9c5aecfa08b818f/manifest.json": "3d6dbce9380514d664e0b8c7e950084206b14cd9f8b714803fa2f5ef799dedb9",
+    "runs/reference_v4/d0a0b9c5aecfa08b818f/checkpoint.pt": "f2787eeb194d618531746038a34dd75640d40bd86f1ae24e94e1971e500a589e",
+    "runs/reference_v4/d0a0b9c5aecfa08b818f/execution_provenance.json": "d150060fc094c06a044a66330a5786080bb6b9fbaa4a020746dfa2d7e682daed",
+    "runs/reference_v4/1b5230c892e177ad4df6/summary.json": "6c7292ed36ecaeb944afd6e26c75f0fb44dc7775fce0231324c93ebe2239567a",
+    "runs/reference_v4/1b5230c892e177ad4df6/manifest.json": "67af6958a8f3d8225befd8b5a6848267663390075efceb8cbf724485371bf8e9",
+    "runs/reference_v4/1b5230c892e177ad4df6/checkpoint.pt": "0e9870212b019d31fc8335dfc34944f2b4b86753f9b5c1fb6414efa8ec128873",
+    "runs/reference_v4/1b5230c892e177ad4df6/execution_provenance.json": "5291bce699133592007fcdbe2fc9e9fa3b807e7852eb068f94831bb15da72afa",
+    "data/covtype/covtype_raw.npz": "9df7beb2a96d84dd8a56e53395fe80b63fac34fda4f5af06e6bda93902225284"
+  },
+  "independent_metrics": [
+    {
+      "run_id": "d0a0b9c5aecfa08b818f",
+      "method": "nb3",
+      "environment": "covtype_stationary",
+      "seed": 200,
+      "completed_rounds": 1500000,
+      "complete": false,
+      "cumulative_mistakes": 666365.0,
+      "mean_accuracy": 0.5557566666666667,
+      "last_100k_accuracy": null
+    },
+    {
+      "run_id": "1b5230c892e177ad4df6",
+      "method": "nb3",
+      "environment": "covtype_stationary",
+      "seed": 201,
+      "completed_rounds": 1600000,
+      "complete": false,
+      "cumulative_mistakes": 629736.0,
+      "mean_accuracy": 0.606415,
+      "last_100k_accuracy": null
+    }
+  ],
+  "analysis_checks": null,
+  "limits": [
+    "Partial snapshot metrics cannot establish full reproduction",
+    "Numerical source targets are rounded stationary outcomes; horizon is figure-inferred",
+    "Checks bind recorded provenance and numerical outputs; they are not a proof of all backend trajectories"
+  ]
+}

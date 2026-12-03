@@ -1,0 +1,64 @@
+All 100 reference runs completed, covering 250 million rounds,
+and passed independent checkpoint, trajectory, and provenance checks.
+The reconstruction does \emph{not} recover the reported neural
+advantage (Table~\ref{tab:reference}). Stationary final-window
+accuracy is 63.17\% for NB2 and 62.23\% for NB3, respectively
+12.83 and 10.77 percentage points below the source's rounded values.
+LinUCB reaches 72.06\%, close to the reported 72\%; linear Thompson
+sampling reaches 71.83\% versus 73\%, and Banditron 59.48\% versus 57\%.
+LinUCB has the lowest stationary cumulative mistakes as well.
+
+\begin{table*}[t]
+\caption{Historical reference: accuracy over the final 100,000
+predictions, in percent. Reconstructed entries are mean \(\pm\)
+sample SD over ten seeds. Source stationary values are rounded
+percentages from the original paper. \(\Delta\) is reconstructed
+minus source, in percentage points. The source supplies no numerical
+changing-condition accuracy for this comparison.}
+\label{tab:reference}
+\centering
+\begin{tabular}{lrrrr}
+\toprule
+Method & Source stationary & Our stationary & \(\Delta\) (pp) & Our changing\\
+\midrule
+\tablerows{generated/reference_v4_rows.tex}
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/reference_v4_curves.pdf}
+\caption{Complete reference attempt, ten seeds per learned method
+and condition, with the figure-inferred 2.5-million-round horizon.
+Lines show mean cumulative perfect-label mistakes; bands show
+\(\pm1\) sample SD, not confidence intervals. Uniform action sampling
+has analytic expected mistakes \((6/7)t\) and no empirical variance
+band. These are not the unavailable original offline-classifier
+regret trajectories.}
+\Description{Two panels plot cumulative classification mistakes
+over 2.5 million rounds. LinUCB and linear Thompson sampling have
+the lowest stationary mean curves. Under circular label drift,
+Banditron has the lowest final mean cumulative mistakes, close to
+NB2. Every learned method is below the analytic uniform-action line.}
+\label{fig:reference}
+\end{figure*}
+
+Under circular label changes, Banditron has the lowest mean cumulative
+mistakes (1.180 million), but its paired advantage over NB2 has a
+descriptive 95\% interval spanning zero: [$-10{,}531$, $42{,}347$]
+mistakes. Linear Thompson sampling has the
+highest final-window accuracy (64.48\%). These different summaries
+capture adaptation costs and late-window behavior; a final-window
+ranking alone does not summarize the entire trajectory
+(Figure~\ref{fig:reference}). The supplement reports all methods'
+exploratory macro recalls alongside micro accuracy, with no new
+tests or model selection.
+
+The neural discrepancies are substantial. Unavailable source code
+and the disclosed reconstruction choices prevent attributing them
+to one cause or treating this attempt as a refutation of the
+original result. No settings were retuned after observing these
+outcomes. The following extension comparisons use their separately
+declared, matched configurations and do not repair this historical
+reproduction gap.

@@ -1,0 +1,50 @@
+schema_version: 1
+experiment: extension_v4_profile
+track: extension
+seeds:
+- 8990
+horizon: 5000
+device: cpu
+threads_per_worker: 1
+environment:
+  name: covtype
+  data_dir: data/covtype
+  family: stationary
+agent:
+  name: neuralbandit2
+  action_exploration: 0.05
+  committee:
+    hidden_sizes:
+    - 1
+    - 5
+    - 25
+    - 50
+    - 100
+    learning_rates:
+    - 0.001
+    - 0.010000000000000002
+    - 0.1
+    hidden_bias: false
+    output_bias: false
+    bias_initialization: zero
+    loss: half_squared_error
+    loss_scale: 1.0
+    track_update_norms: true
+  selector:
+    kind: exp3
+    model_exploration: 0.1
+  selector_feedback: selected_model
+logging:
+  interval: 500
+  checkpoint_interval: 5000
+  diagnostics: true
+  full_round_trace: false
+variants:
+- label: nb2_original
+  overrides:
+    agent:
+      importance_weighting: conditional_behavior
+- label: unweighted_mse
+  overrides:
+    agent:
+      importance_weighting: none

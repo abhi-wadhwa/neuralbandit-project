@@ -1,0 +1,122 @@
+{
+  "kind": "direct_windows_reference_resource_guard",
+  "status": "monitoring",
+  "coordinator": 34584,
+  "coordinator_created": 1796289921.8507688,
+  "coordinator_stopped": false,
+  "observer_pid": 2828,
+  "measurement_api": "locked psutil Windows cext.virtual_mem (free system commit, not swap.free)",
+  "observations": [
+    {
+      "at_utc": "2026-12-03T09:30:44.515794+00:00",
+      "available_physical_bytes": 542171136,
+      "total_physical_bytes": 16771702784,
+      "committed_bytes": 40163508224,
+      "commit_limit_bytes": 45632552960,
+      "commit_headroom_bytes": 5469044736,
+      "system_cpu_percent": 38.4
+    },
+    {
+      "at_utc": "2026-12-03T09:30:49.518320+00:00",
+      "available_physical_bytes": 855838720,
+      "total_physical_bytes": 16771702784,
+      "committed_bytes": 39836520448,
+      "commit_limit_bytes": 45632552960,
+      "commit_headroom_bytes": 5796032512,
+      "system_cpu_percent": 39.5
+    },
+    {
+      "at_utc": "2026-12-03T09:30:54.520201+00:00",
+      "available_physical_bytes": 958980096,
+      "total_physical_bytes": 16771702784,
+      "committed_bytes": 39693664256,
+      "commit_limit_bytes": 45632552960,
+      "commit_headroom_bytes": 5938888704,
+      "system_cpu_percent": 46.5
+    },
+    {
+      "at_utc": "2026-12-03T09:30:59.522294+00:00",
+      "available_physical_bytes": 962338816,
+      "total_physical_bytes": 16771702784,
+      "committed_bytes": 39653470208,
+      "commit_limit_bytes": 45632552960,
+      "commit_headroom_bytes": 5979082752,
+      "system_cpu_percent": 37.4
+    },
+    {
+      "at_utc": "2026-12-03T09:31:04.524861+00:00",
+      "available_physical_bytes": 992317440,
+      "total_physical_bytes": 16771702784,
+      "committed_bytes": 39627304960,
+      "commit_limit_bytes": 45632552960,
+      "commit_headroom_bytes": 6005248000,
+      "system_cpu_percent": 39.5
+    },
+    {
+      "at_utc": "2026-12-03T09:31:09.526852+00:00",
+      "available_physical_bytes": 877506560,
+      "total_physical_bytes": 16771702784,
+      "committed_bytes": 39854698496,
+      "commit_limit_bytes": 45632552960,
+      "commit_headroom_bytes": 5777854464,
+      "system_cpu_percent": 49.0
+    },
+    {
+      "at_utc": "2026-12-03T09:31:14.529121+00:00",
+      "available_physical_bytes": 800702464,
+      "total_physical_bytes": 16771702784,
+      "committed_bytes": 39975399424,
+      "commit_limit_bytes": 45632552960,
+      "commit_headroom_bytes": 5657153536,
+      "system_cpu_percent": 37.1
+    },
+    {
+      "at_utc": "2026-12-03T09:31:19.531019+00:00",
+      "available_physical_bytes": 773013504,
+      "total_physical_bytes": 16771702784,
+      "committed_bytes": 39943081984,
+      "commit_limit_bytes": 45632552960,
+      "commit_headroom_bytes": 5689470976,
+      "system_cpu_percent": 37.0
+    },
+    {
+      "at_utc": "2026-12-03T09:31:24.532446+00:00",
+      "available_physical_bytes": 695132160,
+      "total_physical_bytes": 16771702784,
+      "committed_bytes": 40010514432,
+      "commit_limit_bytes": 45632552960,
+      "commit_headroom_bytes": 5622038528,
+      "system_cpu_percent": 39.3
+    },
+    {
+      "at_utc": "2026-12-03T09:31:29.535946+00:00",
+      "available_physical_bytes": 512360448,
+      "total_physical_bytes": 16771702784,
+      "committed_bytes": 40179040256,
+      "commit_limit_bytes": 45632552960,
+      "commit_headroom_bytes": 5453512704,
+      "system_cpu_percent": 39.8
+    },
+    {
+      "at_utc": "2026-12-03T09:31:34.537968+00:00",
+      "available_physical_bytes": 465625088,
+      "total_physical_bytes": 16771702784,
+      "committed_bytes": 40220426240,
+      "commit_limit_bytes": 45632552960,
+      "commit_headroom_bytes": 5412126720,
+      "system_cpu_percent": 45.3
+    },
+    {
+      "at_utc": "2026-12-03T09:31:39.540445+00:00",
+      "available_physical_bytes": 430342144,
+      "total_physical_bytes": 16771702784,
+      "committed_bytes": 40149184512,
+      "commit_limit_bytes": 45632552960,
+      "commit_headroom_bytes": 5483368448,
+      "system_cpu_percent": 36.9
+    }
+  ],
+  "minimum_available_gib": 0.400787353515625,
+  "minimum_commit_headroom_gib": 5.040435791015625,
+  "mean_cpu_percent": 40.475
+}

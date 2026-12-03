@@ -1,0 +1,134 @@
+{
+  "checked_at_utc": "2026-12-02T19:35:33.770085+00:00",
+  "status": "passed",
+  "scope": "Manuscript, publication assets and standalone source package only; no scientific experiments rerun",
+  "pdf": "neuralbandit_submission_draft.pdf",
+  "pdf_sha256": "870f06b3bfc8ffce23dd90711dc4bd3ef47d01962fbad5ae0dca43de1f725c44",
+  "pages_including_references": 7,
+  "bibliography_entries": 9,
+  "tables": 6,
+  "figures": 1,
+  "embedded_font_count": 19,
+  "all_pages_visually_reviewed": true,
+  "page_checks": [
+    {
+      "page": 1,
+      "words": 875,
+      "size_points": [
+        612.0,
+        792.0
+      ],
+      "replacement_characters": 0,
+      "text_outside_page": []
+    },
+    {
+      "page": 2,
+      "words": 829,
+      "size_points": [
+        612.0,
+        792.0
+      ],
+      "replacement_characters": 0,
+      "text_outside_page": []
+    },
+    {
+      "page": 3,
+      "words": 964,
+      "size_points": [
+        612.0,
+        792.0
+      ],
+      "replacement_characters": 0,
+      "text_outside_page": []
+    },
+    {
+      "page": 4,
+      "words": 958,
+      "size_points": [
+        612.0,
+        792.0
+      ],
+      "replacement_characters": 0,
+      "text_outside_page": []
+    },
+    {
+      "page": 5,
+      "words": 542,
+      "size_points": [
+        612.0,
+        792.0
+      ],
+      "replacement_characters": 0,
+      "text_outside_page": []
+    },
+    {
+      "page": 6,
+      "words": 909,
+      "size_points": [
+        612.0,
+        792.0
+      ],
+      "replacement_characters": 0,
+      "text_outside_page": []
+    },
+    {
+      "page": 7,
+      "words": 883,
+      "size_points": [
+        612.0,
+        792.0
+      ],
+      "replacement_characters": 0,
+      "text_outside_page": []
+    }
+  ],
+  "overfull_boxes_undefined_references_missing_characters": [],
+  "bibliography_notices": [
+    "Warning--empty address in allesiardo2014",
+    "Warning--empty address in foster2020squarecb",
+    "Warning--empty address in glorot2010",
+    "Warning--empty address in li2010contextual",
+    "Warning--empty publisher in riquelme2018",
+    "Warning--empty address in riquelme2018",
+    "Warning--page numbers missing in both pages and numpages fields in riquelme2018",
+    "Warning--empty address in zhou2020neuralucb"
+  ],
+  "bibliography_notice_note": "Optional venue address/publisher/page fields were left absent instead of invented; all cited entries resolve.",
+  "compiler": "Tectonic 0.17.0, XeTeX engine",
+  "standalone_archive_compiles": true,
+  "standalone_render_matches_page_by_page": true,
+  "script_checks": "ruff check and ruff format --check passed for make_assets.py and render_pdf.py",
+  "scientific_paths_unchanged_in_git": true,
+  "scientific_source_hash": "d8ea6a42b9a19d5cf1a067c226775260936c642d0a8bec5ee0e1f4a3c585c653",
+  "asset_inputs_verified": 168,
+  "publication_files_sha256": {
+    "main.tex": "a7cb666fdc9e3c070721238b3a62e357c83e39b6d7d5714ac7488b0d326dbf75",
+    "metadata.tex": "e0f84a27326f7942a8f95e21cf834fa443c8801c2fd3f8e34b2a82a729741ac5",
+    "references.bib": "d64bb5ef17afb26f9d9b8cad0b0d2000c18d63c16b71d4494e0faded30d735d9",
+    "README.md": "57188d39b7eb30aa9a6219eea19c9cfcff645c00d99783b8d13d094c005c737e",
+    "FINALIZE.md": "796de688494fa557f1f05af591804ad9c7964fd7edb5ac676c6faffa449c5b76",
+    "EVIDENCE.md": "14f41a82a3af517fbff20aa2cf415a76bf830dd49d75abd0e9c5c10f28340221",
+    "build.ps1": "a87f83ac27bf2d1dd4b65228b244bdf037e3411d4291021fee7be4f7144d5fc4",
+    "make_assets.py": "851d5b07059dcb741992c42db40654121d369b0cae974450edba2990d47441d7",
+    "render_pdf.py": "26c057f86201bcf1af5331f5e9b317e205f7d84191352a504ec70fb889c9d7fc",
+    "asset_manifest.json": "8b41d4498b88fdc4a081d1e954b3eec5cbd140c677b642b9d41395ad1b3a9a7a",
+    "neuralbandit_submission_draft.pdf": "870f06b3bfc8ffce23dd90711dc4bd3ef47d01962fbad5ae0dca43de1f725c44",
+    "sections/abstract.tex": "7d651edfe87108d2ea3d793d9e0b32c6b68d931e8d9d72678cc2cbe00a6af34e",
+    "sections/background.tex": "c8a2910770406ade77b070007de8f69bc41a3023b900659efce800cf0dbc98a7",
+    "sections/design.tex": "469bdf4a63778e73f065a2a640aedf59a423dba34561cf388a431bc39bfa8ed9",
+    "sections/diagnostics.tex": "ab33f3f24ff3382e384cbd5b7de061f3284baa50525e9f2c3548519053a442cc",
+    "sections/discussion.tex": "c6da2840a73926a20fa2e3e6ac83baec77760faae2843c228ada61dea195a3ec",
+    "sections/introduction.tex": "57fc89464b1e5698d8209ee08569ab95f95021229d853957bfe5313f529ef9e0",
+    "sections/method.tex": "7b43faeaf49fec7ba21d148a825b7e403c6bf19bbac6a22179ef0d622f4810fa",
+    "sections/results.tex": "e9767de871ec8d62890b56722dd04172087408e262d9935e1f775462addad9f5",
+    "generated/confirmation_rows.tex": "7cf82d9c28bd9fe52f72beeecfe57da429d22dab2b2ca0679dd5f0e4d8031af5",
+    "generated/curve_data.csv": "3a13ae30b0d40a8cfe8bc0e9539b3e445e4d4a4f35237f2d56077e1d4ea95220",
+    "generated/development_rows.tex": "63cab4789f682debadbb31e7ff3b2896112c662688801d49aafeb4ad6a975cc5",
+    "generated/diagnostic_rows.tex": "ad94fb419945fea2a2f24e617627cc0b5b64afcb899861bd8cc87523470c51fd",
+    "generated/earlier_rows.tex": "d2d3bf85dc246cf0971ec1f77b9708dabbff91fab3541ee8cfebae632bb5a050",
+    "generated/paired_rows.tex": "6d98d5540382a9ef654e6d8466ddc2552f187040ca14d6d30c81ae08a3fbef02",
+    "generated/replay_rows.tex": "488fae7788f9665515dc26927be33cc49a279d525a71a1c6e6b4a34f396062cc",
+    "figures/confirmation_curves.pdf": "f52845ee211008e8e15709acbd4d9f7ddd029ec0701c4c0451ae9c327716b85a",
+    "figures/confirmation_curves.png": "326a0b9f039ac71dba7563a878e48d2bddc166ae6507956db5173ad888cd7864"
+  }
+}

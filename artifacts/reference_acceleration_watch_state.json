@@ -1,0 +1,59 @@
+{
+  "kind": "operational_reference_completion_supervision",
+  "started_at_utc": "2026-12-03T10:45:11.819777+00:00",
+  "supervisor_pid": 16408,
+  "supervisor_script_sha256": "ccd7aa2e6fa31b2130e8b45fe131f34dd61dcd81704b33fb028470a85efe9e8b",
+  "coordinator_pid": 21460,
+  "coordinator_created": 1796294693.5417576,
+  "coordinator_command": [
+    "C:\\Users\\abhim\\.jarvis\\python\\cpython-3.12.14-windows-x86_64-none\\python.exe",
+    "C:\\Users\\abhim\\Documents\\neuralbandit-project\\scripts\\reference_acceleration_run.py",
+    "resume",
+    "--jobs",
+    "6"
+  ],
+  "source_hash": "d8ea6a42b9a19d5cf1a067c226775260936c642d0a8bec5ee0e1f4a3c585c653",
+  "final_phases": [
+    {
+      "script": "scripts/check_reference_v4.py",
+      "script_sha256": "99dded547e3d2584d8c4157ff3782ed6a2016786aacc4043e40df0353e53f31c",
+      "started_at_utc": "2026-12-03T12:31:59.722880+00:00",
+      "stdout": "artifacts\\reference_acceleration_final_check_reference_v4.stdout.log",
+      "stderr": "artifacts\\reference_acceleration_final_check_reference_v4.stderr.log",
+      "status": "passed",
+      "returncode": 0,
+      "finished_at_utc": "2026-12-03T12:32:10.508561+00:00"
+    },
+    {
+      "script": "scripts/reference_v4_publication.py",
+      "script_sha256": "101b8463d918978deebde8557ff9c2d8cc6c670ced48df768c36570aac47cc5b",
+      "started_at_utc": "2026-12-03T12:32:10.510564+00:00",
+      "stdout": "artifacts\\reference_acceleration_final_reference_v4_publication.stdout.log",
+      "stderr": "artifacts\\reference_acceleration_final_reference_v4_publication.stderr.log",
+      "status": "passed",
+      "returncode": 0,
+      "finished_at_utc": "2026-12-03T12:32:15.152569+00:00"
+    },
+    {
+      "script": "scripts/reference_v4_class_balance.py",
+      "script_sha256": "8afef1b7ec7afbe4cd4aa863ec3c7b13bea0ead063a3f4b304c14a4efb1b65c2",
+      "started_at_utc": "2026-12-03T12:32:15.155570+00:00",
+      "stdout": "artifacts\\reference_acceleration_final_reference_v4_class_balance.stdout.log",
+      "stderr": "artifacts\\reference_acceleration_final_reference_v4_class_balance.stderr.log",
+      "status": "passed",
+      "returncode": 0,
+      "finished_at_utc": "2026-12-03T12:32:25.144864+00:00"
+    }
+  ],
+  "status": "complete_all_final_gates_passed",
+  "updated_at_utc": "2026-12-03T12:32:15.155570+00:00",
+  "progress": {
+    "completed_runs": 100,
+    "recorded_rounds": 250000000,
+    "failed_runs": []
+  },
+  "coordinator_alive": false,
+  "workers": [],
+  "available_physical_bytes": 2618785792,
+  "completed_at_utc": "2026-12-03T12:32:25.146863+00:00"
+}

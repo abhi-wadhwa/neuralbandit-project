@@ -1,0 +1,150 @@
+{
+  "kind": "pre_import_numerical_thread_environment_equivalence",
+  "status": "passed",
+  "at_utc": "2026-12-03T08:41:46.445015+00:00",
+  "source_hash": "d8ea6a42b9a19d5cf1a067c226775260936c642d0a8bec5ee0e1f4a3c585c653",
+  "original_execution_amendment_sha256": "9c7fba7d727ee87b5964c48431d3975d84baa772ec30ef4dfc1e5ef33a67caea",
+  "frozen_plan_sha256": "e91d9225e5514492cd89cc7ccd5ab361170bbfdf2574064ea13fedc5ef57a746",
+  "validation_script_sha256": "2d4423ed11ad1b95f56ee9db614b1cd7953f28ab02952b059fc17102ada3b920",
+  "proposed_pre_import_environment": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1"
+  },
+  "excluded_timing_fields": [
+    "elapsed_seconds",
+    "peak_rss_bytes",
+    "rounds_per_second"
+  ],
+  "records": [
+    {
+      "config_hash": "b765818b2a3198635cba0e4829d703c01b0832901925fd959d2aa49d9e678542",
+      "environment": "covtype_stationary",
+      "method": "nb3",
+      "run_id": "653229252c865641f567",
+      "seed": 202,
+      "start_round": 1900000,
+      "continue_rounds": 2000,
+      "source_checkpoint_sha256": "b019e1b1b21ecb797df32b9ec0ddfc370bc5429ab1b78387cf32956b8fa11bad",
+      "all_scientific_checkpoint_fields_bitwise_equal": true
+    },
+    {
+      "config_hash": "6b38975a9887bf008fc08464341472aba85f6cec021a5d97cddae03ce4d70fe4",
+      "environment": "covtype_stationary",
+      "method": "nb3",
+      "run_id": "0b6b158bf65ff6ddb0cb",
+      "seed": 203,
+      "start_round": 1800000,
+      "continue_rounds": 2000,
+      "source_checkpoint_sha256": "e21c94f21434158c2b81340b7c14e35e10e2313e56523b6f8c83342dbd32b447",
+      "all_scientific_checkpoint_fields_bitwise_equal": true
+    },
+    {
+      "config_hash": "cda87125812e845b6b0da9d54e7747389d708cbb57081d9efc2efc5b6f2ca0e8",
+      "environment": "covtype_stationary",
+      "method": "nb2_original",
+      "run_id": "19d76b3c57aa0c855026",
+      "seed": 200,
+      "start_round": 0,
+      "continue_rounds": 1000,
+      "all_scientific_checkpoint_fields_bitwise_equal": true
+    },
+    {
+      "config_hash": "1645939ad5b1a40d9898391888a0d79fe36d6eb98c6bf2ed2cb0a5487a8eac02",
+      "environment": "covtype_stationary",
+      "method": "linucb",
+      "run_id": "5542b90b25dedf8b645e",
+      "seed": 200,
+      "start_round": 0,
+      "continue_rounds": 1000,
+      "all_scientific_checkpoint_fields_bitwise_equal": true
+    },
+    {
+      "config_hash": "64a76ce43c4acad7a65c17b46f6a0a7b8c1f081aab5291c15528f529bd8ddeba",
+      "environment": "covtype_stationary",
+      "method": "linear_cts",
+      "run_id": "e6397c60eb298bf0830c",
+      "seed": 200,
+      "start_round": 0,
+      "continue_rounds": 1000,
+      "all_scientific_checkpoint_fields_bitwise_equal": true
+    },
+    {
+      "config_hash": "1a781ef19a41a4de12610982bd3c8cfb913fb518d0d5f4bf533d8ec630d64f6c",
+      "environment": "covtype_stationary",
+      "method": "banditron",
+      "run_id": "3757551d5433edfaef6a",
+      "seed": 200,
+      "start_round": 0,
+      "continue_rounds": 1000,
+      "all_scientific_checkpoint_fields_bitwise_equal": true
+    }
+  ],
+  "observed_startup": {
+    "inherited": {
+      "threads": 37,
+      "rss_bytes": 69091328,
+      "private_commit_bytes": 1057878016,
+      "threadpools_before_execution": [
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 16,
+          "prefix": "libscipy_openblas",
+          "filepath": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\.venv\\Lib\\site-packages\\numpy.libs\\libscipy_openblas64_-4e39871015dc1470c682dc512497ee22.dll",
+          "version": "0.3.34.237.2",
+          "threading_layer": "pthreads",
+          "architecture": "SkylakeX"
+        },
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 16,
+          "prefix": "libscipy_openblas",
+          "filepath": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\.venv\\Lib\\site-packages\\scipy.libs\\libscipy_openblas-197ee2fc9b4d071f7e048078cac74115.dll",
+          "version": "0.3.31.dev",
+          "threading_layer": "pthreads",
+          "architecture": "SkylakeX"
+        }
+      ],
+      "environment": {
+        "OPENBLAS_NUM_THREADS": null,
+        "OMP_NUM_THREADS": null,
+        "MKL_NUM_THREADS": null
+      }
+    },
+    "single_thread": {
+      "threads": 7,
+      "rss_bytes": 66682880,
+      "private_commit_bytes": 46604288,
+      "threadpools_before_execution": [
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 1,
+          "prefix": "libscipy_openblas",
+          "filepath": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\.venv\\Lib\\site-packages\\numpy.libs\\libscipy_openblas64_-4e39871015dc1470c682dc512497ee22.dll",
+          "version": "0.3.34.237.2",
+          "threading_layer": "pthreads",
+          "architecture": "SkylakeX"
+        },
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 1,
+          "prefix": "libscipy_openblas",
+          "filepath": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\.venv\\Lib\\site-packages\\scipy.libs\\libscipy_openblas-197ee2fc9b4d071f7e048078cac74115.dll",
+          "version": "0.3.31.dev",
+          "threading_layer": "pthreads",
+          "architecture": "SkylakeX"
+        }
+      ],
+      "environment": {
+        "OPENBLAS_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1",
+        "MKL_NUM_THREADS": "1"
+      }
+    }
+  },
+  "scope": "Two actual copied NB3 checkpoints continued 2000 rounds, plus 1000 fresh rounds for each other frozen method. Exact comparison includes all checkpoint state and recorded scientific metrics; it does not compare all 250 million planned rounds."
+}

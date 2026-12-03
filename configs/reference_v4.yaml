@@ -1,0 +1,70 @@
+schema_version: 1
+experiment: reference_v4_full_source_benchmark
+track: reference
+seeds:
+- 200
+- 201
+- 202
+- 203
+- 204
+- 205
+- 206
+- 207
+- 208
+- 209
+horizon: 2500000
+device: cpu
+threads_per_worker: 1
+environment:
+  name: covtype
+  family: stationary
+  data_dir: data/covtype
+  drift_interval: 500000
+agent:
+  name: neuralbandit2
+  action_exploration: 0.005
+  committee:
+    hidden_sizes:
+    - 1
+    - 5
+    - 25
+    - 50
+    - 100
+    learning_rates:
+    - 0.01
+    - 0.1
+    - 1.0
+  selector:
+    kind: exp3
+    model_exploration: 0.1
+logging:
+  interval: 10000
+  checkpoint_interval: 100000
+  full_round_trace: false
+  diagnostics: true
+reference_horizon_verified: true
+environments:
+- label: covtype_stationary
+  family: stationary
+- label: covtype_abrupt
+  family: abrupt
+variants:
+- label: nb3
+  overrides:
+    agent:
+      name: neuralbandit3
+- label: nb2_original
+  overrides:
+    agent: {}
+- label: linucb
+  overrides:
+    agent:
+      name: linucb
+- label: linear_cts
+  overrides:
+    agent:
+      name: linear_cts
+- label: banditron
+  overrides:
+    agent:
+      name: banditron

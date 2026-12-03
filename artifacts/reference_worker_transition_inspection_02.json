@@ -1,0 +1,71 @@
+{
+  "amendment_sha256": "9c7fba7d727ee87b5964c48431d3975d84baa772ec30ef4dfc1e5ef33a67caea",
+  "at_utc": "2026-12-03T09:31:42.069189+00:00",
+  "kind": "operational_worker_count_transition_no_scientific_change",
+  "memory_gate": {
+    "minimum_available_physical_bytes": 430342144,
+    "minimum_commit_headroom_bytes": 5412126720,
+    "minimum_projected_commit_reserve_bytes": 2147483648,
+    "operating_rule_amendment": "Two or three BelowNormal workers, validated single-thread startup, at least4GiB sustained/fresh direct commit headroom and at least2GiB projected post-start commit reserve. Physical availability is a performance metric; transient paging is permitted. Stop only the verified reference pool if commit headroom falls below1GiB or execution errors occur. Scientific code, configuration, RNG, horizon and cohort are unchanged.",
+    "passed": true,
+    "projected_post_start_commit_headroom_bytes": 3965313024,
+    "proposed_workers": 3,
+    "releasable_private_commit_bytes": 193159168,
+    "startup_commit_allowance_bytes": 1639972864,
+    "stop_commit_headroom_floor_bytes": 1073741824
+  },
+  "observation_sha256": "da29ac6389e764054bdee55a2edb77bc03fbebd47e7f2bfbf8b8acb0441f2065",
+  "old_process_record": {
+    "amendment": "artifacts\\reference_v4_execution_amendment.json",
+    "pid": 34584,
+    "started_at_utc": "2026-12-03T09:25:23.107144+00:00",
+    "status": "running",
+    "workers": 1
+  },
+  "operational_memory_model": "direct_commit_budget_v1",
+  "plan_sha256": "e91d9225e5514492cd89cc7ccd5ab361170bbfdf2574064ea13fedc5ef57a746",
+  "resource_observer_script": "scripts/reference_acceleration_recovery_observe.py",
+  "resource_observer_script_sha256": "5d20cd5a95c311bdba404da02da83b46ebc5a05c36a838705fb622e962e1c920",
+  "source_hash": "d8ea6a42b9a19d5cf1a067c226775260936c642d0a8bec5ee0e1f4a3c585c653",
+  "status": "inspection_only",
+  "validated_startup_environment": {
+    "environment": {
+      "MKL_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1"
+    },
+    "validation_receipt": "artifacts\\reference_acceleration_thread_startup_validation.json",
+    "validation_script_sha256": "2d4423ed11ad1b95f56ee9db614b1cd7953f28ab02952b059fc17102ada3b920",
+    "validation_sha256": "5db18442f04fe92018e246ecb10225ec08cd909ac5131c8dce501e5fe5559533"
+  },
+  "verified_stop_order": [
+    {
+      "command": [
+        "C:\\Users\\abhim\\.jarvis\\python\\cpython-3.12.14-windows-x86_64-none\\python.exe",
+        "C:\\Users\\abhim\\Documents\\neuralbandit-project\\scripts\\reference_acceleration_run.py",
+        "resume",
+        "--jobs",
+        "1"
+      ],
+      "created": 1796289921.8507688,
+      "parent_pid": 29376,
+      "peak_working_set_bytes": 486150144,
+      "pid": 34584,
+      "rss_bytes": 116109312
+    },
+    {
+      "command": [
+        "C:\\Users\\abhim\\Documents\\neuralbandit-project\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\abhim\\Documents\\neuralbandit-project\\scripts\\reference_acceleration_run.py",
+        "resume",
+        "--jobs",
+        "1"
+      ],
+      "created": 1796289921.8189812,
+      "parent_pid": 44976,
+      "peak_working_set_bytes": 4288512,
+      "pid": 29376,
+      "rss_bytes": 851968
+    }
+  ]
+}

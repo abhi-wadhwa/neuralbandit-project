@@ -1,0 +1,11 @@
+{
+  "method_means.csv": "4878b9351648419452fd43c9e7057fa1ad5d02f2282a5873857e24bdae739e17",
+  "paired_comparisons.csv": "0d800e387c3090bafe3d19404d7ca76c20ca5b2f1c5cf527b0f4b5fee2ccb635",
+  "per_seed.csv": "a19ee2abd3d7d109b1b0906a087ba67ec6439261fc7062fd53451d9f63033aed",
+  "review.json": "67aa744c31b6bf8ae8b9ac03f07eb88430684d650bc2d7cf7d7d2cbc1a5fe856",
+  "review.md": "09e01d332c53a313459c05a5ae3374b09b4f7b80909e9e8c6af4cb39506c4292",
+  "synthetic_irregular_default.png": "9be69f9d5f9d25de7985583f81b0213288d3417c5c9b9c18add150a6a21b8731",
+  "synthetic_irregular_high.png": "dc8eee8a6cea5ed4d310b245ba2efa6feb1d6a8ae4f8f0761829381415f0dc83",
+  "synthetic_stationary_default.png": "b0c55cc9def115fd7f410ff0d7d5bac179d53c7ae44f3ac420ac7eee7e39a319",
+  "synthetic_stationary_high.png": "88f2b135f586a7c80993b31ebad432489447ea67f02fdf3046629c4ea6d7805b"
+}

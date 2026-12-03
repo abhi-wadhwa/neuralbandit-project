@@ -1,0 +1,76 @@
+﻿\section{Discussion and Limitations}
+Reward weighting changes both the fitted surrogate and the distribution
+of stochastic updates. The normalized control shows that eliminating
+measured extreme saturation or reducing average step size alone does
+not explain the weighting-cohort gain. Fixed-log probes show that
+fitting limitations can persist without a selector. These observations
+narrow explanations; they do not isolate the causal contribution of
+rare large steps, changed regression projections, or altered data
+collection in the online comparisons.
+The broader study also shows a limit to removing weights:
+marginal IPS is better on changing CoverType labels, despite
+\unw{} improving on matched conditional NB2 there.
+The useful intervention therefore depends on the environment
+and comparator, not merely the presence of inverse weights.
+
+The compact committee offers a large, exact parameter reduction and
+lower measured elapsed time, but its superiority over full15 did not
+satisfy the locked confirmation rule. A positive bootstrap interval
+for the mean and an inconclusive sign test are not contradictory:
+they address different properties of the paired effects.
+Further confirmation would require a new protocol, not additional
+seeds appended until the existing test passes.
+
+The comparisons evaluate specified configurations, not each
+algorithm's best achievable performance after comprehensive tuning.
+Historical and extension hyperparameters, preprocessing and horizons
+differ by design. Source ambiguities and unavailable classifier
+predictions limit historical equivalence. Twenty CoverType seeds
+randomize one dataset; they do not provide twenty independent
+real-world datasets. Synthetic stronger nonlinearity does not
+guarantee neural superiority, and recommendation motivation does
+not establish external validity for production traffic.
+Modern neural confidence/posterior baselines remain unimplemented.
+The changing-stream comparison also lacks a tuned forgetting
+linear baseline; ordinary LinUCB retains its full history.
+No regret theorem, calibrated uncertainty guarantee, or general
+claim against importance weighting follows.
+
+A per-context best-member oracle also differs from the best global
+selector, and a jointly trained bank differs from counterfactual
+independently deployed policies. Future work should control
+functional step scales across widths and fitting budgets on identical
+feedback, then evaluate modern neural and linear--neural baselines.
+An online replay extension would need explicit aging controls under
+drift and its own independent confirmation.
+
+\balance
+\section{Reproducibility and Conclusion}
+The repository retains locked Python 3.12 dependencies, source and
+configuration hashes, complete planned run identities, checkpoints,
+potential-outcome manifests and separate inferential families.
+All 195 automated tests pass, including mathematical and
+information-boundary checks. Independent checkers recompute numerical
+contrasts from raw evidence before publication extraction.
+The scientific source fingerprint begins
+\texttt{d8ea6a42b9a19d5c}; the reference execution amendment
+separately identifies an optional NB3 optimization validated for
+exact scientific-state agreement on recorded continuation tests.
+Those tests do not establish bitwise equivalence on every platform.
+
+A relocated four-run smoke and archived 160-run weighting-cohort
+reanalysis were executed with access to the original project blocked
+by Python audit guards. Scientific tables agreed numerically and
+six LaTeX tables plus curve data matched byte-for-byte.
+Separate archived reanalysis of all 240 committee-size runs
+reproduced eighteen analysis files byte-for-byte.
+This is an executed archived reanalysis, not a fresh rerun of the
+entire scientific matrix on a second machine. Fresh-run commands,
+raw-evidence manifests, and editable paper/presentation sources
+accompany the release.
+
+Reward fitting and committee size deserve explicit controls before
+adding selector complexity. The studies provide bounded improvements,
+an efficiency tradeoff requiring further confirmation, and transparent
+baseline gaps. Keeping adverse results and reproduction limitations
+visible makes the resulting evidence useful for the next iteration.

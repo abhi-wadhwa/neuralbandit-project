@@ -1,0 +1,87 @@
+﻿\section{Reward Learning and Committee Reduction}
+\subsection{Policy and controlled update}
+Member \(m\) has one hidden-layer sigmoid network per action,
+with score \(s_{m,a}(x)\). For \(M\) members, set
+\begin{align}
+ q_t(m)&=(1-\gamma)\frac{\exp(v_{t,m})}{\sum_j\exp(v_{t,j})}
+                    +\frac{\gamma}{M},\\
+ \pi_{t,m}(a\mid x)&=(1-\epsilon)
+       \ind\{a=\argmax_b s_{m,b}(x)\}+\frac{\epsilon}{K},\\
+ p_t(a\mid x)&=\sum_m q_t(m)\pi_{t,m}(a\mid x).
+ \label{eq:mixture}
+\end{align}
+Sample \(M_t\sim q_t\), then \(A_t\sim\pi_{t,M_t}\).
+After observing \(R_t(A_t)\), every member updates only its
+played-action parameters:
+\begin{equation}
+ \theta_{m,A_t}\leftarrow\theta_{m,A_t}
+ -\eta_m w_t\nabla_{\theta_{m,A_t}}
+ \tfrac12(s_{m,A_t}(x_t)-R_t)^2.
+ \label{eq:update}
+\end{equation}
+Conditional NB2 uses \(w_t=1/\pi_{t,M_t}(A_t\mid x_t)\).
+Marginal IPS (\mips{}) uses \(1/p_t(A_t\mid x_t)\);
+normalized IPS (\nips{}) uses \(1/[Kp_t(A_t\mid x_t)]\);
+\unw{} uses \(1\). The selector stays fixed:
+\begin{equation}
+ v_{t+1,m}=v_{t,m}
+ +\frac{\gamma}{M}\frac{\ind\{m=M_t\}R_t}{q_t(M_t)}.
+ \label{eq:selector}
+\end{equation}
+Recentered log weights provide numerical stability. There is no
+online replay, forgetting, clipping, momentum, or optimizer change.
+Only selected-action feedback enters either update.
+
+\subsection{What the weights estimate}
+Fix the pre-action history, context, and parameters; let \(g_a\)
+denote the expected gradient if action \(a\) is observed.
+Behavior probabilities are held fixed in differentiation.
+Full support gives
+\begin{align}
+ \E[g_A/p_t(A)]&=\sum_a g_a, \label{eq:sum}\\
+ \E[g_A/(Kp_t(A))]&=K^{-1}\sum_a g_a,\\
+ \E[g_A]&=\sum_a p_t(a)g_a. \label{eq:behavior}
+\end{align}
+Normalization preserves minimizers of the summed supervised risk
+but divides stochastic steps by \(K\); it is equivalent to dividing
+learning rates by \(K\). Under uniform logging, normalized and
+unweighted updates coincide pathwise for identical initialization.
+For a fixed gradient contribution \(G_A\), conditioning the
+conditional-IPS estimator on \(A,R_t\) yields
+\begin{equation}
+ \E\!\left[\frac{G_A}{\pi_{t,M_t}(A)}
+       \,\middle|\,A,R_t\right]=\frac{G_A}{p_t(A)}.
+\end{equation}
+This local variance-reduction relation does not order the regret of
+adaptive learners with diverging parameters and observations.
+
+Unweighted fitting changes the supervised target under
+misspecification. For example, a constant predictor for an action
+whose means are .1 and .9 at equally likely contexts has
+uniform-context optimum .5. If observation probabilities are .9
+and .1 respectively, the unweighted optimum is .18.
+Positive weighting can preserve pointwise optima under realizability,
+but parameters shared across contexts can induce different projections.
+Equation~\eqref{eq:behavior} is also not a full derivative through
+the behavior policy. Neither risk correction nor lower supervised
+error alone guarantees better finite-budget action ranking.
+
+\subsection{Ablations and smaller committees}
+The weighting study crosses normalized/unweighted updates,
+half-squared error/scaled binary cross-entropy, and hidden biases
+absent/present. BCE is scaled by \(1/4\), matching the MSE logit
+gradient only at score .5. Zero-initialized hidden biases preserve
+initial predictions without consuming additional random draws;
+output biases remain absent.
+
+An independent efficiency study compares the fifteen-member
+\unw{} bank with three candidates: widths \(\{5,25,100\}\) at
+rate .01; width 25 at rates \(\{.001,.01,.1\}\); and width 25 at
+rate .01 alone. The selected three-rate bank changes only this
+bank specification and the resulting \(M\) in the same policy.
+For \(K=7,d=20\), it has \(3K(d+1)25=11{,}025\) weights versus
+\(3K(d+1)(1+5+25+50+100)=79{,}821\).
+Changing \(M\) affects selector probabilities and its reward-update
+coefficient as well as initialization and sampled-model decisions.
+This is a total algorithm comparison rather than removal of fixed
+members from an otherwise identical trajectory.

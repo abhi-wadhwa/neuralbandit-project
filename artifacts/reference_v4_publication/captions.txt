@@ -1,0 +1,5 @@
+FIGURE
+Full reference reproduction attempt: ten seeds per learned method and condition, 2.5 million rounds. Solid lines show mean cumulative perfect-label mistakes; bands show plus/minus one sample standard deviation across seeds, not confidence intervals. The dashed uniform-action curve is the analytic expectation (6/7)t, with no measured variance band. These mistakes are not the original offline-classifier regret; the original classifier predictions are unavailable. The horizon is inferred from the source figure. Completion does not imply agreement with the source ranking.
+
+TABLE
+Accuracy over the final 100,000 predictions, in percent. Reproduced entries are mean plus/minus sample standard deviation over ten seeds. Source stationary values are rounded percentages from the original paper; the difference column is reproduced minus source, in percentage points. No numerical source drift accuracy is supplied.

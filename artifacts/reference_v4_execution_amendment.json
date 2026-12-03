@@ -1,0 +1,93 @@
+{
+  "backend": "nb3_equivalent_batched_numpy_v1",
+  "bound_files": {
+    "artifacts/reference_acceleration_checkpoint_validation.json": "fb691e24290a90d482d14336dfa168c95874f3455681aa95b1f86772afb7da44",
+    "artifacts/reference_acceleration_tests.json": "0e47ff78ad87c8f4d0f332f7c2b689b5b889e060fed3dccb045b0b9d2d748101",
+    "artifacts/reference_v4_plan.json": "e91d9225e5514492cd89cc7ccd5ab361170bbfdf2574064ea13fedc5ef57a746",
+    "scripts/reference_acceleration_checkpoint.py": "a3f633c8b05b2c8ea9a4122fdf7c6b25997bd892e7363df773c49a597e21460e",
+    "scripts/reference_acceleration_probe.py": "692de98f7b0ac8d56bbbc097e2f2031d12828d02bd24b484c01bc51eac679abc",
+    "scripts/reference_acceleration_run.py": "e37652d6c26512b1e42641130cca7b53b400b329deda5a786171a2be097cf3ec",
+    "scripts/reference_acceleration_tests.py": "f7c798a0cccd8e7e6586d5397431b033d763a17ea75573d815885e0f5d4449b2"
+  },
+  "checkpoint_transition": [
+    {
+      "backup_round": 800000,
+      "backup_sha256": "021c3243539a63cf29980df7a79ae328fc4dfbc27798ca1f88e76602dc6ace66",
+      "resume_checkpoint_sha256": "021c3243539a63cf29980df7a79ae328fc4dfbc27798ca1f88e76602dc6ace66",
+      "resume_round": 800000,
+      "run_id": "d0a0b9c5aecfa08b818f"
+    },
+    {
+      "backup_round": 900000,
+      "backup_sha256": "2dd319888532cd9b507f9d3d772f272f11fcfcf27913a12f8de7ac3e498dd4ec",
+      "resume_checkpoint_sha256": "2dd319888532cd9b507f9d3d772f272f11fcfcf27913a12f8de7ac3e498dd4ec",
+      "resume_round": 900000,
+      "run_id": "1b5230c892e177ad4df6"
+    }
+  ],
+  "declared_at_utc": "2026-12-03T08:03:47.854739+00:00",
+  "kind": "execution_only_amendment_no_scientific_intervention_or_retuning",
+  "original_plan_unchanged": true,
+  "scientific_source_hash": "d8ea6a42b9a19d5cf1a067c226775260936c642d0a8bec5ee0e1f4a3c585c653",
+  "scope": "NB3 selected-action/member prediction and batched selector arithmetic; all original network updates and other methods unchanged",
+  "timing_caveat": "Runs may include both original and accelerated segments; elapsed time is descriptive and not a matched backend benchmark",
+  "verified_stopped_process_tree": [
+    {
+      "command": [
+        "C:\\Users\\abhim\\Documents\\neuralbandit-project\\.venv\\Scripts\\python.exe",
+        "-u",
+        "scripts/reference_v4_study.py",
+        "run",
+        "--jobs",
+        "2"
+      ],
+      "created": 1796284268.709135,
+      "parent_pid": 37744,
+      "pid": 35784
+    },
+    {
+      "command": [
+        "\\??\\C:\\Windows\\system32\\conhost.exe",
+        "0x4"
+      ],
+      "created": 1796284268.7200549,
+      "parent_pid": 35784,
+      "pid": 34016
+    },
+    {
+      "command": [
+        "C:\\Users\\abhim\\.jarvis\\python\\cpython-3.12.14-windows-x86_64-none\\python.exe",
+        "-u",
+        "scripts/reference_v4_study.py",
+        "run",
+        "--jobs",
+        "2"
+      ],
+      "created": 1796284268.767063,
+      "parent_pid": 35784,
+      "pid": 17656
+    },
+    {
+      "command": [
+        "C:\\Users\\abhim\\.jarvis\\python\\cpython-3.12.14-windows-x86_64-none\\python.exe",
+        "-c",
+        "from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=17656, pipe_handle=948)",
+        "--multiprocessing-fork"
+      ],
+      "created": 1796284269.8276963,
+      "parent_pid": 17656,
+      "pid": 30456
+    },
+    {
+      "command": [
+        "C:\\Users\\abhim\\.jarvis\\python\\cpython-3.12.14-windows-x86_64-none\\python.exe",
+        "-c",
+        "from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=17656, pipe_handle=984)",
+        "--multiprocessing-fork"
+      ],
+      "created": 1796284269.8372276,
+      "parent_pid": 17656,
+      "pid": 22424
+    }
+  ]
+}

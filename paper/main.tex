@@ -1,0 +1,50 @@
+% Review draft. Remove "anonymous" after completing metadata.tex.
+\documentclass[sigconf,anonymous,review,nonacm]{acmart}
+\setcopyright{none}
+\settopmatter{printacmref=false,printfolios=true}
+\acmConference[Course project review draft]{Course project review draft}{}{}
+\acmYear{2026}
+\acmDOI{}
+\acmISBN{}
+\usepackage{algorithm}
+\usepackage{algpseudocode}
+\usepackage{mathtools}
+\usepackage{microtype}
+\emergencystretch=2em
+\input{metadata}
+\input{generated/extension_v4_primary}
+\newcommand{\mips}{\textsc{M-IPS}}
+\newcommand{\nips}{\textsc{N-IPS}}
+\newcommand{\unw}{\textsc{UNW}}
+\newcommand{\nb}{\textsc{NB2}}
+\newcommand{\E}{\mathbb{E}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\ind}{\mathbf{1}}
+\DeclareMathOperator*{\argmax}{arg\,max}
+\newtheorem{proposition}{Proposition}
+\makeatletter
+\newcommand{\tablerows}[1]{\@@input #1 }
+\makeatother
+\begin{document}
+\title{Revisiting Reward Learning in Neural Bandit Committees}
+\input{sections/abstract}
+\begin{CCSXML}
+<ccs2012>
+<concept><concept_id>10010147.10010257</concept_id>
+<concept_desc>Computing methodologies~Machine learning</concept_desc>
+<concept_significance>500</concept_significance></concept>
+</ccs2012>
+\end{CCSXML}
+\ccsdesc[500]{Computing methodologies~Machine learning}
+\keywords{contextual bandits, neural committees, selected feedback, importance weighting, reproducibility}
+\maketitle
+\input{sections/introduction}
+\input{sections/background}
+\input{sections/method}
+\input{sections/design}
+\input{sections/results}
+\input{sections/diagnostics}
+\input{sections/discussion}
+\bibliographystyle{ACM-Reference-Format}
+\bibliography{references}
+\end{document}

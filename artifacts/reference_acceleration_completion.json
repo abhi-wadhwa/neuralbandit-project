@@ -1,0 +1,7 @@
+{
+  "amendment_sha256": "9c7fba7d727ee87b5964c48431d3975d84baa772ec30ef4dfc1e5ef33a67caea",
+  "completed_at_utc": "2026-12-03T12:31:32.712841+00:00",
+  "rounds": 250000000,
+  "runs": 100,
+  "status": "completed_and_analyzed"
+}

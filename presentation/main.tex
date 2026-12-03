@@ -1,0 +1,175 @@
+\documentclass[aspectratio=169,11pt]{beamer}
+\usepackage{booktabs,amsmath,graphicx}
+\definecolor{ink}{HTML}{142D42}
+\definecolor{teal}{HTML}{007F7A}
+\setbeamercolor{normal text}{fg=ink,bg=white}
+\setbeamercolor{structure}{fg=teal}
+\setbeamercolor{frametitle}{fg=ink}
+\setbeamerfont{frametitle}{size=\Large,series=\bfseries}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{footline}[frame number]
+\setbeamertemplate{itemize item}{\color{teal}\small\textbullet}
+\setbeamersize{text margin left=9mm,text margin right=9mm}
+\newcommand{\E}{\mathbb E}
+\newcommand{\unw}{\textsc{UNW}}
+\newcommand{\mips}{\textsc{M-IPS}}
+\newcommand{\nips}{\textsc{N-IPS}}
+\title{Revisiting Reward Learning\\in Neural Bandit Committees}
+\subtitle{Reproduction, controlled interventions, and the limits of reward fitting}
+\author{}
+\date{Deep Learning Research Project}
+\begin{document}
+\begin{frame}
+ \vspace{4mm}\titlepage
+\end{frame}
+
+\begin{frame}{Learning from the feedback a policy selects}
+\begin{columns}[T]
+\column{.48\textwidth}
+\large A recommendation policy observes outcomes only for the items it exposes.
+\vspace{5mm}
+\begin{enumerate}
+\item Observe context \(x_t\).
+\item Choose one of \(K\) actions.
+\item Observe only that action's reward.
+\end{enumerate}
+\column{.48\textwidth}
+\large Two coupled questions
+\vspace{4mm}
+\begin{itemize}
+\item Can the model learn useful reward predictions?
+\item Does the policy collect the feedback it needs?
+\end{itemize}
+\vspace{5mm}
+\small Motivation: personalized news and advertising. Current evidence uses controlled synthetic tasks and CoverType classification streams.
+\end{columns}
+\end{frame}
+
+\begin{frame}{The original committee combines prediction and selection}
+\begin{itemize}
+\item One sigmoid reward network per action and configuration.
+\item Fifteen configurations: five widths crossed with three learning rates.
+\item EXP3 samples a configuration; epsilon-greedy chooses an action.
+\item The observed reward trains that action's network in every member.
+\end{itemize}
+\vspace{3mm}
+\[
+q_t(m)\longrightarrow M_t\longrightarrow A_t\longrightarrow R_t(A_t)
+\]
+\vspace{3mm}
+\small Source: Allesiardo, F\'eraud and Bouneffouf, ICONIP 2014. Loss scaling, biases, ties and NB3 attribution require explicit implementation interpretations.
+\end{frame}
+
+\begin{frame}{The gap: changing the selector may leave poor reward fitting}
+\large Our question: which reward-learning changes improve the committee under a fixed selection rule?
+\vspace{6mm}
+\begin{itemize}
+\item Inverse weights can change both the fitting target and update distribution.
+\item Nominal step size is not comparable across network widths.
+\item A committee is not automatically a calibrated uncertainty estimator.
+\end{itemize}
+\vspace{4mm}
+\small We retain a strong linear baseline and use matched controls to test narrower explanations.
+\end{frame}
+
+\begin{frame}{A small intervention with a real target tradeoff}
+\centering
+\begin{tabular}{lll}
+\toprule
+Reward weight & Update multiplier & Expected surrogate gradient\\
+\midrule
+Marginal IPS & \(1/p_t(A_t)\) & \(\sum_a g_a\)\\[2mm]
+Normalized IPS & \(1/[Kp_t(A_t)]\) & \(K^{-1}\sum_a g_a\)\\[2mm]
+Unweighted & \(1\) & \(\sum_a p_t(a)g_a\)\\
+\bottomrule
+\end{tabular}
+\vspace{6mm}
+\begin{itemize}
+\item Normalization tests one global step-size rescaling.
+\item Unweighted regression changes the target under misspecification.
+\item No new regret theorem follows from removing the weights.
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Separate selection, confirmation, and diagnosis}
+\begin{tabular}{p{.24\textwidth}p{.66\textwidth}}
+\toprule
+Study & Purpose\\
+\midrule
+Development & Eight loss/weight/bias cells plus two controls; 200 runs.\\[2mm]
+Confirmation & Twenty fresh paired seeds, four methods, two tasks; 160 runs.\\[2mm]
+Fixed-feedback probes & Same selected observations; examine fitting and update behavior.\\[2mm]
+Reference reproduction & Original CoverType protocol and historical comparators.\\[2mm]
+New direct evaluation & Original NB2 and extension on shared tasks and fresh seeds.\\
+\bottomrule
+\end{tabular}
+\vspace{4mm}
+\small Whole seeds are replicates. Primary and adjusted secondary tests are declared separately. Different studies are not pooled.
+\end{frame}
+
+\begin{frame}{Initial confirmation: better neural fitting, remaining linear gap}
+\centering
+\includegraphics[width=.94\textwidth]{figures/confirmation_curves.pdf}
+\small Twenty seeds, 20,000 rounds; shading is one seed SD. UNW reduces regret versus M-IPS by 17.04\% under irregular drift and 27.58\% under stationarity. LinUCB wins every paired seed.
+\end{frame}
+
+\begin{frame}{The controls narrow the explanation}
+\begin{tabular}{p{.27\textwidth}p{.29\textwidth}p{.34\textwidth}}
+\toprule
+Comparison & Observation & Remaining limit\\
+\midrule
+Normalized IPS & Removes measured extreme output saturation & Does not reproduce UNW's regret gain\\[2mm]
+Fixed selected logs & Neural fitting gap persists & Selector behavior is not the sole cause in this probe\\[2mm]
+Ten passes, same labels & Fitting improves & Not evidence of an online replay gain under drift\\[2mm]
+Hidden-bias oracle & Larger gain in harder regime & Does not isolate parity from optimization\\
+\bottomrule
+\end{tabular}
+\end{frame}
+
+\IfFileExists{generated/new_studies.tex}{\input{generated/new_studies.tex}}{
+\begin{frame}{Additional studies are still being evaluated}
+\begin{itemize}
+\item Full reference matrix: 100 runs, 250 million rounds.
+\item Direct comparison and broader tasks: 600 runs, 18 million rounds.
+\item Smaller-committee optimization: separate development and confirmation.
+\end{itemize}
+\vspace{5mm}
+\large These are protocols in progress, not completed results.
+\end{frame}}
+
+\begin{frame}{Reproducibility includes moving the work to another directory}
+\begin{itemize}
+\item Frozen source, configurations, plans and per-run evidence.
+\item Archived 160-run reanalysis tested with original project reads blocked.
+\item Scientific result tables match; six publication tables and curve data match byte for byte.
+\item Fresh smoke test and a separate full reproduction route.
+\end{itemize}
+\vspace{4mm}
+\small The guarded reanalysis is not a claim that the entire fresh scientific study was rerun on another machine.
+\end{frame}
+
+\begin{frame}[fragile]{Demo: follow one observation through the learner}
+\begin{enumerate}
+\item Open the configuration and identify the information boundary.
+\item Trace policy probabilities, sampled action and observed reward.
+\item Show one update and the separately recorded evaluator metrics.
+\item Run a compact experiment and inspect its report.
+\end{enumerate}
+\vspace{3mm}
+\begin{verbatim}
+uv run --frozen python presentation/demo.py
+\end{verbatim}
+\small Six short stationary runs exercise the studied update rules. The saved walkthrough is the backup if the live run is interrupted; these runs support no statistical claim.
+\end{frame}
+
+\begin{frame}{Conclusions and discussion}
+\begin{itemize}
+\item Diagnose reward fitting before increasing selector complexity.
+\item Unweighted fitting improves the specified neural controls; its target tradeoff matters.
+\item Preserve strong baselines and adverse results when assessing generality.
+\item The historical reconstruction did not recover the reported neural advantage.
+\end{itemize}
+\vspace{6mm}
+\large Discussion: which conditions make weighting worth its fitting cost?
+\end{frame}
+\end{document}

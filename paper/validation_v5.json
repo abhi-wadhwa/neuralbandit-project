@@ -1,0 +1,554 @@
+{
+  "checked_at_utc": "2026-12-03T12:40:20.335665+00:00",
+  "structural_checks": "passed",
+  "visual_review": "required_after_rendering",
+  "renderer": "PyMuPDF 2.2",
+  "documents": {
+    "paper": {
+      "path": "paper/neuralbandit_submission_draft.pdf",
+      "sha256": "710161ba8bc3be374e03b441c412147adc24a368d0e05df2a1a00d0629bc2b75",
+      "pages": [
+        {
+          "page": 1,
+          "words": 858,
+          "size_points": [
+            612.0,
+            792.0
+          ]
+        },
+        {
+          "page": 2,
+          "words": 851,
+          "size_points": [
+            612.0,
+            792.0
+          ]
+        },
+        {
+          "page": 3,
+          "words": 968,
+          "size_points": [
+            612.0,
+            792.0
+          ]
+        },
+        {
+          "page": 4,
+          "words": 624,
+          "size_points": [
+            612.0,
+            792.0
+          ]
+        },
+        {
+          "page": 5,
+          "words": 890,
+          "size_points": [
+            612.0,
+            792.0
+          ]
+        },
+        {
+          "page": 6,
+          "words": 764,
+          "size_points": [
+            612.0,
+            792.0
+          ]
+        },
+        {
+          "page": 7,
+          "words": 1039,
+          "size_points": [
+            612.0,
+            792.0
+          ]
+        }
+      ],
+      "fonts": [
+        {
+          "name": "IHAIZV+LinLibertineO-Identity-H",
+          "kind": "Type0",
+          "embedded": true
+        },
+        {
+          "name": "BZIVMZ+LinBiolinumOB-Identity-H",
+          "kind": "Type0",
+          "embedded": true
+        },
+        {
+          "name": "IXFAWU+LinLibertineOB-Identity-H",
+          "kind": "Type0",
+          "embedded": true
+        },
+        {
+          "name": "VDVGTR+LibertineMathMI",
+          "kind": "Type1",
+          "embedded": true
+        },
+        {
+          "name": "FKPJSN+txmiaX",
+          "kind": "Type1",
+          "embedded": true
+        },
+        {
+          "name": "PVTTLK+MinLibReg",
+          "kind": "Type1",
+          "embedded": true
+        },
+        {
+          "name": "JAGKKY+txsys",
+          "kind": "Type1",
+          "embedded": true
+        },
+        {
+          "name": "NOMARO+LibertineMathMI7",
+          "kind": "Type1",
+          "embedded": true
+        },
+        {
+          "name": "KPXLOM+txsyb",
+          "kind": "Type1",
+          "embedded": true
+        },
+        {
+          "name": "UTACNV+txexs",
+          "kind": "Type1",
+          "embedded": true
+        },
+        {
+          "name": "TQTHRL+LinBiolinumO-Identity-H",
+          "kind": "Type0",
+          "embedded": true
+        },
+        {
+          "name": "FZDNHS+MinLibBol",
+          "kind": "Type1",
+          "embedded": true
+        },
+        {
+          "name": "DZGKAF+LibertineMathMI5",
+          "kind": "Type1",
+          "embedded": true
+        },
+        {
+          "name": "CAFSZL+NewTXMI",
+          "kind": "Type1",
+          "embedded": true
+        },
+        {
+          "name": "YEUUOC+LinLibertineOI-Identity-H",
+          "kind": "Type0",
+          "embedded": true
+        },
+        {
+          "name": "DDIEWW+LibertineMathRM",
+          "kind": "Type1",
+          "embedded": true
+        },
+        {
+          "name": "SYGFNX+DejaVuSerif",
+          "kind": "Type0",
+          "embedded": true
+        },
+        {
+          "name": "AKHCZK+Inconsolatazi4-Regular-Identity-H",
+          "kind": "Type0",
+          "embedded": true
+        }
+      ],
+      "rendered_directory": "paper/rendered/paper"
+    },
+    "supplement": {
+      "path": "paper/neuralbandit_supplement.pdf",
+      "sha256": "b2d6380115971e5bf709f1171b2132fe4ac8fd7a203b556ad935cd023ab40388",
+      "pages": [
+        {
+          "page": 1,
+          "words": 730,
+          "size_points": [
+            612.0,
+            792.0
+          ]
+        },
+        {
+          "page": 2,
+          "words": 1022,
+          "size_points": [
+            612.0,
+            792.0
+          ]
+        },
+        {
+          "page": 3,
+          "words": 904,
+          "size_points": [
+            612.0,
+            792.0
+          ]
+        },
+        {
+          "page": 4,
+          "words": 580,
+          "size_points": [
+            612.0,
+            792.0
+          ]
+        },
+        {
+          "page": 5,
+          "words": 937,
+          "size_points": [
+            612.0,
+            792.0
+          ]
+        },
+        {
+          "page": 6,
+          "words": 279,
+          "size_points": [
+            612.0,
+            792.0
+          ]
+        }
+      ],
+      "fonts": [
+        {
+          "name": "IHAIZV+LinLibertineO-Identity-H",
+          "kind": "Type0",
+          "embedded": true
+        },
+        {
+          "name": "BZIVMZ+LinBiolinumOB-Identity-H",
+          "kind": "Type0",
+          "embedded": true
+        },
+        {
+          "name": "IXFAWU+LinLibertineOB-Identity-H",
+          "kind": "Type0",
+          "embedded": true
+        },
+        {
+          "name": "AKHCZK+txsys",
+          "kind": "Type1",
+          "embedded": true
+        },
+        {
+          "name": "VDVGTR+LibertineMathMI7",
+          "kind": "Type1",
+          "embedded": true
+        },
+        {
+          "name": "DDIEWW+txmiaX",
+          "kind": "Type1",
+          "embedded": true
+        },
+        {
+          "name": "FKPJSN+txexs",
+          "kind": "Type1",
+          "embedded": true
+        },
+        {
+          "name": "PVTTLK+MinLibReg",
+          "kind": "Type1",
+          "embedded": true
+        },
+        {
+          "name": "JAGKKY+LibertineMathMI",
+          "kind": "Type1",
+          "embedded": true
+        },
+        {
+          "name": "KPXLOM+MinLibBol",
+          "kind": "Type1",
+          "embedded": true
+        },
+        {
+          "name": "UTACNV+LibertineMathMI5",
+          "kind": "Type1",
+          "embedded": true
+        },
+        {
+          "name": "FZDNHS+txsyb",
+          "kind": "Type1",
+          "embedded": true
+        },
+        {
+          "name": "TQTHRL+LinBiolinumO-Identity-H",
+          "kind": "Type0",
+          "embedded": true
+        },
+        {
+          "name": "YEUUOC+LinLibertineOI-Identity-H",
+          "kind": "Type0",
+          "embedded": true
+        },
+        {
+          "name": "DZGKAF+txsya",
+          "kind": "Type1",
+          "embedded": true
+        },
+        {
+          "name": "NOMARO+NewTXMI",
+          "kind": "Type1",
+          "embedded": true
+        },
+        {
+          "name": "CRXRGR+DejaVuSerif",
+          "kind": "Type0",
+          "embedded": true
+        },
+        {
+          "name": "CAFSZL+LibertineMathRM",
+          "kind": "Type1",
+          "embedded": true
+        }
+      ],
+      "rendered_directory": "paper/rendered/supplement"
+    },
+    "presentation": {
+      "path": "presentation/neuralbandit_presentation.pdf",
+      "sha256": "eccff8ed9b272dbcf63d31bbf2441d5588f9320e9252ffb37b85f75c3059694c",
+      "pages": [
+        {
+          "page": 1,
+          "words": 23,
+          "size_points": [
+            453.5400085449219,
+            255.1199951171875
+          ]
+        },
+        {
+          "page": 2,
+          "words": 72,
+          "size_points": [
+            453.5400085449219,
+            255.1199951171875
+          ]
+        },
+        {
+          "page": 3,
+          "words": 71,
+          "size_points": [
+            453.5400085449219,
+            255.1199951171875
+          ]
+        },
+        {
+          "page": 4,
+          "words": 72,
+          "size_points": [
+            453.5400085449219,
+            255.1199951171875
+          ]
+        },
+        {
+          "page": 5,
+          "words": 61,
+          "size_points": [
+            453.5400085449219,
+            255.1199951171875
+          ]
+        },
+        {
+          "page": 6,
+          "words": 80,
+          "size_points": [
+            453.5400085449219,
+            255.1199951171875
+          ]
+        },
+        {
+          "page": 7,
+          "words": 78,
+          "size_points": [
+            453.5400085449219,
+            255.1199951171875
+          ]
+        },
+        {
+          "page": 8,
+          "words": 73,
+          "size_points": [
+            453.5400085449219,
+            255.1199951171875
+          ]
+        },
+        {
+          "page": 9,
+          "words": 99,
+          "size_points": [
+            453.5400085449219,
+            255.1199951171875
+          ]
+        },
+        {
+          "page": 10,
+          "words": 101,
+          "size_points": [
+            453.5400085449219,
+            255.1199951171875
+          ]
+        },
+        {
+          "page": 11,
+          "words": 121,
+          "size_points": [
+            453.5400085449219,
+            255.1199951171875
+          ]
+        },
+        {
+          "page": 12,
+          "words": 98,
+          "size_points": [
+            453.5400085449219,
+            255.1199951171875
+          ]
+        },
+        {
+          "page": 13,
+          "words": 106,
+          "size_points": [
+            453.5400085449219,
+            255.1199951171875
+          ]
+        },
+        {
+          "page": 14,
+          "words": 72,
+          "size_points": [
+            453.5400085449219,
+            255.1199951171875
+          ]
+        },
+        {
+          "page": 15,
+          "words": 79,
+          "size_points": [
+            453.5400085449219,
+            255.1199951171875
+          ]
+        },
+        {
+          "page": 16,
+          "words": 56,
+          "size_points": [
+            453.5400085449219,
+            255.1199951171875
+          ]
+        }
+      ],
+      "fonts": [
+        {
+          "name": "IHAIZV+LMSans12-Regular-Identity-H",
+          "kind": "Type0",
+          "embedded": true
+        },
+        {
+          "name": "BZIVMZ+LMSans10-Regular-Identity-H",
+          "kind": "Type0",
+          "embedded": true
+        },
+        {
+          "name": "IXFAWU+LMSans8-Regular-Identity-H",
+          "kind": "Type0",
+          "embedded": true
+        },
+        {
+          "name": "TQTHRL+LMSans10-Bold-Identity-H",
+          "kind": "Type0",
+          "embedded": true
+        },
+        {
+          "name": "YEUUOC+LMSans12-Oblique-Identity-H",
+          "kind": "Type0",
+          "embedded": true
+        },
+        {
+          "name": "AKHCZK+LMSans8-Oblique-Identity-H",
+          "kind": "Type0",
+          "embedded": true
+        },
+        {
+          "name": "VDVGTR+LMSans10-Oblique-Identity-H",
+          "kind": "Type0",
+          "embedded": true
+        },
+        {
+          "name": "FKPJSN+CMSS10",
+          "kind": "Type1",
+          "embedded": true
+        },
+        {
+          "name": "PVTTLK+CMSY10",
+          "kind": "Type1",
+          "embedded": true
+        },
+        {
+          "name": "JAGKKY+CMMI10",
+          "kind": "Type1",
+          "embedded": true
+        },
+        {
+          "name": "NOMARO+CMEX10",
+          "kind": "Type1",
+          "embedded": true
+        },
+        {
+          "name": "KPXLOM+CMSY8",
+          "kind": "Type1",
+          "embedded": true
+        },
+        {
+          "name": "CRXRGR+DejaVuSerif",
+          "kind": "Type0",
+          "embedded": true
+        },
+        {
+          "name": "CAFSZL+LMSans9-Regular-Identity-H",
+          "kind": "Type0",
+          "embedded": true
+        },
+        {
+          "name": "SYGFNX+DejaVuSerif",
+          "kind": "Type0",
+          "embedded": true
+        },
+        {
+          "name": "UTACNV+CMSY7",
+          "kind": "Type1",
+          "embedded": true
+        },
+        {
+          "name": "FZDNHS+CMMI12",
+          "kind": "Type1",
+          "embedded": true
+        },
+        {
+          "name": "DZGKAF+CMSS12",
+          "kind": "Type1",
+          "embedded": true
+        },
+        {
+          "name": "DDIEWW+LMMono10-Regular-Identity-H",
+          "kind": "Type0",
+          "embedded": true
+        }
+      ],
+      "rendered_directory": "presentation/rendered/presentation"
+    }
+  },
+  "logs": {
+    "paper/build/main.log": {
+      "sha256": "678d3f566971a346063e97bdb35d95aa399de8f2e1efe78f5fbbc8a5417198fa"
+    },
+    "paper/build/supplement.log": {
+      "sha256": "896c4dd73ba73bc031e4e4ab8353f3b7f83fc78eb397d556d464db16a0f84fe4"
+    },
+    "presentation/build/main.log": {
+      "sha256": "94b27a5e793d03b5f9b6f3568e0bc29397eff349558a16512eeb1f128de72e2b"
+    }
+  },
+  "script_sha256": "5f8bc732053078a8b653f72087e2a13ff7178284fcd3afe6cfcc4bba3d2e9cb5"
+}

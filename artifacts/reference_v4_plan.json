@@ -1,0 +1,758 @@
+{
+  "code_hash": "d8ea6a42b9a19d5cf1a067c226775260936c642d0a8bec5ee0e1f4a3c585c653",
+  "config_sha256": "78d26ab950424c302958bdea5f7f9144783c24de0f8c8b99a187c3a2b244ed24",
+  "declared_at_utc": "2026-12-03T07:50:56.212603+00:00",
+  "environments": [
+    "covtype_stationary",
+    "covtype_abrupt"
+  ],
+  "expected": [
+    {
+      "config_hash": "5dee988e92aa83332ffe2121f0b881be268dde76ceac515dac71df8ddc856466",
+      "environment": "covtype_stationary",
+      "method": "nb3",
+      "run_id": "d0a0b9c5aecfa08b818f",
+      "seed": 200
+    },
+    {
+      "config_hash": "b23c6e482e41e7b71e929e58f173297de07c0af400ab31e142d4a5f919db0551",
+      "environment": "covtype_stationary",
+      "method": "nb3",
+      "run_id": "1b5230c892e177ad4df6",
+      "seed": 201
+    },
+    {
+      "config_hash": "b765818b2a3198635cba0e4829d703c01b0832901925fd959d2aa49d9e678542",
+      "environment": "covtype_stationary",
+      "method": "nb3",
+      "run_id": "653229252c865641f567",
+      "seed": 202
+    },
+    {
+      "config_hash": "6b38975a9887bf008fc08464341472aba85f6cec021a5d97cddae03ce4d70fe4",
+      "environment": "covtype_stationary",
+      "method": "nb3",
+      "run_id": "0b6b158bf65ff6ddb0cb",
+      "seed": 203
+    },
+    {
+      "config_hash": "1bf4e8ef9a43dc79b8c6c1bbb05d5c4fa7ea1bbc1a8c01308b83d612bf8f4a5d",
+      "environment": "covtype_stationary",
+      "method": "nb3",
+      "run_id": "1e1e33d973c2bb8d2575",
+      "seed": 204
+    },
+    {
+      "config_hash": "3fece3d09369438a55e64c3bb7759b142b0a094e7f25dd82176bf47cca19c421",
+      "environment": "covtype_stationary",
+      "method": "nb3",
+      "run_id": "8c069d02cceb78ab3ba4",
+      "seed": 205
+    },
+    {
+      "config_hash": "2f97428fd9c0bc4130365ed863baf70f53b9261c8b7302c51f98a7ec56c9c87a",
+      "environment": "covtype_stationary",
+      "method": "nb3",
+      "run_id": "a519c37d71c983df9033",
+      "seed": 206
+    },
+    {
+      "config_hash": "717d14359ffd1ba9483b92e0c2b6ce4178ec3c82a8a75470547e8cfd71172c9a",
+      "environment": "covtype_stationary",
+      "method": "nb3",
+      "run_id": "1710b8f30ae3e31b6ee9",
+      "seed": 207
+    },
+    {
+      "config_hash": "7d4b018bb250c8dac50c01f8840e1a1d8de187773b4b3e12559540e404704dce",
+      "environment": "covtype_stationary",
+      "method": "nb3",
+      "run_id": "76eb900b2b14c3a6a3f9",
+      "seed": 208
+    },
+    {
+      "config_hash": "3eaf6bfb879af946ec4b46c96f6a16736809be4aa0bb08252baa5bb6f3dbc3fe",
+      "environment": "covtype_stationary",
+      "method": "nb3",
+      "run_id": "2f2980f251d16d2e0ae1",
+      "seed": 209
+    },
+    {
+      "config_hash": "38ea9c8bfe1bae6eb8d7155459e8fc7f9fe85f7adb60990a85d447ace30f6f14",
+      "environment": "covtype_abrupt",
+      "method": "nb3",
+      "run_id": "a501a03dd9e917536c26",
+      "seed": 200
+    },
+    {
+      "config_hash": "68035722b9f95f4a854de3200c2a86b318df8d9fc1968fb01ea586534d84d8e6",
+      "environment": "covtype_abrupt",
+      "method": "nb3",
+      "run_id": "145d98720803335e5098",
+      "seed": 201
+    },
+    {
+      "config_hash": "3723ce575cbf9b21d9e11a158e5051af05ffffcab36460b8261bf7f2e9659854",
+      "environment": "covtype_abrupt",
+      "method": "nb3",
+      "run_id": "5402160920c2c47fafe4",
+      "seed": 202
+    },
+    {
+      "config_hash": "b413420a17636d05cc4650987a15d6e09e683ce929341b4066b7596b11e999e3",
+      "environment": "covtype_abrupt",
+      "method": "nb3",
+      "run_id": "a4cab8ef8e7f13440553",
+      "seed": 203
+    },
+    {
+      "config_hash": "a1c35a93e16abc21c03a13483803a003a1f6562b6a86b4596dcce3388e55ca92",
+      "environment": "covtype_abrupt",
+      "method": "nb3",
+      "run_id": "b014f729801a5a5ce90a",
+      "seed": 204
+    },
+    {
+      "config_hash": "6695e5228626d1ed1d469ab80cfea46d5052613fcf4cdc500bec8a36f561affe",
+      "environment": "covtype_abrupt",
+      "method": "nb3",
+      "run_id": "00af396a4dbb1026a28a",
+      "seed": 205
+    },
+    {
+      "config_hash": "2cfe2d490d827b4458d46fd4f01ab7465c5ccece2491cd06a26e75d0571aff17",
+      "environment": "covtype_abrupt",
+      "method": "nb3",
+      "run_id": "e8d71ac60d64df979bbf",
+      "seed": 206
+    },
+    {
+      "config_hash": "ebad4d0a9d4f45fd4bdd9842d505f50edb905c896b2eb79a91052c4981994b89",
+      "environment": "covtype_abrupt",
+      "method": "nb3",
+      "run_id": "df6648d72d87a773308e",
+      "seed": 207
+    },
+    {
+      "config_hash": "b7b8d917dc2f15376208839a80bc7fa7478228e329c3cd60bb05de9b5e1eb8e4",
+      "environment": "covtype_abrupt",
+      "method": "nb3",
+      "run_id": "64a99d79f27aaf3ba450",
+      "seed": 208
+    },
+    {
+      "config_hash": "bd4379b233536c31d012a42a668a9f9da93e31301c346a223528a1ee97b65d2b",
+      "environment": "covtype_abrupt",
+      "method": "nb3",
+      "run_id": "5b089093d5822e033b07",
+      "seed": 209
+    },
+    {
+      "config_hash": "cda87125812e845b6b0da9d54e7747389d708cbb57081d9efc2efc5b6f2ca0e8",
+      "environment": "covtype_stationary",
+      "method": "nb2_original",
+      "run_id": "19d76b3c57aa0c855026",
+      "seed": 200
+    },
+    {
+      "config_hash": "43e76601d8794916fe3db0581c01e8da824179a7a4be6faf1aed83bf7971aa1c",
+      "environment": "covtype_stationary",
+      "method": "nb2_original",
+      "run_id": "c587823dd25357b669fc",
+      "seed": 201
+    },
+    {
+      "config_hash": "0d34c91d128bf9f18d63810109bab537c9f1b5e69adfbc8db963893d4e672b45",
+      "environment": "covtype_stationary",
+      "method": "nb2_original",
+      "run_id": "de2c5bb2744ee242d0f0",
+      "seed": 202
+    },
+    {
+      "config_hash": "09cd7a96880866edc2d24ee670e8185aa0b2e72a28445d905a6c2e8d3d618d9c",
+      "environment": "covtype_stationary",
+      "method": "nb2_original",
+      "run_id": "8f92055d0b015ba3aee5",
+      "seed": 203
+    },
+    {
+      "config_hash": "19241e1d3fdac5ede7a21a1bf2d5d47d01b705ee9c36973e89f5436b4b4936ac",
+      "environment": "covtype_stationary",
+      "method": "nb2_original",
+      "run_id": "726f4e7fc65083093928",
+      "seed": 204
+    },
+    {
+      "config_hash": "a9b13b44b89c347d6791966d178771611cab52ddcc8bf956896dc160162bab78",
+      "environment": "covtype_stationary",
+      "method": "nb2_original",
+      "run_id": "7f6cc77f189968ee7024",
+      "seed": 205
+    },
+    {
+      "config_hash": "ef8e9d152ab0b2a3a165e5e56d95f9123f5f789ae1c8c6519745f87b6d3e4d2a",
+      "environment": "covtype_stationary",
+      "method": "nb2_original",
+      "run_id": "9f988b2de83765946d08",
+      "seed": 206
+    },
+    {
+      "config_hash": "9041bde2c94fe78410c732640be17806af634ce42a430b2034cfc50f80dc772a",
+      "environment": "covtype_stationary",
+      "method": "nb2_original",
+      "run_id": "da0897ef5b999b35e48b",
+      "seed": 207
+    },
+    {
+      "config_hash": "d39a0d74cbbba82116d0f847b375afe850bc9608ff96910f19e71ca23ff3f3cc",
+      "environment": "covtype_stationary",
+      "method": "nb2_original",
+      "run_id": "775dd270ad5bab7e3396",
+      "seed": 208
+    },
+    {
+      "config_hash": "7ebbca5e3075e1bff0657e998005cefe2c24853c93f778ce5f4a349182c9caba",
+      "environment": "covtype_stationary",
+      "method": "nb2_original",
+      "run_id": "72f95e6fc85410bcc5ad",
+      "seed": 209
+    },
+    {
+      "config_hash": "2761beb40e0d5e1df0c7b0e5787e21adb1aa4ac664230af0cbcf64ef53809bea",
+      "environment": "covtype_abrupt",
+      "method": "nb2_original",
+      "run_id": "9b28f7be5fab575f64f4",
+      "seed": 200
+    },
+    {
+      "config_hash": "c02247cd5c236b0c7b4bde3e879ff70361079b1be2da6d2abc6d8bc8c38c813c",
+      "environment": "covtype_abrupt",
+      "method": "nb2_original",
+      "run_id": "882c8d2da51a6713260d",
+      "seed": 201
+    },
+    {
+      "config_hash": "e7da747ff0869f39e3e966ece8e76884196a91befb59ddde609803d25e9bee43",
+      "environment": "covtype_abrupt",
+      "method": "nb2_original",
+      "run_id": "967b5ea1c716cc91480e",
+      "seed": 202
+    },
+    {
+      "config_hash": "ad9a9dd3e1b27b9aa6e24ac85a0bc679ca4c97840413451988ee24301524dd45",
+      "environment": "covtype_abrupt",
+      "method": "nb2_original",
+      "run_id": "66e3f65535fab852d39a",
+      "seed": 203
+    },
+    {
+      "config_hash": "78a5a6e68d8865a1a0db3730484d4769f6b7b962ba4fab420c310c12e77943b3",
+      "environment": "covtype_abrupt",
+      "method": "nb2_original",
+      "run_id": "df4f237333e0e52d67d8",
+      "seed": 204
+    },
+    {
+      "config_hash": "4f82d6f5ce1a0e559897e6020e725c6ba0a566dd9f3d2ad3a1f9436d3ca3ade7",
+      "environment": "covtype_abrupt",
+      "method": "nb2_original",
+      "run_id": "d92606698208302f22b9",
+      "seed": 205
+    },
+    {
+      "config_hash": "56c48679e1c43138f9e9b60044d653b83c4b47a54d33c97783c0c4635e2d62db",
+      "environment": "covtype_abrupt",
+      "method": "nb2_original",
+      "run_id": "18a0801d31f41ff99c61",
+      "seed": 206
+    },
+    {
+      "config_hash": "b26c33efa574336b6bd7b805242b6a3f967123331c467a4e43c36afcb4ced8ea",
+      "environment": "covtype_abrupt",
+      "method": "nb2_original",
+      "run_id": "d154fe92b5c059f4c52a",
+      "seed": 207
+    },
+    {
+      "config_hash": "5df659a8f71edad0f26ee55e1def7bdd25921872b76839a907ce1d5fc0297ceb",
+      "environment": "covtype_abrupt",
+      "method": "nb2_original",
+      "run_id": "28ba05f80519a2360a10",
+      "seed": 208
+    },
+    {
+      "config_hash": "279bd406507dbe0e7f97803a3f7dfac017006c1a623e3e714ddea684a6d6ea69",
+      "environment": "covtype_abrupt",
+      "method": "nb2_original",
+      "run_id": "2e1cb2b0569493f28d83",
+      "seed": 209
+    },
+    {
+      "config_hash": "1645939ad5b1a40d9898391888a0d79fe36d6eb98c6bf2ed2cb0a5487a8eac02",
+      "environment": "covtype_stationary",
+      "method": "linucb",
+      "run_id": "5542b90b25dedf8b645e",
+      "seed": 200
+    },
+    {
+      "config_hash": "f17356ba1708b5d0e76610b6f7da2ffe02ca2b2f1b9e8424566fbff3d6d984d3",
+      "environment": "covtype_stationary",
+      "method": "linucb",
+      "run_id": "06de884bb50e00f10700",
+      "seed": 201
+    },
+    {
+      "config_hash": "8990af0c54020b3ad4c9edbdac0ae688b15425e41e614a1430f7127f641ad8f9",
+      "environment": "covtype_stationary",
+      "method": "linucb",
+      "run_id": "66c9e65522fe17da788b",
+      "seed": 202
+    },
+    {
+      "config_hash": "805ebac59360a54a9f5e7ba5780d365842b5062bd2f9d3e5881c64428ed53de1",
+      "environment": "covtype_stationary",
+      "method": "linucb",
+      "run_id": "11abc123c269bbaf9b56",
+      "seed": 203
+    },
+    {
+      "config_hash": "b817cc82db04cd4b0a73052fbdb62fb8e58f4b048078faf6c92b4e2f335b7a13",
+      "environment": "covtype_stationary",
+      "method": "linucb",
+      "run_id": "c22a710a74df973419bb",
+      "seed": 204
+    },
+    {
+      "config_hash": "cb0c83376a0c426227c051748510131df7d220d88e042feda2d9d47605e53fea",
+      "environment": "covtype_stationary",
+      "method": "linucb",
+      "run_id": "8da1c1ad85dfd49dcea5",
+      "seed": 205
+    },
+    {
+      "config_hash": "d36bf3788155b99d585f7fe6502268889231fbcc7b17ff76f97494ef41dd8256",
+      "environment": "covtype_stationary",
+      "method": "linucb",
+      "run_id": "4a87dddd25903183c0b5",
+      "seed": 206
+    },
+    {
+      "config_hash": "a7aad3a601fe6fc0e66b6feebaba9fbadff35618dc391c7dae3c515ec93e4020",
+      "environment": "covtype_stationary",
+      "method": "linucb",
+      "run_id": "50bc013ee31089932a17",
+      "seed": 207
+    },
+    {
+      "config_hash": "8330c64ffe53fc3be76b90963ad2d2a9dae629134a22490147423076ef311caa",
+      "environment": "covtype_stationary",
+      "method": "linucb",
+      "run_id": "8f30deb82c74bb8dec3f",
+      "seed": 208
+    },
+    {
+      "config_hash": "aa1d363c83749a014d511d7c8523bef512dd7ba67e9b9fd471d1110d79340f54",
+      "environment": "covtype_stationary",
+      "method": "linucb",
+      "run_id": "10438e39f70b8378d9c7",
+      "seed": 209
+    },
+    {
+      "config_hash": "63de6cafea29d0a1f3f24bb513dfff6312886ab21db32e76f97d98669a58a672",
+      "environment": "covtype_abrupt",
+      "method": "linucb",
+      "run_id": "4d96f9588e8659dc32bc",
+      "seed": 200
+    },
+    {
+      "config_hash": "f76a8ee62cb7cfe749718151f001af1aa621e88724f32481001af2b26d5f0867",
+      "environment": "covtype_abrupt",
+      "method": "linucb",
+      "run_id": "56395db2ed6111d747d6",
+      "seed": 201
+    },
+    {
+      "config_hash": "c2bb8c40150236f6b5758c069f63c1296a234cdc2278a226709d978325c333fd",
+      "environment": "covtype_abrupt",
+      "method": "linucb",
+      "run_id": "91b8526ac02a46f1c435",
+      "seed": 202
+    },
+    {
+      "config_hash": "a8de22bd802d1af390efc0f97e892218227a8291b0b671f99ba5266af6052c81",
+      "environment": "covtype_abrupt",
+      "method": "linucb",
+      "run_id": "d86899e78d18bd5ccec6",
+      "seed": 203
+    },
+    {
+      "config_hash": "361cc3622674d09d231895fda108265ac71fcc6afbd48999c9ae5c1224181a4b",
+      "environment": "covtype_abrupt",
+      "method": "linucb",
+      "run_id": "ab8217e6a143461579fc",
+      "seed": 204
+    },
+    {
+      "config_hash": "85e0712a9ad851003f4affc128b22901d5190fa4494c90b7fa5848bfb6fe1ab8",
+      "environment": "covtype_abrupt",
+      "method": "linucb",
+      "run_id": "0fbf2fef82dca2992e0a",
+      "seed": 205
+    },
+    {
+      "config_hash": "47a8e22998b96f38af5e3216795d4915a8b9297e6dd0974a7d09bcb08bf53f03",
+      "environment": "covtype_abrupt",
+      "method": "linucb",
+      "run_id": "cdd2cee1263a4a931ce4",
+      "seed": 206
+    },
+    {
+      "config_hash": "664021788ac6dfcf739fc732695f78d5c8630159aa8f749bd3fc592a0e6d3d92",
+      "environment": "covtype_abrupt",
+      "method": "linucb",
+      "run_id": "c78d76bd28e7a6713312",
+      "seed": 207
+    },
+    {
+      "config_hash": "06a143ed0048b7ec2de42524d49e4da4889c74796c15f66d89cb782a9db987f4",
+      "environment": "covtype_abrupt",
+      "method": "linucb",
+      "run_id": "e91dd2752b62bd43163c",
+      "seed": 208
+    },
+    {
+      "config_hash": "f0013b66d685ffecc8c490807ba9fd597da16106b5732af39e69297d3261f9b1",
+      "environment": "covtype_abrupt",
+      "method": "linucb",
+      "run_id": "23c41e05d4d8059a05e8",
+      "seed": 209
+    },
+    {
+      "config_hash": "64a76ce43c4acad7a65c17b46f6a0a7b8c1f081aab5291c15528f529bd8ddeba",
+      "environment": "covtype_stationary",
+      "method": "linear_cts",
+      "run_id": "e6397c60eb298bf0830c",
+      "seed": 200
+    },
+    {
+      "config_hash": "8b9b38e26bab4a6c163a46ae3a34b183c659042f7974e1de46bcb63721da5adb",
+      "environment": "covtype_stationary",
+      "method": "linear_cts",
+      "run_id": "c8d4610c92b8476174b3",
+      "seed": 201
+    },
+    {
+      "config_hash": "ab844d4cfdbd460b7c75f1640c1112e1d465a298bd90e3c4bcc71b6a35839ffb",
+      "environment": "covtype_stationary",
+      "method": "linear_cts",
+      "run_id": "5c2b3a72e9736747255e",
+      "seed": 202
+    },
+    {
+      "config_hash": "dbfe46a43cfcb132220c8304c4be227dc3fac844f31a505543019d90c8356b38",
+      "environment": "covtype_stationary",
+      "method": "linear_cts",
+      "run_id": "7ba46c3d135ba3197f15",
+      "seed": 203
+    },
+    {
+      "config_hash": "210bf9ba2ec563300694fe24ef7edd0cc1600b1c6c8a88a30c42ea9d429e5205",
+      "environment": "covtype_stationary",
+      "method": "linear_cts",
+      "run_id": "3d2caa681f2d2f5c83bb",
+      "seed": 204
+    },
+    {
+      "config_hash": "aa748ec7eec54bb662a747306cb9b78714b1d927761e290df5b01598966661cd",
+      "environment": "covtype_stationary",
+      "method": "linear_cts",
+      "run_id": "7666e5100a2ce9f025c3",
+      "seed": 205
+    },
+    {
+      "config_hash": "eb79241bf6c325942ac350227849593737361429c73c7cdc55de3091ffddbbc1",
+      "environment": "covtype_stationary",
+      "method": "linear_cts",
+      "run_id": "04d1aa518d14e5d67373",
+      "seed": 206
+    },
+    {
+      "config_hash": "e2afc6beb44e3ee67d2ddf606c368c5ed25089c77a9d3dce10009369ce8e931f",
+      "environment": "covtype_stationary",
+      "method": "linear_cts",
+      "run_id": "00a8b8d4418cb8996145",
+      "seed": 207
+    },
+    {
+      "config_hash": "6bbf3858b2c9fc0b7e671935fafaf003e3bf062feea1df428e9216d8eff8c605",
+      "environment": "covtype_stationary",
+      "method": "linear_cts",
+      "run_id": "47a9fb9961e0f50ea92d",
+      "seed": 208
+    },
+    {
+      "config_hash": "f8f8c2cee3793d3ea479bed365283bc25149943c14acf59afb13ddd775e721b4",
+      "environment": "covtype_stationary",
+      "method": "linear_cts",
+      "run_id": "1778c8ff55f04867c4cd",
+      "seed": 209
+    },
+    {
+      "config_hash": "44481410fdd52a9cbed738184491e766fdc2ffb5b0c9fba2fd0ff5b8a655772b",
+      "environment": "covtype_abrupt",
+      "method": "linear_cts",
+      "run_id": "3402c15c0fd4472b9ceb",
+      "seed": 200
+    },
+    {
+      "config_hash": "1060a79701782e3eb207224e29d51c3a30ef1e809bfea60896516703b0bbdd01",
+      "environment": "covtype_abrupt",
+      "method": "linear_cts",
+      "run_id": "5a90eab2e8c259f21e0a",
+      "seed": 201
+    },
+    {
+      "config_hash": "7e8c7fdd3b33c9c7a5d20bfb9e3bac3fef68aaf1353affa6bf080ca34e3abf5a",
+      "environment": "covtype_abrupt",
+      "method": "linear_cts",
+      "run_id": "611e2e6a8f677bb8f6f2",
+      "seed": 202
+    },
+    {
+      "config_hash": "f68f775dda3642629e271a2620725860b0d725fb00054133e649c48d85133371",
+      "environment": "covtype_abrupt",
+      "method": "linear_cts",
+      "run_id": "66312fc8d3ec35423251",
+      "seed": 203
+    },
+    {
+      "config_hash": "bbd0befd45f9559f5bcbdbca3b3740dc1c2e377f1596f06832da8161c659cddf",
+      "environment": "covtype_abrupt",
+      "method": "linear_cts",
+      "run_id": "c3c1bc709eed32964dfc",
+      "seed": 204
+    },
+    {
+      "config_hash": "92296d7f0bc62dfa4375bb4302a41c9f006124fe0ecd11c92df6591ee3a0e4fa",
+      "environment": "covtype_abrupt",
+      "method": "linear_cts",
+      "run_id": "bb7bef691fd1d85ee537",
+      "seed": 205
+    },
+    {
+      "config_hash": "4af235356cdcc7b5716fc9cbe907e33bba42b7f91e488c81710a7f65060428d9",
+      "environment": "covtype_abrupt",
+      "method": "linear_cts",
+      "run_id": "7cdd28408ddcd395b1a3",
+      "seed": 206
+    },
+    {
+      "config_hash": "6a67b1e4b41d25714e1d1a426e02c30415cfb7d95f057d13f6283abaef7a4ad9",
+      "environment": "covtype_abrupt",
+      "method": "linear_cts",
+      "run_id": "0f6075d97c13b7fdb56b",
+      "seed": 207
+    },
+    {
+      "config_hash": "a0f5b2aec13f65298e8d6b1a49c05ab58baa1b33e90499510563a740a9504ecc",
+      "environment": "covtype_abrupt",
+      "method": "linear_cts",
+      "run_id": "e4e8fb72d9b7ecc62ef7",
+      "seed": 208
+    },
+    {
+      "config_hash": "a0dcd03c2d65f04425647a825708bef615629f1c61f9669ecb6091b758f5f148",
+      "environment": "covtype_abrupt",
+      "method": "linear_cts",
+      "run_id": "4820ec5f5889c2a8302b",
+      "seed": 209
+    },
+    {
+      "config_hash": "1a781ef19a41a4de12610982bd3c8cfb913fb518d0d5f4bf533d8ec630d64f6c",
+      "environment": "covtype_stationary",
+      "method": "banditron",
+      "run_id": "3757551d5433edfaef6a",
+      "seed": 200
+    },
+    {
+      "config_hash": "32dd26593e68e9a0bfb6a4bce042b1ca318c4da51c76a693725a3147cb498b78",
+      "environment": "covtype_stationary",
+      "method": "banditron",
+      "run_id": "cdb9963e02fc7ce465d8",
+      "seed": 201
+    },
+    {
+      "config_hash": "e62f326cbb4a9008417e06e1f9ec44950a4b117f875dd2a80eaf161f1b05fe72",
+      "environment": "covtype_stationary",
+      "method": "banditron",
+      "run_id": "56bc07d5d44ade40754e",
+      "seed": 202
+    },
+    {
+      "config_hash": "11d20236db97d0090bc89a68822faad97fecb4abd83a3c479191b930c744445c",
+      "environment": "covtype_stationary",
+      "method": "banditron",
+      "run_id": "43d14119599a24f5c5ca",
+      "seed": 203
+    },
+    {
+      "config_hash": "64f591d9cf485f9fd39e43be5803e23a565c995d3f67efe1ffda3bc9fc817bd6",
+      "environment": "covtype_stationary",
+      "method": "banditron",
+      "run_id": "fb55593bef13be12e01c",
+      "seed": 204
+    },
+    {
+      "config_hash": "77c3066cd291e6872d25d6844dfa5f3091e71f629b1f728491978fd5a8980ee8",
+      "environment": "covtype_stationary",
+      "method": "banditron",
+      "run_id": "81fdf17fa757db85de9b",
+      "seed": 205
+    },
+    {
+      "config_hash": "30711ebbd9eecafaab42b40d02fd4eb6d46b90efaee35396e8475f001bdb0f8b",
+      "environment": "covtype_stationary",
+      "method": "banditron",
+      "run_id": "03de0b909c10ee2b889b",
+      "seed": 206
+    },
+    {
+      "config_hash": "7c94a9f7e2b59993d55d2e418a7a5e7e6d982c7ec23b51dfa617d6d74163fcc8",
+      "environment": "covtype_stationary",
+      "method": "banditron",
+      "run_id": "b4e4b1ab521395111bc7",
+      "seed": 207
+    },
+    {
+      "config_hash": "8f3981ed201929cb7813e208e9fe6696875a0ac26d68077e836612f2e98f826f",
+      "environment": "covtype_stationary",
+      "method": "banditron",
+      "run_id": "e8077a6a3b84714fa516",
+      "seed": 208
+    },
+    {
+      "config_hash": "ead51dcda1fe74945934a068059ae747b280427bee0b9518a0b40445f335f36c",
+      "environment": "covtype_stationary",
+      "method": "banditron",
+      "run_id": "e65da9ae0ac57a020507",
+      "seed": 209
+    },
+    {
+      "config_hash": "44b04ba04d462394ff17ea42c7f9e1b72cd7df1c831e041debf25f8bacd08901",
+      "environment": "covtype_abrupt",
+      "method": "banditron",
+      "run_id": "776b002950ecd4ea1acf",
+      "seed": 200
+    },
+    {
+      "config_hash": "5fb0d2c0e3ad7681bdf9fe1355fbfb4661ffe832fb8df3fb75deec5d271bd3a9",
+      "environment": "covtype_abrupt",
+      "method": "banditron",
+      "run_id": "4fecc4b4735213c7631a",
+      "seed": 201
+    },
+    {
+      "config_hash": "cecbd82fc1c2fa88d38277e35cfda49562721ae1f46bdfa40f76cefa940c9e10",
+      "environment": "covtype_abrupt",
+      "method": "banditron",
+      "run_id": "3f4c98adf85f48074261",
+      "seed": 202
+    },
+    {
+      "config_hash": "5dd81af4b1c79c4040b7f7e0d4da6ceb7a4fe6de2fdb43ed0fc812a0a6a6e355",
+      "environment": "covtype_abrupt",
+      "method": "banditron",
+      "run_id": "8f5147823f94de9a4d09",
+      "seed": 203
+    },
+    {
+      "config_hash": "04a7bcd428a7d888e452311eca73c65fa969fc56ce484eaa80572c6d0c9beaf8",
+      "environment": "covtype_abrupt",
+      "method": "banditron",
+      "run_id": "a01042d66cfd5a0c1694",
+      "seed": 204
+    },
+    {
+      "config_hash": "8fec780fc942f493513b2494511e00c29d150a57d6fc483ac257f3c5be45f485",
+      "environment": "covtype_abrupt",
+      "method": "banditron",
+      "run_id": "e7a8b79ab0889f851e4e",
+      "seed": 205
+    },
+    {
+      "config_hash": "a35ecd1da4eebd8f1024d7e615df6c77485e0da7a4e000cc9229a07bc9dd31de",
+      "environment": "covtype_abrupt",
+      "method": "banditron",
+      "run_id": "ee354ebb697c080416bb",
+      "seed": 206
+    },
+    {
+      "config_hash": "f1d2ee288db3b4bd87f817d35956783b24d1428aa4b0f662d83ca19a3bae561c",
+      "environment": "covtype_abrupt",
+      "method": "banditron",
+      "run_id": "1fb5a53aad84269ee168",
+      "seed": 207
+    },
+    {
+      "config_hash": "2c1ddfaab4a8ae4d4bdd1fea1479d54a9609f7736e43b077d42e1f673131f177",
+      "environment": "covtype_abrupt",
+      "method": "banditron",
+      "run_id": "c414063295bd6b2cce6c",
+      "seed": 208
+    },
+    {
+      "config_hash": "0473324a06a0313ed57ca6379a4278a0ce2a6e9be6cd5c2722c7320ab15dc45c",
+      "environment": "covtype_abrupt",
+      "method": "banditron",
+      "run_id": "bfea23e4b31cc9c54820",
+      "seed": 209
+    }
+  ],
+  "horizon": 2500000,
+  "horizon_caveat": "2500000 rounds inferred from Figure 1, not explicitly stated in source text",
+  "inference": "Whole-seed paired percentile bootstrap, 10000 draws with seed 2026; descriptive intervals, no confirmatory significance family",
+  "methods": [
+    "nb3",
+    "nb2_original",
+    "linucb",
+    "linear_cts",
+    "banditron"
+  ],
+  "metrics": [
+    "cumulative perfect-label mistakes",
+    "accuracy over final 100000 rounds",
+    "paired method differences",
+    "source accuracy offset curve (approximate only)"
+  ],
+  "orchestration_script_sha256": "6f65ecd0965b620e650d9cdd21b8f0383b32a25baace69ba98e81550f24f4ebb",
+  "published_stationary_last_100k_accuracy": {
+    "banditron": 0.57,
+    "linear_cts": 0.73,
+    "linucb": 0.72,
+    "nb2_original": 0.76,
+    "nb3": 0.73
+  },
+  "reference_metric_caveat": "0.93*t minus observed reward is only a published-accuracy-offset proxy. Original classifier predictions are unavailable; it is not exact historical classifier regret.",
+  "resolved_configs_hash": "be50ac6251a69fa5fb5ae357f5bc248329fb0ad85b0be1ec575289b9a852d1f3",
+  "runner_sha256": "df8cc6c5a348bd9588fb9a4576726ce923b6c9583fa043047cb20261e995deab",
+  "runs": 100,
+  "seeds": [
+    200,
+    201,
+    202,
+    203,
+    204,
+    205,
+    206,
+    207,
+    208,
+    209
+  ],
+  "source_commit": "11fb4ae9ebd9a90e1e03a1999e5e6c50d7fd6fd4",
+  "source_contract_sha256": "20dcaff4d5bffdde831b4ffbff9ae6ce3ea97e8285734dfcf57756c25e81bced",
+  "source_pdf_sha256": "a24dba32c9b328aa0c97acc815f4447ac5a2b58d75328a61abe32f7af3ac1413",
+  "status": "frozen_before_reference_outcomes",
+  "stopping": "Complete all 100 runs, regardless of results; no outcome-based additions or exclusions",
+  "study": "Original-paper benchmark reproduction attempt, not new candidate selection",
+  "total_rounds": 250000000
+}

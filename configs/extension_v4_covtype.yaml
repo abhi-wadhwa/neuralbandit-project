@@ -1,0 +1,99 @@
+schema_version: 1
+experiment: extension_v4_direct_comparison
+track: extension
+seeds:
+- 8200
+- 8201
+- 8202
+- 8203
+- 8204
+- 8205
+- 8206
+- 8207
+- 8208
+- 8209
+- 8210
+- 8211
+- 8212
+- 8213
+- 8214
+- 8215
+- 8216
+- 8217
+- 8218
+- 8219
+horizon: 50000
+device: cpu
+threads_per_worker: 1
+environment:
+  name: covtype
+  family: stationary
+  data_dir: data/covtype
+  calibration_fraction: 0.1
+  preprocessing_seed: 42
+  drift_interval: 10000
+environments:
+- label: covtype_stationary_extension
+  family: stationary
+- label: covtype_abrupt_extension
+  family: abrupt
+agent:
+  name: neuralbandit2
+  action_exploration: 0.05
+  committee:
+    hidden_sizes:
+    - 1
+    - 5
+    - 25
+    - 50
+    - 100
+    learning_rates:
+    - 0.001
+    - 0.010000000000000002
+    - 0.1
+    hidden_bias: false
+    output_bias: false
+    bias_initialization: zero
+    loss: half_squared_error
+    loss_scale: 1.0
+    track_update_norms: true
+  selector:
+    kind: exp3
+    model_exploration: 0.1
+  selector_feedback: selected_model
+logging:
+  interval: 500
+  checkpoint_interval: 10000
+  diagnostics: true
+  full_round_trace: false
+variants:
+- label: nb2_original
+  overrides:
+    agent:
+      importance_weighting: conditional_behavior
+- label: v2_marginal
+  overrides:
+    agent:
+      importance_weighting: marginal_behavior
+- label: normalized_mse
+  overrides:
+    agent:
+      importance_weighting: normalized_marginal
+      committee:
+        loss: half_squared_error
+        loss_scale: 1.0
+        hidden_bias: false
+- label: unweighted_mse
+  overrides:
+    agent:
+      importance_weighting: none
+      committee:
+        loss: half_squared_error
+        loss_scale: 1.0
+        hidden_bias: false
+- label: linucb
+  overrides:
+    agent:
+      name: linucb
+      alpha: 1.0
+      fit_intercept: true

@@ -1,0 +1,7 @@
+{
+  "amendment": "artifacts\\reference_v4_execution_amendment.json",
+  "pid": 21460,
+  "started_at_utc": "2026-12-03T10:44:54.240234+00:00",
+  "status": "running",
+  "workers": 6
+}

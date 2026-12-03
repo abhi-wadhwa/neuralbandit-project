@@ -1,0 +1,8 @@
+﻿{
+    "output":  "runs/reference_v4",
+    "workers":  2,
+    "pid":  35784,
+    "plan":  "artifacts/reference_v4_plan.json",
+    "script":  "scripts/reference_v4_study.py",
+    "started_utc":  "2026-12-03T07:51:08.7214082Z"
+}

@@ -1,0 +1,38 @@
+{
+  "status": "scientific_per_seed_tables_match",
+  "study": "committee-confirmation",
+  "comparison": {
+    "rows": 160,
+    "maximum_absolute_numeric_difference": 0.0,
+    "tolerance": 1e-08,
+    "excluded_columns": [
+      "elapsed_seconds"
+    ],
+    "compared_columns": [
+      "environment",
+      "method",
+      "seed",
+      "run_id",
+      "horizon",
+      "reward",
+      "regret",
+      "reward_rate",
+      "regret_rate",
+      "cumulative_reward_auc_normalized",
+      "cumulative_regret_auc_normalized",
+      "first_quarter_reward_rate",
+      "last_quarter_reward_rate",
+      "first_quarter_regret_rate",
+      "last_quarter_regret_rate",
+      "quarter_rounds",
+      "committee_members",
+      "trainable_reward_parameters",
+      "prediction_mse",
+      "extreme_output_saturation"
+    ]
+  },
+  "published_table_sha256": "a19ee2abd3d7d109b1b0906a087ba67ec6439261fc7062fd53451d9f63033aed",
+  "actual_table_sha256": "a19ee2abd3d7d109b1b0906a087ba67ec6439261fc7062fd53451d9f63033aed",
+  "script_sha256": "da04f39c72708843778d2e3ea71ae840ef795336d88a9f92bedacaec780d3da8",
+  "scope": "Checks all per-seed scientific columns after the study's own analyzer. Timing and RSS are excluded. This does not recreate the historical execution provenance, compare every round, or validate a new scientific hypothesis."
+}

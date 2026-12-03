@@ -1,0 +1,33 @@
+{
+  "status": "passed",
+  "scope": "Synthetic scientific-state fixtures and copied operational-provenance rejection fixtures; no scientific experiments",
+  "checks": [
+    "valid deterministic metrics accepted",
+    "changed checkpoint code_hash rejected",
+    "changed checkpoint config_hash rejected",
+    "changed checkpoint run_id rejected",
+    "changed checkpoint seed rejected",
+    "checkpoint world mismatch rejected",
+    "absent accelerated provenance rejected",
+    "incomplete terminal execution segment rejected",
+    "partial checkpoint mislabeled full rejected",
+    "nonfinite reward rejected",
+    "cross-method paired-world mismatch rejected",
+    "valid partial snapshot has no final-window outcome",
+    "valid complete startup/transition provenance accepted",
+    "unvalidated thread setting rejected",
+    "missing historical environment receipt rejected",
+    "execution receipt path traversal rejected",
+    "failed equivalence evidence rejected despite refreshed hashes",
+    "broken transition process chain rejected",
+    "failed operational memory gate rejected",
+    "failed post-transition health receipt rejected",
+    "missing checkpoint advance rejected",
+    "unvalidated resource-hold checkpoint count rejected",
+    "single-worker restart without BelowNormal priority rejected",
+    "insufficient commit under amended operating rule rejected",
+    "unidentified in-process single worker rejected"
+  ],
+  "checker_sha256": "98818703c45654a0427f1a83a6e43ffccc9478a0b559996497bed3bc365bc146",
+  "test_script_sha256": "3236b637911c6a60010b36667daf402861596b404922a8b71c9ad6cf8d681e72"
+}

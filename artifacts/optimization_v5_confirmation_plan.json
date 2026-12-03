@@ -1,0 +1,1442 @@
+{
+  "schema_version": 1,
+  "phase": "confirmation",
+  "status": "frozen_before_phase_outcomes",
+  "declared_at_utc": "2026-12-03T08:07:47.403926+00:00",
+  "code_hash": "d8ea6a42b9a19d5cf1a067c226775260936c642d0a8bec5ee0e1f4a3c585c653",
+  "script_sha256": "f5bfd051c7d6c56a705a384820b56ed80c3d6b0b8532bd055cb2bd34dc1c7cb7",
+  "helper_sha256": "856ac92400fe3fe5383100203338c77d12fe61a216a3668fdd604c9442f43db3",
+  "config_sha256": "bf378afbf9dc844224fc164f637c28dae3d4d3e92cef3e8599d3e1047d9c37b1",
+  "original_config_sha256": "a8d616c944f2d75769abec255e1d45e040ce57b872b297b1868987fef7e26060",
+  "resolved_configs_hash": "d6960c806faf0251c849589a5d1900f9f6551007e332d96766a22732a52f1bad",
+  "records": [
+    {
+      "run_id": "eb336c521a7a751adbad",
+      "config_hash": "3bcbe5ab6b1d03129e0a953781063c511eaba08f84d00a284c982201359115d9",
+      "method": "full15_unweighted",
+      "environment": "synthetic_stationary_default",
+      "seed": 9100,
+      "horizon": 20000
+    },
+    {
+      "run_id": "b894f76d82268dd39ff2",
+      "config_hash": "dceeab4fadd91b42c52fbee96aa86fe51193772cb04a7817776e90017d004ca6",
+      "method": "full15_unweighted",
+      "environment": "synthetic_stationary_default",
+      "seed": 9101,
+      "horizon": 20000
+    },
+    {
+      "run_id": "88c4619fc1c07da2a603",
+      "config_hash": "21f9a8bc31330eb95a4eebe43ba6990cc46e61ef2311c2b473d684a0e9e4dd24",
+      "method": "full15_unweighted",
+      "environment": "synthetic_stationary_default",
+      "seed": 9102,
+      "horizon": 20000
+    },
+    {
+      "run_id": "1e811bfc80633c303190",
+      "config_hash": "0e88b5d2231a758e36e4ac6f309ecb0c6eb1ff9dfecd641f5c00fea671447136",
+      "method": "full15_unweighted",
+      "environment": "synthetic_stationary_default",
+      "seed": 9103,
+      "horizon": 20000
+    },
+    {
+      "run_id": "285a3be81560bc04e97b",
+      "config_hash": "00d80e1d5694cdd4222002e540e4d2c76af26845ca34c63c88d8945c75a5feb1",
+      "method": "full15_unweighted",
+      "environment": "synthetic_stationary_default",
+      "seed": 9104,
+      "horizon": 20000
+    },
+    {
+      "run_id": "634bc637f41d472d4b4e",
+      "config_hash": "b079ad8cb032e1725a3de3908e75db528a1ffcddd585591522329acb5238f1d0",
+      "method": "full15_unweighted",
+      "environment": "synthetic_stationary_default",
+      "seed": 9105,
+      "horizon": 20000
+    },
+    {
+      "run_id": "42907043396190d80e0c",
+      "config_hash": "8b3082f08331afef4b6d25e81ac64bfa9f6393941a4358f1d926d6fc671c3477",
+      "method": "full15_unweighted",
+      "environment": "synthetic_stationary_default",
+      "seed": 9106,
+      "horizon": 20000
+    },
+    {
+      "run_id": "87de6d882ba32a276b6b",
+      "config_hash": "42459d3535f6d15d6ecfd6c58f7f873707bb0c1933812b92bf4813d39b515804",
+      "method": "full15_unweighted",
+      "environment": "synthetic_stationary_default",
+      "seed": 9107,
+      "horizon": 20000
+    },
+    {
+      "run_id": "e4610866b47b0debfb74",
+      "config_hash": "6039a429bd10860ca77929616f265f020e8ee6af369847261f1aaac4acc3ccd7",
+      "method": "full15_unweighted",
+      "environment": "synthetic_stationary_default",
+      "seed": 9108,
+      "horizon": 20000
+    },
+    {
+      "run_id": "3a79771d17a5fc9bde4f",
+      "config_hash": "08be1258a71e42829e9faafa7a186aab79614d887608d6d2bfcf6c6d2b1e9e8e",
+      "method": "full15_unweighted",
+      "environment": "synthetic_stationary_default",
+      "seed": 9109,
+      "horizon": 20000
+    },
+    {
+      "run_id": "c3d4f13820e51af818b5",
+      "config_hash": "18180125e18f21b9f974a91fa030f24ea9b875f933fe72b2b3032522c7291762",
+      "method": "full15_unweighted",
+      "environment": "synthetic_stationary_high",
+      "seed": 9100,
+      "horizon": 20000
+    },
+    {
+      "run_id": "b601f3db7d81d7054014",
+      "config_hash": "cafabc900c2418593d6ed4b8d081ada48a9ddbb74ab23564f9c6f80572a7dc89",
+      "method": "full15_unweighted",
+      "environment": "synthetic_stationary_high",
+      "seed": 9101,
+      "horizon": 20000
+    },
+    {
+      "run_id": "8e0e68e2db51cf5b3c50",
+      "config_hash": "3604ecb6e0e4c09e0fc627b7d6880704772d1140c7010b18ca9f4f4f3ba0bb04",
+      "method": "full15_unweighted",
+      "environment": "synthetic_stationary_high",
+      "seed": 9102,
+      "horizon": 20000
+    },
+    {
+      "run_id": "cf8d09e9e5d690047002",
+      "config_hash": "554f5f9b21abddaee1d6cabc594df31264ed27a6c568ac6206baf35dbca04e34",
+      "method": "full15_unweighted",
+      "environment": "synthetic_stationary_high",
+      "seed": 9103,
+      "horizon": 20000
+    },
+    {
+      "run_id": "e124332b59724b1c22a4",
+      "config_hash": "87c54085e7c4a4dd1dc3a3f54bf43685a0418ebd9dc7ca62c74cd5bf957b7a21",
+      "method": "full15_unweighted",
+      "environment": "synthetic_stationary_high",
+      "seed": 9104,
+      "horizon": 20000
+    },
+    {
+      "run_id": "5962126f58b89310c22d",
+      "config_hash": "591457687684db2d7a02714b47d0565c7366f93e2fa3eac330e6bfb404f403ff",
+      "method": "full15_unweighted",
+      "environment": "synthetic_stationary_high",
+      "seed": 9105,
+      "horizon": 20000
+    },
+    {
+      "run_id": "6669870cbbd780f2a47a",
+      "config_hash": "dc858dd3b1c947fb9b8f00e6a5fd7f40ad02c6a792894bef9f4f454608a81627",
+      "method": "full15_unweighted",
+      "environment": "synthetic_stationary_high",
+      "seed": 9106,
+      "horizon": 20000
+    },
+    {
+      "run_id": "73351ff867fe7aee0018",
+      "config_hash": "fbf2d336e167fa185948c047c4ff0761c32fb9a0b1460af8008266364a05cdf1",
+      "method": "full15_unweighted",
+      "environment": "synthetic_stationary_high",
+      "seed": 9107,
+      "horizon": 20000
+    },
+    {
+      "run_id": "5b5ea2b32bc34bb916e5",
+      "config_hash": "609f5a00372b796e94b76c19b0d1d632cc45aa07f8f4836a9c0e7555caf64f51",
+      "method": "full15_unweighted",
+      "environment": "synthetic_stationary_high",
+      "seed": 9108,
+      "horizon": 20000
+    },
+    {
+      "run_id": "52f709d358a7866a4499",
+      "config_hash": "c4bc3ad2d17b1cbcd66e3e110fbbc818ca78d34b03205141c32d25e14833ed55",
+      "method": "full15_unweighted",
+      "environment": "synthetic_stationary_high",
+      "seed": 9109,
+      "horizon": 20000
+    },
+    {
+      "run_id": "32d00de802dee1cfc6ca",
+      "config_hash": "10b8d1d8f4f3fec93b1179223fada1dd63506c1199d62238b9e93de6f4cae0c7",
+      "method": "full15_unweighted",
+      "environment": "synthetic_irregular_default",
+      "seed": 9100,
+      "horizon": 20000
+    },
+    {
+      "run_id": "4f0ec3a2d65cdefd2892",
+      "config_hash": "421c23d4adf881842c214ce8e9acc1ca44900095b51d00b2800aa9727d1ceb89",
+      "method": "full15_unweighted",
+      "environment": "synthetic_irregular_default",
+      "seed": 9101,
+      "horizon": 20000
+    },
+    {
+      "run_id": "7b6a1fae90f8798f5bb6",
+      "config_hash": "5d642d33fab3c9475bc3ae5fdd3ac9cc36b72befca877f16f3178b1da419976a",
+      "method": "full15_unweighted",
+      "environment": "synthetic_irregular_default",
+      "seed": 9102,
+      "horizon": 20000
+    },
+    {
+      "run_id": "551946abe9a15012a0d9",
+      "config_hash": "452b2505ab77095e515fb6bc5ac8d92724bf137e67544f00ecad766cd215b3b3",
+      "method": "full15_unweighted",
+      "environment": "synthetic_irregular_default",
+      "seed": 9103,
+      "horizon": 20000
+    },
+    {
+      "run_id": "69e7e249b0c7b96d6088",
+      "config_hash": "d7d1af67d31d027cd495c2fec73f81f373b625ef715504081f38f8bdfddcd5cc",
+      "method": "full15_unweighted",
+      "environment": "synthetic_irregular_default",
+      "seed": 9104,
+      "horizon": 20000
+    },
+    {
+      "run_id": "610e8d2efad53735d324",
+      "config_hash": "ee8980ae7b3d5e04f37a1fd788d1a5a2df03df29bd14602c637729463b89fbdf",
+      "method": "full15_unweighted",
+      "environment": "synthetic_irregular_default",
+      "seed": 9105,
+      "horizon": 20000
+    },
+    {
+      "run_id": "a0c71853461641d1af60",
+      "config_hash": "812efa985de00c05eeefa0ae43795d4454771fc8376255b670ad01f13e6ff2ba",
+      "method": "full15_unweighted",
+      "environment": "synthetic_irregular_default",
+      "seed": 9106,
+      "horizon": 20000
+    },
+    {
+      "run_id": "17b353529ed42bb37402",
+      "config_hash": "100638d9c310180483557a1a8c0a40aa50ddce66ff88cd9bbb613178fc6b8c18",
+      "method": "full15_unweighted",
+      "environment": "synthetic_irregular_default",
+      "seed": 9107,
+      "horizon": 20000
+    },
+    {
+      "run_id": "2bd44d20acdd00b266c3",
+      "config_hash": "d7d51301547a3bac49b2a006529264cd9fda9bacf988e959031759657a94a69a",
+      "method": "full15_unweighted",
+      "environment": "synthetic_irregular_default",
+      "seed": 9108,
+      "horizon": 20000
+    },
+    {
+      "run_id": "ee09d1c6e1ff42d476c3",
+      "config_hash": "8f4a67638accbc68ed1d8415cb1f9068900b06b4c73c99bb97b893813afe0f88",
+      "method": "full15_unweighted",
+      "environment": "synthetic_irregular_default",
+      "seed": 9109,
+      "horizon": 20000
+    },
+    {
+      "run_id": "2a03aad8e93c04b610ea",
+      "config_hash": "f2857590a230bd5fef72f7b923505158c14926d8d862d82a0f94c049d6227081",
+      "method": "full15_unweighted",
+      "environment": "synthetic_irregular_high",
+      "seed": 9100,
+      "horizon": 20000
+    },
+    {
+      "run_id": "998cb07e91d79f965f70",
+      "config_hash": "f5345abaaaa1c797667d18ed0c4c0a691f35dff102fb8f06715474edca96032c",
+      "method": "full15_unweighted",
+      "environment": "synthetic_irregular_high",
+      "seed": 9101,
+      "horizon": 20000
+    },
+    {
+      "run_id": "fb9aa63b8b385a100dec",
+      "config_hash": "5f059752372b228a4028e12a56fbc636c2748320dd8e8c5a0e5385965c15562b",
+      "method": "full15_unweighted",
+      "environment": "synthetic_irregular_high",
+      "seed": 9102,
+      "horizon": 20000
+    },
+    {
+      "run_id": "1b09a5bd22334528e255",
+      "config_hash": "7eb9d1f4b4990e868670c48d0180ebc5337a6f8ee88ad724be97795fe79c3f56",
+      "method": "full15_unweighted",
+      "environment": "synthetic_irregular_high",
+      "seed": 9103,
+      "horizon": 20000
+    },
+    {
+      "run_id": "58a3f2c4a115656fe6c4",
+      "config_hash": "f82c92a99b18fa59496d2be65ccc96cd0902392c848d1bcd9a1ef734fe5fe742",
+      "method": "full15_unweighted",
+      "environment": "synthetic_irregular_high",
+      "seed": 9104,
+      "horizon": 20000
+    },
+    {
+      "run_id": "b0ed99c158b95ce72fde",
+      "config_hash": "8ae0781029403987ccec6ed63ebfd5cdf2597524bf8a90716d7687cb1dc72087",
+      "method": "full15_unweighted",
+      "environment": "synthetic_irregular_high",
+      "seed": 9105,
+      "horizon": 20000
+    },
+    {
+      "run_id": "a845284cafffc2a09a94",
+      "config_hash": "e4390f4144e0496bf7907542b79f76abddec73ecd43843f81f564fac3cffde06",
+      "method": "full15_unweighted",
+      "environment": "synthetic_irregular_high",
+      "seed": 9106,
+      "horizon": 20000
+    },
+    {
+      "run_id": "724f4ec13cc9e5859bbe",
+      "config_hash": "31f6d6bb4fe5b34058ce8b0e31ec98cd65ee65e9f048ea26ccdc493de088d073",
+      "method": "full15_unweighted",
+      "environment": "synthetic_irregular_high",
+      "seed": 9107,
+      "horizon": 20000
+    },
+    {
+      "run_id": "2f1e0d1b383cb785864b",
+      "config_hash": "1d1458f2eccd968e8f598f8ac85b4bf81266ea7329d2e2e2e224a95b1a446d0a",
+      "method": "full15_unweighted",
+      "environment": "synthetic_irregular_high",
+      "seed": 9108,
+      "horizon": 20000
+    },
+    {
+      "run_id": "ba78c1e129463d9c7fe4",
+      "config_hash": "18a565fae948dfe002185ce8b88de71904f5ef6baa561f1408f744d357455ea1",
+      "method": "full15_unweighted",
+      "environment": "synthetic_irregular_high",
+      "seed": 9109,
+      "horizon": 20000
+    },
+    {
+      "run_id": "d9f9c5309bee062e64f4",
+      "config_hash": "33ed75107ebda0da16812db41e46c9f3c125482bfb711a8af2d178f8263e61f4",
+      "method": "three_rates",
+      "environment": "synthetic_stationary_default",
+      "seed": 9100,
+      "horizon": 20000
+    },
+    {
+      "run_id": "72317b29156011fca7df",
+      "config_hash": "40bf193485f3beb97c6e6e4706e517f52c4674f32946ce6ff1dd966d95ca133b",
+      "method": "three_rates",
+      "environment": "synthetic_stationary_default",
+      "seed": 9101,
+      "horizon": 20000
+    },
+    {
+      "run_id": "c08433d4d286fd05c551",
+      "config_hash": "1b2052350b7b22e7520edcb0b23c96230fba7fb3fa0ae75e016038c41d609798",
+      "method": "three_rates",
+      "environment": "synthetic_stationary_default",
+      "seed": 9102,
+      "horizon": 20000
+    },
+    {
+      "run_id": "994f309694ab520ac8f9",
+      "config_hash": "916fbc38f84f2e59bc51debb210ec2961ae6bbbd3e8f6e110198e6d489962e2c",
+      "method": "three_rates",
+      "environment": "synthetic_stationary_default",
+      "seed": 9103,
+      "horizon": 20000
+    },
+    {
+      "run_id": "1eee3a7cd875dd5f6227",
+      "config_hash": "830d5a92d151d68046d3f57d4f53f24cbf180fc0df93c066774ed227d9d6b829",
+      "method": "three_rates",
+      "environment": "synthetic_stationary_default",
+      "seed": 9104,
+      "horizon": 20000
+    },
+    {
+      "run_id": "823f3523f68e8d3b356d",
+      "config_hash": "f64e29eaad29e90a0ac52c4752547d3a4907e38b877b3bcd387e789201d3adfd",
+      "method": "three_rates",
+      "environment": "synthetic_stationary_default",
+      "seed": 9105,
+      "horizon": 20000
+    },
+    {
+      "run_id": "289e6702fb673703036c",
+      "config_hash": "cf4b05a6ea2742b6bc309552b1b27691d7003f53a4492f94822113059b86c229",
+      "method": "three_rates",
+      "environment": "synthetic_stationary_default",
+      "seed": 9106,
+      "horizon": 20000
+    },
+    {
+      "run_id": "93846a6b98d9c8c3f2d3",
+      "config_hash": "00ad36a27eb36e14a1cd22e57cb0cb3e3cd57210fb37ae99d092fae7013d783e",
+      "method": "three_rates",
+      "environment": "synthetic_stationary_default",
+      "seed": 9107,
+      "horizon": 20000
+    },
+    {
+      "run_id": "b45b08b9dce65d8828ef",
+      "config_hash": "250050b9daa44b40e1bd63d1961ea51bade4b6aca1b791829dcc7309fd244c4f",
+      "method": "three_rates",
+      "environment": "synthetic_stationary_default",
+      "seed": 9108,
+      "horizon": 20000
+    },
+    {
+      "run_id": "86444e333a28a6d1cb7e",
+      "config_hash": "aec81d5b288574e25353af3e33b1e448f91628b2e2036eb0b9ec24c202925bba",
+      "method": "three_rates",
+      "environment": "synthetic_stationary_default",
+      "seed": 9109,
+      "horizon": 20000
+    },
+    {
+      "run_id": "58ef23999f0372861a5e",
+      "config_hash": "26f991e8ad2e82ed1d825d08152b46539f8abf111b430f7d79a6e4103478a46e",
+      "method": "three_rates",
+      "environment": "synthetic_stationary_high",
+      "seed": 9100,
+      "horizon": 20000
+    },
+    {
+      "run_id": "693d01cdd8ab91a4fbd6",
+      "config_hash": "6c7ea3ac684679b99dfd4650fb5b7087ca45675e9249a427a09a543d65d2faea",
+      "method": "three_rates",
+      "environment": "synthetic_stationary_high",
+      "seed": 9101,
+      "horizon": 20000
+    },
+    {
+      "run_id": "66ed74f6eeb6befa4b7a",
+      "config_hash": "bee2152e0a4061a2d29f0fbc772b3b6d8889b664247fd7a4537a937563888ec7",
+      "method": "three_rates",
+      "environment": "synthetic_stationary_high",
+      "seed": 9102,
+      "horizon": 20000
+    },
+    {
+      "run_id": "d7138f1e77d3cbad9b2d",
+      "config_hash": "d2a7c7a360e37d6a3afd73e77cafc81ca274310654d6cd1dab48bf6f903101a1",
+      "method": "three_rates",
+      "environment": "synthetic_stationary_high",
+      "seed": 9103,
+      "horizon": 20000
+    },
+    {
+      "run_id": "a081bfc4ed2c780aae8c",
+      "config_hash": "5766bda7a010668dab0cf08128a2106514020b130393f4846803d3242f078c4f",
+      "method": "three_rates",
+      "environment": "synthetic_stationary_high",
+      "seed": 9104,
+      "horizon": 20000
+    },
+    {
+      "run_id": "9524757052bfb1020d57",
+      "config_hash": "18b79111c7fb34da9ab7718c586ebc95dd09e687eac6f76e1f25bda1313b802a",
+      "method": "three_rates",
+      "environment": "synthetic_stationary_high",
+      "seed": 9105,
+      "horizon": 20000
+    },
+    {
+      "run_id": "818d22b3888af92ed5dc",
+      "config_hash": "07454099846165caf483e30e9be146579d32a0ba3dbfcd3df6696a17c78da78c",
+      "method": "three_rates",
+      "environment": "synthetic_stationary_high",
+      "seed": 9106,
+      "horizon": 20000
+    },
+    {
+      "run_id": "722bb46ced63a22da1dc",
+      "config_hash": "568f973eddf67761a4a6aae927d58715c09c587e47e6f17f74be32b7ce518cf9",
+      "method": "three_rates",
+      "environment": "synthetic_stationary_high",
+      "seed": 9107,
+      "horizon": 20000
+    },
+    {
+      "run_id": "d2f109883873aec526bd",
+      "config_hash": "c22ea6fa087d813f4d3b0fc0bd43aadb89e4693a75fa8058750a2a059c8b1877",
+      "method": "three_rates",
+      "environment": "synthetic_stationary_high",
+      "seed": 9108,
+      "horizon": 20000
+    },
+    {
+      "run_id": "9022de18fa9da062415c",
+      "config_hash": "bbff6d6f775ce111e87cf34d19f969b130f288e00d993bd870401293bef2f04e",
+      "method": "three_rates",
+      "environment": "synthetic_stationary_high",
+      "seed": 9109,
+      "horizon": 20000
+    },
+    {
+      "run_id": "992e36916a2af88776ad",
+      "config_hash": "dff15a433ea3459e8e86894b129cd70d176f3d9896d8ab28af42245449cc6f9d",
+      "method": "three_rates",
+      "environment": "synthetic_irregular_default",
+      "seed": 9100,
+      "horizon": 20000
+    },
+    {
+      "run_id": "cb7c56c4040e184614aa",
+      "config_hash": "d6dec672e3325b8cdb57f872485955df624abb8274ced62b0b919d9d48e248e8",
+      "method": "three_rates",
+      "environment": "synthetic_irregular_default",
+      "seed": 9101,
+      "horizon": 20000
+    },
+    {
+      "run_id": "0d600e20e8a627519581",
+      "config_hash": "9b67cb9535f13a3ef056345f1f5ca0c50d57d26f737e8be54d209c334a01fbbb",
+      "method": "three_rates",
+      "environment": "synthetic_irregular_default",
+      "seed": 9102,
+      "horizon": 20000
+    },
+    {
+      "run_id": "0b4ff5e90ed27d735112",
+      "config_hash": "58fc6c9e53ebb98d45bf3a430b6ae48dac454e0fbfd877906ba5ea109b93660e",
+      "method": "three_rates",
+      "environment": "synthetic_irregular_default",
+      "seed": 9103,
+      "horizon": 20000
+    },
+    {
+      "run_id": "810e262f958d4950cc7f",
+      "config_hash": "17b93dcdf49d1be27d706a009c3508a66d91933d4341fc798ba655f6ae552e36",
+      "method": "three_rates",
+      "environment": "synthetic_irregular_default",
+      "seed": 9104,
+      "horizon": 20000
+    },
+    {
+      "run_id": "a3aa4d490d0225e8bd64",
+      "config_hash": "fb4ada876af44388f6e5dce307e3d70a019b10c1d44530672097b45358292877",
+      "method": "three_rates",
+      "environment": "synthetic_irregular_default",
+      "seed": 9105,
+      "horizon": 20000
+    },
+    {
+      "run_id": "432800e3c78073cc4714",
+      "config_hash": "7353641858af72a8e01a2a2500b6b6a1026909880e0d51746f3a68cf99e79e68",
+      "method": "three_rates",
+      "environment": "synthetic_irregular_default",
+      "seed": 9106,
+      "horizon": 20000
+    },
+    {
+      "run_id": "e76b9417728bb319a20f",
+      "config_hash": "023b62d24a14895e308f064ecdd69be2d722328ec0b010f6a41546d7c7d217c8",
+      "method": "three_rates",
+      "environment": "synthetic_irregular_default",
+      "seed": 9107,
+      "horizon": 20000
+    },
+    {
+      "run_id": "a609a75f94b6c902a62c",
+      "config_hash": "c7c80ad9be5738a8af348daaa53b817299124b28937d40bb68079db9b5ff10a6",
+      "method": "three_rates",
+      "environment": "synthetic_irregular_default",
+      "seed": 9108,
+      "horizon": 20000
+    },
+    {
+      "run_id": "9a2f29b836ba4fd6fa15",
+      "config_hash": "7eb9478cfcfcbb156d5c5f5c375bf45982f1c433d366ccbacf743700be58f401",
+      "method": "three_rates",
+      "environment": "synthetic_irregular_default",
+      "seed": 9109,
+      "horizon": 20000
+    },
+    {
+      "run_id": "624f82d232cec61262f6",
+      "config_hash": "889a698c04f751e684757e2bb26b63dda358ef6a2fd6b2d320f76acec32b6045",
+      "method": "three_rates",
+      "environment": "synthetic_irregular_high",
+      "seed": 9100,
+      "horizon": 20000
+    },
+    {
+      "run_id": "87408582b215eba03fb9",
+      "config_hash": "33c99eff41c09e54a9eb24c40ac0f5a5f56b018289e3fe886f1f8819741cc898",
+      "method": "three_rates",
+      "environment": "synthetic_irregular_high",
+      "seed": 9101,
+      "horizon": 20000
+    },
+    {
+      "run_id": "d22e5cf5d456636a8c41",
+      "config_hash": "348f2b9654ca2ea3045697ed6d54201e435d28f230f181a507dd7fb3c95bff3f",
+      "method": "three_rates",
+      "environment": "synthetic_irregular_high",
+      "seed": 9102,
+      "horizon": 20000
+    },
+    {
+      "run_id": "fff0e7f1df81dd39e587",
+      "config_hash": "c09122b2fde08626a18fbd1162ba52bff59612ead66ffdfc8c37bc382ac1bd78",
+      "method": "three_rates",
+      "environment": "synthetic_irregular_high",
+      "seed": 9103,
+      "horizon": 20000
+    },
+    {
+      "run_id": "f76cc46162f844677b0a",
+      "config_hash": "bcf45d8f685420cf5556dabe1a2a91bbb2fac2e7776bc3b6695c465556ddf4f0",
+      "method": "three_rates",
+      "environment": "synthetic_irregular_high",
+      "seed": 9104,
+      "horizon": 20000
+    },
+    {
+      "run_id": "a99291b6756387c0fdb2",
+      "config_hash": "011dca99b60058896fe6b3a23ef0fa19a2a938529b1b59c1df85b75a54bbcdf1",
+      "method": "three_rates",
+      "environment": "synthetic_irregular_high",
+      "seed": 9105,
+      "horizon": 20000
+    },
+    {
+      "run_id": "5c8ec137f52d9f6452e4",
+      "config_hash": "d5a71774591cb834f989a563f7f02f810334bf55fb950d8cd0304f29622b710a",
+      "method": "three_rates",
+      "environment": "synthetic_irregular_high",
+      "seed": 9106,
+      "horizon": 20000
+    },
+    {
+      "run_id": "04d399fd18f28118851f",
+      "config_hash": "b5008f2d458789fd5e8849fbc9da46255ae4427203bf7b085d181abdd48c7ee1",
+      "method": "three_rates",
+      "environment": "synthetic_irregular_high",
+      "seed": 9107,
+      "horizon": 20000
+    },
+    {
+      "run_id": "bcd8f365605f355f56d7",
+      "config_hash": "29378af4b1ac83ba547a9b7be82b8bfed4d74b8a19a64d98171ad670c0b1c3cb",
+      "method": "three_rates",
+      "environment": "synthetic_irregular_high",
+      "seed": 9108,
+      "horizon": 20000
+    },
+    {
+      "run_id": "265700d4f483132f11e6",
+      "config_hash": "192173b5d8cd86c981052b7cfccb65f47db5ad8db9d8ad9c2436d7f94b6ea0f9",
+      "method": "three_rates",
+      "environment": "synthetic_irregular_high",
+      "seed": 9109,
+      "horizon": 20000
+    },
+    {
+      "run_id": "8ed2450dec585d8565e4",
+      "config_hash": "361f0e8d4b680f09dea9d0765190f5abc0c6e303947f330e8a8b1f0c11b4b97a",
+      "method": "nb2_original_matched",
+      "environment": "synthetic_stationary_default",
+      "seed": 9100,
+      "horizon": 20000
+    },
+    {
+      "run_id": "cefa1a76adb7a2041550",
+      "config_hash": "6bc0c600299a8fee392268fe58ac5aa2f472245ac73bfe453d9ec9ea16968768",
+      "method": "nb2_original_matched",
+      "environment": "synthetic_stationary_default",
+      "seed": 9101,
+      "horizon": 20000
+    },
+    {
+      "run_id": "d60e1686b8bd22a042ef",
+      "config_hash": "69e3df904a5eaca3fa6739170c4dc492133e549e5517920cb250eb39938d71ce",
+      "method": "nb2_original_matched",
+      "environment": "synthetic_stationary_default",
+      "seed": 9102,
+      "horizon": 20000
+    },
+    {
+      "run_id": "48dc6a03e92dea774e67",
+      "config_hash": "c9bce89d13ad49db813862409f3c048cb6a9a0fe1e14291d5602fece304c0783",
+      "method": "nb2_original_matched",
+      "environment": "synthetic_stationary_default",
+      "seed": 9103,
+      "horizon": 20000
+    },
+    {
+      "run_id": "017ca1907f053d32824f",
+      "config_hash": "3ff7b1ae6c6230979562cf329526fc45b1972a23a3ebf883fe4c60cfac1d2ebf",
+      "method": "nb2_original_matched",
+      "environment": "synthetic_stationary_default",
+      "seed": 9104,
+      "horizon": 20000
+    },
+    {
+      "run_id": "eb9c9784f88a986fff1c",
+      "config_hash": "9f22f6c4f523618bde3f4c12f464ca668ee69c1436c09e0ec4eb019f5b11af06",
+      "method": "nb2_original_matched",
+      "environment": "synthetic_stationary_default",
+      "seed": 9105,
+      "horizon": 20000
+    },
+    {
+      "run_id": "cd1d6ce3c66341e340f9",
+      "config_hash": "45439206714c83b92ee27cac64f41c2d8e376663c7332bdb4335aaefb89523e2",
+      "method": "nb2_original_matched",
+      "environment": "synthetic_stationary_default",
+      "seed": 9106,
+      "horizon": 20000
+    },
+    {
+      "run_id": "6194d181ca4ed7dda37a",
+      "config_hash": "bb976411acc5995f538195a806e0c55acf9eb0ed1174c382fed1ebec7d2a8249",
+      "method": "nb2_original_matched",
+      "environment": "synthetic_stationary_default",
+      "seed": 9107,
+      "horizon": 20000
+    },
+    {
+      "run_id": "2d0f7cd767e2192a3e2d",
+      "config_hash": "b29ef02dcbc64ccf349de189e73dcdf16c25605feb628d54835a57c24de05b4b",
+      "method": "nb2_original_matched",
+      "environment": "synthetic_stationary_default",
+      "seed": 9108,
+      "horizon": 20000
+    },
+    {
+      "run_id": "817ab42428caaa37e52e",
+      "config_hash": "b11d9eaee2b679791a9789bb08b7ac66c816828c21e3b7c8a6c5c95560e3b797",
+      "method": "nb2_original_matched",
+      "environment": "synthetic_stationary_default",
+      "seed": 9109,
+      "horizon": 20000
+    },
+    {
+      "run_id": "701f2271bf5d565f58e7",
+      "config_hash": "1891d9cc3829efb574b5ca1b3f79543e7d2696c2f96ce24997010a133d6ba517",
+      "method": "nb2_original_matched",
+      "environment": "synthetic_stationary_high",
+      "seed": 9100,
+      "horizon": 20000
+    },
+    {
+      "run_id": "9522b942f0c7ab45a228",
+      "config_hash": "f5e398e0c4ca23e844775290786b7af45ce2a3255357abd372d33df22ef1e131",
+      "method": "nb2_original_matched",
+      "environment": "synthetic_stationary_high",
+      "seed": 9101,
+      "horizon": 20000
+    },
+    {
+      "run_id": "3776a5c97d6c7279083c",
+      "config_hash": "ea65242cc1015f8f2adb99d3b5f55eb5686d73980cea4de8c3939ffa4ecf10dc",
+      "method": "nb2_original_matched",
+      "environment": "synthetic_stationary_high",
+      "seed": 9102,
+      "horizon": 20000
+    },
+    {
+      "run_id": "ec494cfe8a7c5cc06652",
+      "config_hash": "0c4eb0f15aa7b5fcb8f9516675a86909391f742bee0883be0bcdce69b5369657",
+      "method": "nb2_original_matched",
+      "environment": "synthetic_stationary_high",
+      "seed": 9103,
+      "horizon": 20000
+    },
+    {
+      "run_id": "e1915731abacc80fa69f",
+      "config_hash": "81fe316e9b019bfe3678d2974af27ec110596e41e5f265f240366a09b8da0213",
+      "method": "nb2_original_matched",
+      "environment": "synthetic_stationary_high",
+      "seed": 9104,
+      "horizon": 20000
+    },
+    {
+      "run_id": "543091370cee7b0cbb3f",
+      "config_hash": "1626d30eeed55d937717517b777d29516f78a1fa58ef9f89cc8ab914e73acaf3",
+      "method": "nb2_original_matched",
+      "environment": "synthetic_stationary_high",
+      "seed": 9105,
+      "horizon": 20000
+    },
+    {
+      "run_id": "f5401ac42bc7d44bb556",
+      "config_hash": "12ddc04aa523d2181ac869018fdd5b734693b705d749a6e02ce0f8b2bd07ade3",
+      "method": "nb2_original_matched",
+      "environment": "synthetic_stationary_high",
+      "seed": 9106,
+      "horizon": 20000
+    },
+    {
+      "run_id": "00172809868485dbeaab",
+      "config_hash": "a1ae2d13cee0de69953ccca1b762417ad052b0289ec4e3dc9061cf329192b253",
+      "method": "nb2_original_matched",
+      "environment": "synthetic_stationary_high",
+      "seed": 9107,
+      "horizon": 20000
+    },
+    {
+      "run_id": "b0f91c96e1f1f5c502c9",
+      "config_hash": "e673d78ceac775e105b6b6924cc3b7804e973ecbb782dec2ba06cbe3ea8300fe",
+      "method": "nb2_original_matched",
+      "environment": "synthetic_stationary_high",
+      "seed": 9108,
+      "horizon": 20000
+    },
+    {
+      "run_id": "ebbda2a1a02296eb2376",
+      "config_hash": "61a00c0b90258ca787e9244544efec23c489d88b78fa3644bf3649480977317e",
+      "method": "nb2_original_matched",
+      "environment": "synthetic_stationary_high",
+      "seed": 9109,
+      "horizon": 20000
+    },
+    {
+      "run_id": "49a6607575d4ff708f50",
+      "config_hash": "3d7b11f0a98defe62e62c722f09274dd5bc6247e054c83830aab35f2142f4067",
+      "method": "nb2_original_matched",
+      "environment": "synthetic_irregular_default",
+      "seed": 9100,
+      "horizon": 20000
+    },
+    {
+      "run_id": "5b1e8eb3ca1e53e2362b",
+      "config_hash": "07e5ab753ba780b32266071b99e6c760adf1e97b0fefeea5ed91f2598ef370ba",
+      "method": "nb2_original_matched",
+      "environment": "synthetic_irregular_default",
+      "seed": 9101,
+      "horizon": 20000
+    },
+    {
+      "run_id": "93815e9c9e215505eee4",
+      "config_hash": "36a5013417f0d7f1a018edab6491c047f2264d356c6f1400e558348faaa0795f",
+      "method": "nb2_original_matched",
+      "environment": "synthetic_irregular_default",
+      "seed": 9102,
+      "horizon": 20000
+    },
+    {
+      "run_id": "3a653049c938e3ef5021",
+      "config_hash": "198822ffe99295b950df72db50983dc636bce4b9d08248cfcb2d8c2a89c7bb8b",
+      "method": "nb2_original_matched",
+      "environment": "synthetic_irregular_default",
+      "seed": 9103,
+      "horizon": 20000
+    },
+    {
+      "run_id": "d40fbe432ae0432e77f9",
+      "config_hash": "217d3458560ac91ed81783977fe80bbfdc5a7c047eeae023a3c4472bbfdf1045",
+      "method": "nb2_original_matched",
+      "environment": "synthetic_irregular_default",
+      "seed": 9104,
+      "horizon": 20000
+    },
+    {
+      "run_id": "96b67514ecb88706e96c",
+      "config_hash": "2c23ac089cab7a296a14bdc593ec8792ad48753de3a6ab0452c807b1c54f9cb1",
+      "method": "nb2_original_matched",
+      "environment": "synthetic_irregular_default",
+      "seed": 9105,
+      "horizon": 20000
+    },
+    {
+      "run_id": "493c267f071e2802a776",
+      "config_hash": "523b228805b81bbdf8f691101d676c1288106b142b4972c903ff41a49303fddc",
+      "method": "nb2_original_matched",
+      "environment": "synthetic_irregular_default",
+      "seed": 9106,
+      "horizon": 20000
+    },
+    {
+      "run_id": "f35149948569bc8e6069",
+      "config_hash": "40e13493b53ca1a514c549ed64e6c92cc7bb6b5ad430e95b5c60f9761531cc93",
+      "method": "nb2_original_matched",
+      "environment": "synthetic_irregular_default",
+      "seed": 9107,
+      "horizon": 20000
+    },
+    {
+      "run_id": "aabe16c2b389df6d1232",
+      "config_hash": "e1d04cfcecaa175e71fed6d98746ccd9141637f70e993d0164871ab6f7d1357f",
+      "method": "nb2_original_matched",
+      "environment": "synthetic_irregular_default",
+      "seed": 9108,
+      "horizon": 20000
+    },
+    {
+      "run_id": "def892ee34798ec26a8d",
+      "config_hash": "7bb671033df6434e3be40f2c9c9bec8fead83847e40d9c85c8b1dcb7fd0c6c84",
+      "method": "nb2_original_matched",
+      "environment": "synthetic_irregular_default",
+      "seed": 9109,
+      "horizon": 20000
+    },
+    {
+      "run_id": "06d2f5e15d7e483a5113",
+      "config_hash": "66411dfbbba10c647b79a899386dafb8129d0632bb2cfe9f4f5007bc0cdcb9f7",
+      "method": "nb2_original_matched",
+      "environment": "synthetic_irregular_high",
+      "seed": 9100,
+      "horizon": 20000
+    },
+    {
+      "run_id": "b643bb23c78184a0b670",
+      "config_hash": "c1b308b30234b66d1e886aa3864163252e5215898f42531cc9ece95893bd6a82",
+      "method": "nb2_original_matched",
+      "environment": "synthetic_irregular_high",
+      "seed": 9101,
+      "horizon": 20000
+    },
+    {
+      "run_id": "26d00d6514e96f755901",
+      "config_hash": "61b026b11fe4e506db5eb3fd7fb9bd4e780aa83b002b49c0ffce0d77d7af294a",
+      "method": "nb2_original_matched",
+      "environment": "synthetic_irregular_high",
+      "seed": 9102,
+      "horizon": 20000
+    },
+    {
+      "run_id": "7368baa7dfa6b6b2c7a5",
+      "config_hash": "05d598fa19db7fbe5b073c2ce13677516387e5234552450fd18a6d41e1d80abd",
+      "method": "nb2_original_matched",
+      "environment": "synthetic_irregular_high",
+      "seed": 9103,
+      "horizon": 20000
+    },
+    {
+      "run_id": "e3ebf0ad288fbad4f0b7",
+      "config_hash": "5c5c51bb6db9ca0642b66e5e54e5a1880535277d6bab1d46efffe25a5322277b",
+      "method": "nb2_original_matched",
+      "environment": "synthetic_irregular_high",
+      "seed": 9104,
+      "horizon": 20000
+    },
+    {
+      "run_id": "b5ee5606cc99b1792f6f",
+      "config_hash": "10071ed25a126b97537551674820b4d80eaba070d56e493ba00a0ea85a96015c",
+      "method": "nb2_original_matched",
+      "environment": "synthetic_irregular_high",
+      "seed": 9105,
+      "horizon": 20000
+    },
+    {
+      "run_id": "b537d0aa04cb9fa5fadf",
+      "config_hash": "d035185f002d9243072e5e74eaaf2b64e93b14ddeb96f4c0455df914e995fbcf",
+      "method": "nb2_original_matched",
+      "environment": "synthetic_irregular_high",
+      "seed": 9106,
+      "horizon": 20000
+    },
+    {
+      "run_id": "50aba47a6cd238180f50",
+      "config_hash": "de44f9b39fa79cd74501ecbb49926832a46671c7d8f68f882dba89b9d4319e04",
+      "method": "nb2_original_matched",
+      "environment": "synthetic_irregular_high",
+      "seed": 9107,
+      "horizon": 20000
+    },
+    {
+      "run_id": "be608ee3519fe0f97d3e",
+      "config_hash": "ca58c18a7eaa6c6cbfa9532bd4daf059a4e7ba2b14cd7cdf32871b0b697f4a93",
+      "method": "nb2_original_matched",
+      "environment": "synthetic_irregular_high",
+      "seed": 9108,
+      "horizon": 20000
+    },
+    {
+      "run_id": "f5553d5aa7807aec9316",
+      "config_hash": "5082dbe173c8fa5dc518dcf128db2f358740c8199120ebcc47fd8d1e4063f8e1",
+      "method": "nb2_original_matched",
+      "environment": "synthetic_irregular_high",
+      "seed": 9109,
+      "horizon": 20000
+    },
+    {
+      "run_id": "d632fcfe58fd071ade4a",
+      "config_hash": "b826a40591c0338a752988b159caf5b1f01cabdd31254654ea77e5612e03ddd6",
+      "method": "linucb",
+      "environment": "synthetic_stationary_default",
+      "seed": 9100,
+      "horizon": 20000
+    },
+    {
+      "run_id": "7e4a0ec10f249686ba0c",
+      "config_hash": "664c4a8301d23f7ba02ff7d1fc2fb5d7ad93295ebc3e843fb2627ef6c5711149",
+      "method": "linucb",
+      "environment": "synthetic_stationary_default",
+      "seed": 9101,
+      "horizon": 20000
+    },
+    {
+      "run_id": "6c9b20da22c7a8d7d6f1",
+      "config_hash": "bce593b576e952eb82c2b8347a1b0eed56ea825dda3b21973bd052f7d8c1d65a",
+      "method": "linucb",
+      "environment": "synthetic_stationary_default",
+      "seed": 9102,
+      "horizon": 20000
+    },
+    {
+      "run_id": "7ebcdc1ac5f8a3cb95da",
+      "config_hash": "f0957be71b547772ba25c65236ecefa62af1218b5a4b8b8e1f11ef58e70478dd",
+      "method": "linucb",
+      "environment": "synthetic_stationary_default",
+      "seed": 9103,
+      "horizon": 20000
+    },
+    {
+      "run_id": "ff1c061696970c79cef5",
+      "config_hash": "bfb7e7e2281a6395ed89838b3fe2efac1b0229daa8a3f53b27392c48404c8651",
+      "method": "linucb",
+      "environment": "synthetic_stationary_default",
+      "seed": 9104,
+      "horizon": 20000
+    },
+    {
+      "run_id": "95d158dd5a76cb88e47b",
+      "config_hash": "c462916ab0771fdae63638fc5a0ea0ad9bfecb662a1f2b2cbba3e2711a36dc67",
+      "method": "linucb",
+      "environment": "synthetic_stationary_default",
+      "seed": 9105,
+      "horizon": 20000
+    },
+    {
+      "run_id": "720b1a712ae8169f3fe1",
+      "config_hash": "7b71dbb374fb0cf26b6e9a1d609fd7710a8dfaeaa5a2e88340cb9eb7c0328eca",
+      "method": "linucb",
+      "environment": "synthetic_stationary_default",
+      "seed": 9106,
+      "horizon": 20000
+    },
+    {
+      "run_id": "9ada8047c03339169afb",
+      "config_hash": "35e09d42d95f071f63f9bd16e5cb6fdd1ed1ef6615c67180274f22a5fe1ea899",
+      "method": "linucb",
+      "environment": "synthetic_stationary_default",
+      "seed": 9107,
+      "horizon": 20000
+    },
+    {
+      "run_id": "1274846702247f25600b",
+      "config_hash": "6d06123523478cc63570539fce7d34b42007f5fa0472899710ed506e70567721",
+      "method": "linucb",
+      "environment": "synthetic_stationary_default",
+      "seed": 9108,
+      "horizon": 20000
+    },
+    {
+      "run_id": "13fa47893d5a38f3ceef",
+      "config_hash": "a55bf5f3c6f4fab0b33c7a9c36e59d1febfe5ff2b48ffa73ad0278ed1f7c8569",
+      "method": "linucb",
+      "environment": "synthetic_stationary_default",
+      "seed": 9109,
+      "horizon": 20000
+    },
+    {
+      "run_id": "0313208242cb733485e9",
+      "config_hash": "cd40e325419679140324bff61c4ee16337ab35167dac0af15b1e40f3d3ed7ff1",
+      "method": "linucb",
+      "environment": "synthetic_stationary_high",
+      "seed": 9100,
+      "horizon": 20000
+    },
+    {
+      "run_id": "e6f0cf8a7e0708a02106",
+      "config_hash": "b1c5a7b320e18ac87666e20ae5972d42c1055c01495fecd4a1a3929b501e3f9b",
+      "method": "linucb",
+      "environment": "synthetic_stationary_high",
+      "seed": 9101,
+      "horizon": 20000
+    },
+    {
+      "run_id": "841451854c036f2ca6b8",
+      "config_hash": "24d65d55d8c458f9dbe1454eb46e6c761182eb917283766aaef25cdebd463d0f",
+      "method": "linucb",
+      "environment": "synthetic_stationary_high",
+      "seed": 9102,
+      "horizon": 20000
+    },
+    {
+      "run_id": "aaa52557eb593d74ea89",
+      "config_hash": "a14fb8816f07cd67ab961bcb276686088fd6caee520b7c4dff61bce6c7a36443",
+      "method": "linucb",
+      "environment": "synthetic_stationary_high",
+      "seed": 9103,
+      "horizon": 20000
+    },
+    {
+      "run_id": "196609da216f1ad5f56e",
+      "config_hash": "f82e8adc9e7e498184fdce1c955f8ed6cc4d0e84a56199202cff5217cbfba95f",
+      "method": "linucb",
+      "environment": "synthetic_stationary_high",
+      "seed": 9104,
+      "horizon": 20000
+    },
+    {
+      "run_id": "5f0ab776b73e45765dc4",
+      "config_hash": "a1e1d63ffc76a3d6ab98577a823a8f62aaf559edbf3bb205c1337aa91f5e5168",
+      "method": "linucb",
+      "environment": "synthetic_stationary_high",
+      "seed": 9105,
+      "horizon": 20000
+    },
+    {
+      "run_id": "0729ce329c45dcd45e3c",
+      "config_hash": "de2cbc16ace4ce1670b0a282e0180cf4bed777f5a0f3c2fc1503a875e9c3ba09",
+      "method": "linucb",
+      "environment": "synthetic_stationary_high",
+      "seed": 9106,
+      "horizon": 20000
+    },
+    {
+      "run_id": "1a27a8cbca6f8493add7",
+      "config_hash": "7a3deb17a5c7b3fe40b1ec86a7fb5f06d8d9f790030ec53a7182d6981a83351d",
+      "method": "linucb",
+      "environment": "synthetic_stationary_high",
+      "seed": 9107,
+      "horizon": 20000
+    },
+    {
+      "run_id": "5d189e282524b9b04ad2",
+      "config_hash": "ac3b52348da6d734fbae3c6818c73f25bcc94c86400c8d0ec32b9c37d68e31b3",
+      "method": "linucb",
+      "environment": "synthetic_stationary_high",
+      "seed": 9108,
+      "horizon": 20000
+    },
+    {
+      "run_id": "c62636a07e6b773da035",
+      "config_hash": "6f4894b97dca7d8e63d9a932df8a5c0baf296f29144afbef98c13b08abeba209",
+      "method": "linucb",
+      "environment": "synthetic_stationary_high",
+      "seed": 9109,
+      "horizon": 20000
+    },
+    {
+      "run_id": "8ec47dd71a2078945740",
+      "config_hash": "72e41588ac4a832ad3a31befc9bc5116b229b44f18858b70651873e2d594af93",
+      "method": "linucb",
+      "environment": "synthetic_irregular_default",
+      "seed": 9100,
+      "horizon": 20000
+    },
+    {
+      "run_id": "1384deb9d1c77a0fde4e",
+      "config_hash": "f5a09924c23502216f2b80f74fbdcd0289a950df7037a98d2fb398a22b4ca1a0",
+      "method": "linucb",
+      "environment": "synthetic_irregular_default",
+      "seed": 9101,
+      "horizon": 20000
+    },
+    {
+      "run_id": "00c7a907c0f717d25f27",
+      "config_hash": "2ddd1a25efc59b0fe09e5c16cf355291feabce0da7a50fd8b7661bdee3b39842",
+      "method": "linucb",
+      "environment": "synthetic_irregular_default",
+      "seed": 9102,
+      "horizon": 20000
+    },
+    {
+      "run_id": "ce9df096c45b3e75b3e8",
+      "config_hash": "a921f73b459cf6ddd7636ab347749b933a04219290f5748da74ea981d0b9e7cf",
+      "method": "linucb",
+      "environment": "synthetic_irregular_default",
+      "seed": 9103,
+      "horizon": 20000
+    },
+    {
+      "run_id": "f3fe652839056eb8424c",
+      "config_hash": "79f26dda0b54e40cfd820d68227caa87c6e701c9c4641373e3fd35a17050fbc7",
+      "method": "linucb",
+      "environment": "synthetic_irregular_default",
+      "seed": 9104,
+      "horizon": 20000
+    },
+    {
+      "run_id": "4cc07140d254b7efabda",
+      "config_hash": "f003e6e012d6923622c13cf4f5c3919784d00f13b6a9b941bc8ad7ab217d5e22",
+      "method": "linucb",
+      "environment": "synthetic_irregular_default",
+      "seed": 9105,
+      "horizon": 20000
+    },
+    {
+      "run_id": "9db4fc3c3e30b98d67dc",
+      "config_hash": "f80370dc41c6b8d38a8472141d1515878a062f1aed199c9b0f7ee0982af8e113",
+      "method": "linucb",
+      "environment": "synthetic_irregular_default",
+      "seed": 9106,
+      "horizon": 20000
+    },
+    {
+      "run_id": "2d9b4abf133deba76847",
+      "config_hash": "8bb161084290af993b9759bb832493df4949c0f627146f75a87ae0a8d9b6afc1",
+      "method": "linucb",
+      "environment": "synthetic_irregular_default",
+      "seed": 9107,
+      "horizon": 20000
+    },
+    {
+      "run_id": "fd0b8f68f4fc2225f528",
+      "config_hash": "e7dd2edee1eea4ecaaba6008d5d21a45028409b3c315852a0b51a050d73a841a",
+      "method": "linucb",
+      "environment": "synthetic_irregular_default",
+      "seed": 9108,
+      "horizon": 20000
+    },
+    {
+      "run_id": "b95f7e60fd71dec74229",
+      "config_hash": "8018fd017dd09a6a32d206da86c25eca15a90e5bfd6f7ddd762a5f9438c2e20f",
+      "method": "linucb",
+      "environment": "synthetic_irregular_default",
+      "seed": 9109,
+      "horizon": 20000
+    },
+    {
+      "run_id": "871840c0fbf1c220a57e",
+      "config_hash": "44b956084ea088e63850094d20907b02d29d667e308f5abcee4f78ff9c29eb60",
+      "method": "linucb",
+      "environment": "synthetic_irregular_high",
+      "seed": 9100,
+      "horizon": 20000
+    },
+    {
+      "run_id": "bf3b10bd7f037ef95887",
+      "config_hash": "803d7396fdd0b4c62fb19fa3b26108fda527d87dad5f3d7b9b8ff682efef9fb0",
+      "method": "linucb",
+      "environment": "synthetic_irregular_high",
+      "seed": 9101,
+      "horizon": 20000
+    },
+    {
+      "run_id": "3ab992ab3af8e220c806",
+      "config_hash": "bd59aa4417ff01c964bf8bd4c8d6667c569726d769d1f9a81881690714fda27d",
+      "method": "linucb",
+      "environment": "synthetic_irregular_high",
+      "seed": 9102,
+      "horizon": 20000
+    },
+    {
+      "run_id": "a332ff8994b1efaf3be8",
+      "config_hash": "0282e7c7a91f1904b3a0cdc1dfdf695d8c53f501622ff43aecc0c113b6923286",
+      "method": "linucb",
+      "environment": "synthetic_irregular_high",
+      "seed": 9103,
+      "horizon": 20000
+    },
+    {
+      "run_id": "b8dcc160fef32f7f17c1",
+      "config_hash": "8a8b55d2f1fbf53981d3846afece94f410fe85114deca6aaea762949e2dc7987",
+      "method": "linucb",
+      "environment": "synthetic_irregular_high",
+      "seed": 9104,
+      "horizon": 20000
+    },
+    {
+      "run_id": "a4d45c5e5b1e021488ef",
+      "config_hash": "6d2b32ecdb6423f9dbc9fc617fd49721a69f02e1ce9d38f4e0acfc7beba25205",
+      "method": "linucb",
+      "environment": "synthetic_irregular_high",
+      "seed": 9105,
+      "horizon": 20000
+    },
+    {
+      "run_id": "bd8ead080cd67546e98c",
+      "config_hash": "8253a8c7d4e64b19d5755d91ef53cb1341c2ab309f0e454d86b71f2189b9d9b7",
+      "method": "linucb",
+      "environment": "synthetic_irregular_high",
+      "seed": 9106,
+      "horizon": 20000
+    },
+    {
+      "run_id": "d219ef779b00af8551b0",
+      "config_hash": "41294e784c48430e003431997c8c967718317807b3b3ca6fa37b91a6527b13bb",
+      "method": "linucb",
+      "environment": "synthetic_irregular_high",
+      "seed": 9107,
+      "horizon": 20000
+    },
+    {
+      "run_id": "62394187aa9d7f9d4a78",
+      "config_hash": "301d6ef1e79526a942eafce51fcaeffa7317e1b0b82331dfdbaf8033f5109d32",
+      "method": "linucb",
+      "environment": "synthetic_irregular_high",
+      "seed": 9108,
+      "horizon": 20000
+    },
+    {
+      "run_id": "21aafa6850dd84e74ca1",
+      "config_hash": "7de4f90f7bfcc53fd6a1178ed617226cbc6ae9176f470dff1586dec33a12fe0f",
+      "method": "linucb",
+      "environment": "synthetic_irregular_high",
+      "seed": 9109,
+      "horizon": 20000
+    }
+  ],
+  "methods": [
+    "full15_unweighted",
+    "three_rates",
+    "nb2_original_matched",
+    "linucb"
+  ],
+  "n_runs": 160,
+  "total_rounds": 3200000,
+  "seeds": [
+    9100,
+    9101,
+    9102,
+    9103,
+    9104,
+    9105,
+    9106,
+    9107,
+    9108,
+    9109
+  ],
+  "horizon": 20000,
+  "environments": [
+    {
+      "label": "synthetic_stationary_default",
+      "family": "stationary",
+      "nonlinear_scale": 1.0
+    },
+    {
+      "label": "synthetic_stationary_high",
+      "family": "stationary",
+      "nonlinear_scale": 4.0
+    },
+    {
+      "label": "synthetic_irregular_default",
+      "family": "irregular",
+      "nonlinear_scale": 1.0
+    },
+    {
+      "label": "synthetic_irregular_high",
+      "family": "irregular",
+      "nonlinear_scale": 4.0
+    }
+  ],
+  "horizon_transfer": "Development at10000 rounds; independent confirmation at20000 rounds fixed before development outcomes",
+  "candidate_banks": {
+    "full15_unweighted": [
+      [
+        1,
+        5,
+        25,
+        50,
+        100
+      ],
+      [
+        0.001,
+        0.010000000000000002,
+        0.1
+      ]
+    ],
+    "three_widths": [
+      [
+        5,
+        25,
+        100
+      ],
+      [
+        0.01
+      ]
+    ],
+    "three_rates": [
+      [
+        25
+      ],
+      [
+        0.001,
+        0.01,
+        0.1
+      ]
+    ],
+    "single25": [
+      [
+        25
+      ],
+      [
+        0.01
+      ]
+    ]
+  },
+  "neural_parameter_counts": {
+    "full15_unweighted": 79821,
+    "three_widths": 19110,
+    "three_rates": 11025,
+    "single25": 3675
+  },
+  "selection_rule": "Equal-task mean final regret/round; ties exactly equal use parameter count then label; candidate qualifies only if strictly lower than full15 UNW",
+  "negative_stop": "If no candidate qualifies, report negative development and stop; no grid expansion or confirmation",
+  "planned_confirmatory_design": {
+    "seeds": [
+      9100,
+      9101,
+      9102,
+      9103,
+      9104,
+      9105,
+      9106,
+      9107,
+      9108,
+      9109
+    ],
+    "horizon": 20000,
+    "tasks": [
+      {
+        "label": "synthetic_stationary_default",
+        "family": "stationary",
+        "nonlinear_scale": 1.0
+      },
+      {
+        "label": "synthetic_stationary_high",
+        "family": "stationary",
+        "nonlinear_scale": 4.0
+      },
+      {
+        "label": "synthetic_irregular_default",
+        "family": "irregular",
+        "nonlinear_scale": 1.0
+      },
+      {
+        "label": "synthetic_irregular_high",
+        "family": "irregular",
+        "nonlinear_scale": 4.0
+      }
+    ],
+    "methods": "Selected candidate, full15 UNW, matched conditional NB2, LinUCB",
+    "primary": "Equal-task mean cumulative pseudo-regret per seed: full15 UNW minus selected candidate",
+    "independent_units": "10 seed clusters, each containing all four task outcomes",
+    "support_rule": "positive mean AND whole-seed bootstrap95%CI strictly above0 AND two-sided sign p<.05",
+    "bootstrap_resamples": 10000,
+    "bootstrap_seed": 1729,
+    "secondary": "Four task-specific anchor contrasts plus each of NB2/LinUCB versus selected across aggregate+four tasks;14 Holm-adjusted sign tests; CIs unadjusted"
+  },
+  "costs": "Max80dev/0.8M +160confirm/3.2M =240runs/4Mrounds; one worker; no extra seeds",
+  "information_boundary": "Only context and chosen-action scalar reward enter learners; conditional means/unchosen outcomes evaluator-only",
+  "interpretation": "Total algorithm effects: bank/model sampling and initialization change; not a causal isolation of removing a fixed initialized member",
+  "timing": "Shared-host elapsed seconds including diagnostics are descriptive; parameter counts are exact; no isolated speed benchmark",
+  "novelty": "Finite-grid efficiency modification, not new contextual-bandit theory or modern neural baseline",
+  "selected_candidate": "three_rates",
+  "selection_sha256": "15014517ff026c08611daddd5661af7d1b3a4e8d4500476e57019050ecb3c817",
+  "development_plan_sha256": "da0c1b0f6ab4756ca3cdf69beddd02b78ee1bb1ceb5fa88794c5e38b1116dbc6"
+}

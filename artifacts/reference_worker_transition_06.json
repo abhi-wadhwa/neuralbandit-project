@@ -1,0 +1,432 @@
+{
+  "amendment_sha256": "9c7fba7d727ee87b5964c48431d3975d84baa772ec30ef4dfc1e5ef33a67caea",
+  "at_utc": "2026-12-03T10:44:53.508555+00:00",
+  "checkpoint_backups": [
+    {
+      "rounds": 2500000,
+      "run_id": "d0a0b9c5aecfa08b818f",
+      "sha256": "c52f1c0b2053de9142a85ba2d84ef77370c64bf22ce8abb53fe13df04697de72"
+    },
+    {
+      "rounds": 2500000,
+      "run_id": "1b5230c892e177ad4df6",
+      "sha256": "c69d77578714f106db15fa360638990d294ed87edd5c9b936930982dbe9933ef"
+    },
+    {
+      "rounds": 2500000,
+      "run_id": "653229252c865641f567",
+      "sha256": "ef1a2f8856bebaa05cefd29dc5cc6476832be7d17eb8fd3ffa452813c6fd5a70"
+    },
+    {
+      "rounds": 2500000,
+      "run_id": "0b6b158bf65ff6ddb0cb",
+      "sha256": "9b74622cac7a2919afbd753b561f2ea401dd5454fde637a6a35481d30788aac1"
+    },
+    {
+      "rounds": 2500000,
+      "run_id": "1e1e33d973c2bb8d2575",
+      "sha256": "43218abd666e648a5e4f47a0b64c9df408f86725f78a2708e25024f1bacb6f56"
+    },
+    {
+      "rounds": 2500000,
+      "run_id": "8c069d02cceb78ab3ba4",
+      "sha256": "eb0eaa4c2f5adb8856d9fc346ce22a46dba403ad52ce2636a9f470f379ccaf3c"
+    },
+    {
+      "rounds": 2500000,
+      "run_id": "a519c37d71c983df9033",
+      "sha256": "48ebbcd7c1f82ab2e0a57f6f82a09962ecfbe235436fb9d6ea8808b55a368024"
+    },
+    {
+      "rounds": 2500000,
+      "run_id": "1710b8f30ae3e31b6ee9",
+      "sha256": "7601981d7664919f467313ad8b68999f6a108af4dde8eb6e286163c26c72f302"
+    },
+    {
+      "rounds": 2500000,
+      "run_id": "76eb900b2b14c3a6a3f9",
+      "sha256": "b9dee98a640bb2522fa1fcb82a353222b2d19d44582e78759de4cb7564c31ac0"
+    },
+    {
+      "rounds": 2500000,
+      "run_id": "2f2980f251d16d2e0ae1",
+      "sha256": "7db52e08c86b79bfaa2a6843477a13add245fc1c2a06c0c340e51c9cf64a014c"
+    },
+    {
+      "rounds": 2500000,
+      "run_id": "a501a03dd9e917536c26",
+      "sha256": "e8237bb0c993bcfcb1b2d97b958f86d4f62f45298919dfac41976538e8e28c3f"
+    },
+    {
+      "rounds": 2500000,
+      "run_id": "145d98720803335e5098",
+      "sha256": "1e04aa4ef95a2db8aaca1644fc118d03c1c46d3f76c3e11017a13fd7ae062ef3"
+    },
+    {
+      "rounds": 2500000,
+      "run_id": "5402160920c2c47fafe4",
+      "sha256": "649f4a6723eee96a1f0f97d4bd30b72c78a2b764959a5776e730720bc3d05c64"
+    },
+    {
+      "rounds": 2500000,
+      "run_id": "a4cab8ef8e7f13440553",
+      "sha256": "dbd682c55f71dc11416a0aeef1451f09b69f1dc91de3c95749c414c11a308087"
+    },
+    {
+      "rounds": 2500000,
+      "run_id": "b014f729801a5a5ce90a",
+      "sha256": "83dd4418e4ebcad3751c212895e952394ad3cef44f74b83a4021a4aee8dc5932"
+    },
+    {
+      "rounds": 2400000,
+      "run_id": "00af396a4dbb1026a28a",
+      "sha256": "3c96b5a0340858b8ffab316cdfab7ea24aa6fa287982b3c4ebb146f2f7694308"
+    },
+    {
+      "rounds": 1900000,
+      "run_id": "e8d71ac60d64df979bbf",
+      "sha256": "2b3c6a5b665d325b07ec85e13564d78b8189ab8ae1ee2f758eea0b6b1a384c47"
+    },
+    {
+      "rounds": 1800000,
+      "run_id": "df6648d72d87a773308e",
+      "sha256": "39e5b549fb6d353b613f4d53623a7b2b39d8835bd6b5ceb6053aeb7c9b0560df"
+    },
+    {
+      "rounds": 1700000,
+      "run_id": "64a99d79f27aaf3ba450",
+      "sha256": "1587749f72803541e5fe33f3917278f96e21fae7fae696762731b2a616ae566e"
+    },
+    {
+      "rounds": 1600000,
+      "run_id": "5b089093d5822e033b07",
+      "sha256": "235109603f288b8ddfaa3a215dfe806e19404d843bf3387954fa95dcff7c6698"
+    }
+  ],
+  "command": [
+    "C:\\Users\\abhim\\Documents\\neuralbandit-project\\.venv\\Scripts\\python.exe",
+    "C:\\Users\\abhim\\Documents\\neuralbandit-project\\scripts\\reference_acceleration_run.py",
+    "resume",
+    "--jobs",
+    "6"
+  ],
+  "execution_environment_receipt": "artifacts\\reference_execution_environment_20261203T104453Z.json",
+  "kind": "resource_recovery_resume_no_scientific_change",
+  "launched_pid": 18040,
+  "memory_gate": {
+    "held_pool_recovery_rule": "Resume four to six BelowNormal workers only with at least 4 GiB sustained/fresh direct commit headroom and at least 2 GiB projected reserve after 500 MiB per worker plus 64 MiB coordinator startup. No old pool remains; no releasable old memory is counted. Physical availability is monitored; stop only the verified reference pool if true commit headroom falls below 1 GiB or execution errors occur.",
+    "minimum_available_physical_bytes": 5023129600,
+    "minimum_commit_headroom_bytes": 8016584704,
+    "minimum_projected_commit_reserve_bytes": 2147483648,
+    "passed": true,
+    "projected_post_start_commit_headroom_bytes": 4803747840,
+    "proposed_workers": 6,
+    "releasable_private_commit_bytes": 0,
+    "required_headroom": {
+      "available_physical_bytes": 0,
+      "commit_headroom_bytes": 5360320512
+    },
+    "startup_commit_allowance_bytes": 3212836864,
+    "stop_commit_headroom_floor_bytes": 1073741824
+  },
+  "memory_gate_immediately_before_resume": {
+    "fresh_before_resume": {
+      "available_physical_bytes": 5025746944,
+      "commit_headroom_bytes": 8022487040,
+      "commit_limit_bytes": 40445558784,
+      "committed_bytes": 32423071744,
+      "total_physical_bytes": 16771702784
+    },
+    "held_pool_recovery_rule": "Resume four to six BelowNormal workers only with at least 4 GiB sustained/fresh direct commit headroom and at least 2 GiB projected reserve after 500 MiB per worker plus 64 MiB coordinator startup. No old pool remains; no releasable old memory is counted. Physical availability is monitored; stop only the verified reference pool if true commit headroom falls below 1 GiB or execution errors occur.",
+    "minimum_available_physical_bytes": 5023129600,
+    "minimum_commit_headroom_bytes": 8016584704,
+    "minimum_projected_commit_reserve_bytes": 2147483648,
+    "passed": true,
+    "projected_post_start_commit_headroom_bytes": 4803747840,
+    "proposed_workers": 6,
+    "releasable_private_commit_bytes": 0,
+    "required_headroom": {
+      "available_physical_bytes": 0,
+      "commit_headroom_bytes": 5360320512
+    },
+    "startup_commit_allowance_bytes": 3212836864,
+    "stop_commit_headroom_floor_bytes": 1073741824
+  },
+  "new_process_record": {
+    "amendment": "artifacts\\reference_v4_execution_amendment.json",
+    "pid": 21460,
+    "started_at_utc": "2026-12-03T10:44:54.240234+00:00",
+    "status": "running",
+    "workers": 6
+  },
+  "observation_sha256": "bc90f06d09cb50801fc54c32d8d867022f18f79acff333b3a46db8e6c3b89cfb",
+  "old_process_record": {
+    "amendment": "artifacts\\reference_v4_execution_amendment.json",
+    "pid": 17240,
+    "started_at_utc": "2026-12-03T09:46:36.821183+00:00",
+    "status": "running",
+    "workers": 5
+  },
+  "operational_memory_model": "direct_commit_budget_v2",
+  "operational_priorities": [
+    {
+      "after": 16384,
+      "before": 32,
+      "is_coordinator": true,
+      "pid": 21460
+    },
+    {
+      "after": 16384,
+      "before": 32,
+      "is_coordinator": false,
+      "pid": 31972
+    },
+    {
+      "after": 16384,
+      "before": 32,
+      "is_coordinator": false,
+      "pid": 43448
+    },
+    {
+      "after": 16384,
+      "before": 32,
+      "is_coordinator": false,
+      "pid": 12512
+    },
+    {
+      "after": 16384,
+      "before": 32,
+      "is_coordinator": false,
+      "pid": 41616
+    },
+    {
+      "after": 16384,
+      "before": 32,
+      "is_coordinator": false,
+      "pid": 37532
+    },
+    {
+      "after": 16384,
+      "before": 32,
+      "is_coordinator": false,
+      "pid": 29684
+    }
+  ],
+  "plan_sha256": "e91d9225e5514492cd89cc7ccd5ab361170bbfdf2574064ea13fedc5ef57a746",
+  "resource_observer_script": "scripts/reference_acceleration_recovery_observe.py",
+  "resource_observer_script_sha256": "5d20cd5a95c311bdba404da02da83b46ebc5a05c36a838705fb622e962e1c920",
+  "resume_checkpoints": [
+    {
+      "rounds": 2500000,
+      "run_id": "d0a0b9c5aecfa08b818f",
+      "sha256": "c52f1c0b2053de9142a85ba2d84ef77370c64bf22ce8abb53fe13df04697de72"
+    },
+    {
+      "rounds": 2500000,
+      "run_id": "1b5230c892e177ad4df6",
+      "sha256": "c69d77578714f106db15fa360638990d294ed87edd5c9b936930982dbe9933ef"
+    },
+    {
+      "rounds": 2500000,
+      "run_id": "653229252c865641f567",
+      "sha256": "ef1a2f8856bebaa05cefd29dc5cc6476832be7d17eb8fd3ffa452813c6fd5a70"
+    },
+    {
+      "rounds": 2500000,
+      "run_id": "0b6b158bf65ff6ddb0cb",
+      "sha256": "9b74622cac7a2919afbd753b561f2ea401dd5454fde637a6a35481d30788aac1"
+    },
+    {
+      "rounds": 2500000,
+      "run_id": "1e1e33d973c2bb8d2575",
+      "sha256": "43218abd666e648a5e4f47a0b64c9df408f86725f78a2708e25024f1bacb6f56"
+    },
+    {
+      "rounds": 2500000,
+      "run_id": "8c069d02cceb78ab3ba4",
+      "sha256": "eb0eaa4c2f5adb8856d9fc346ce22a46dba403ad52ce2636a9f470f379ccaf3c"
+    },
+    {
+      "rounds": 2500000,
+      "run_id": "a519c37d71c983df9033",
+      "sha256": "48ebbcd7c1f82ab2e0a57f6f82a09962ecfbe235436fb9d6ea8808b55a368024"
+    },
+    {
+      "rounds": 2500000,
+      "run_id": "1710b8f30ae3e31b6ee9",
+      "sha256": "7601981d7664919f467313ad8b68999f6a108af4dde8eb6e286163c26c72f302"
+    },
+    {
+      "rounds": 2500000,
+      "run_id": "76eb900b2b14c3a6a3f9",
+      "sha256": "b9dee98a640bb2522fa1fcb82a353222b2d19d44582e78759de4cb7564c31ac0"
+    },
+    {
+      "rounds": 2500000,
+      "run_id": "2f2980f251d16d2e0ae1",
+      "sha256": "7db52e08c86b79bfaa2a6843477a13add245fc1c2a06c0c340e51c9cf64a014c"
+    },
+    {
+      "rounds": 2500000,
+      "run_id": "a501a03dd9e917536c26",
+      "sha256": "e8237bb0c993bcfcb1b2d97b958f86d4f62f45298919dfac41976538e8e28c3f"
+    },
+    {
+      "rounds": 2500000,
+      "run_id": "145d98720803335e5098",
+      "sha256": "1e04aa4ef95a2db8aaca1644fc118d03c1c46d3f76c3e11017a13fd7ae062ef3"
+    },
+    {
+      "rounds": 2500000,
+      "run_id": "5402160920c2c47fafe4",
+      "sha256": "649f4a6723eee96a1f0f97d4bd30b72c78a2b764959a5776e730720bc3d05c64"
+    },
+    {
+      "rounds": 2500000,
+      "run_id": "a4cab8ef8e7f13440553",
+      "sha256": "dbd682c55f71dc11416a0aeef1451f09b69f1dc91de3c95749c414c11a308087"
+    },
+    {
+      "rounds": 2500000,
+      "run_id": "b014f729801a5a5ce90a",
+      "sha256": "83dd4418e4ebcad3751c212895e952394ad3cef44f74b83a4021a4aee8dc5932"
+    },
+    {
+      "rounds": 2400000,
+      "run_id": "00af396a4dbb1026a28a",
+      "sha256": "3c96b5a0340858b8ffab316cdfab7ea24aa6fa287982b3c4ebb146f2f7694308"
+    },
+    {
+      "rounds": 1900000,
+      "run_id": "e8d71ac60d64df979bbf",
+      "sha256": "2b3c6a5b665d325b07ec85e13564d78b8189ab8ae1ee2f758eea0b6b1a384c47"
+    },
+    {
+      "rounds": 1800000,
+      "run_id": "df6648d72d87a773308e",
+      "sha256": "39e5b549fb6d353b613f4d53623a7b2b39d8835bd6b5ceb6053aeb7c9b0560df"
+    },
+    {
+      "rounds": 1700000,
+      "run_id": "64a99d79f27aaf3ba450",
+      "sha256": "1587749f72803541e5fe33f3917278f96e21fae7fae696762731b2a616ae566e"
+    },
+    {
+      "rounds": 1600000,
+      "run_id": "5b089093d5822e033b07",
+      "sha256": "235109603f288b8ddfaa3a215dfe806e19404d843bf3387954fa95dcff7c6698"
+    }
+  ],
+  "resumed_at_utc": "2026-12-03T10:44:54.698268+00:00",
+  "source_hash": "d8ea6a42b9a19d5cf1a067c226775260936c642d0a8bec5ee0e1f4a3c585c653",
+  "status": "resumed",
+  "stderr": "artifacts\\reference_acceleration_20261203T104453Z.stderr.log",
+  "stdout": "artifacts\\reference_acceleration_20261203T104453Z.stdout.log",
+  "temporary_resource_hold_receipt": "artifacts\\reference_acceleration_20261203T1042_resource_hold.json",
+  "temporary_resource_hold_sha256": "7af798341d8011756f21ee670923c55009c03a9d85da5fab2da1f20eef2bfbd1",
+  "validated_startup_environment": {
+    "environment": {
+      "MKL_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1"
+    },
+    "validation_receipt": "artifacts\\reference_acceleration_thread_startup_validation.json",
+    "validation_script_sha256": "2d4423ed11ad1b95f56ee9db614b1cd7953f28ab02952b059fc17102ada3b920",
+    "validation_sha256": "5db18442f04fe92018e246ecb10225ec08cd909ac5131c8dce501e5fe5559533"
+  },
+  "verified_stop_order": [
+    {
+      "command": [
+        "C:\\Users\\abhim\\.jarvis\\python\\cpython-3.12.14-windows-x86_64-none\\python.exe",
+        "-c",
+        "from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=17240, pipe_handle=1172)",
+        "--multiprocessing-fork"
+      ],
+      "created": 1796291196.967649,
+      "parent_pid": 17240,
+      "peak_working_set_bytes": 483323904,
+      "pid": 43208,
+      "rss_bytes": 99876864
+    },
+    {
+      "command": [
+        "C:\\Users\\abhim\\.jarvis\\python\\cpython-3.12.14-windows-x86_64-none\\python.exe",
+        "-c",
+        "from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=17240, pipe_handle=1112)",
+        "--multiprocessing-fork"
+      ],
+      "created": 1796291196.9744241,
+      "parent_pid": 17240,
+      "peak_working_set_bytes": 483680256,
+      "pid": 41096,
+      "rss_bytes": 94953472
+    },
+    {
+      "command": [
+        "C:\\Users\\abhim\\.jarvis\\python\\cpython-3.12.14-windows-x86_64-none\\python.exe",
+        "-c",
+        "from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=17240, pipe_handle=1328)",
+        "--multiprocessing-fork"
+      ],
+      "created": 1796291196.9814303,
+      "parent_pid": 17240,
+      "peak_working_set_bytes": 483512320,
+      "pid": 4324,
+      "rss_bytes": 91504640
+    },
+    {
+      "command": [
+        "C:\\Users\\abhim\\.jarvis\\python\\cpython-3.12.14-windows-x86_64-none\\python.exe",
+        "-c",
+        "from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=17240, pipe_handle=896)",
+        "--multiprocessing-fork"
+      ],
+      "created": 1796291196.9894004,
+      "parent_pid": 17240,
+      "peak_working_set_bytes": 483540992,
+      "pid": 26560,
+      "rss_bytes": 65404928
+    },
+    {
+      "command": [
+        "C:\\Users\\abhim\\.jarvis\\python\\cpython-3.12.14-windows-x86_64-none\\python.exe",
+        "-c",
+        "from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=17240, pipe_handle=820)",
+        "--multiprocessing-fork"
+      ],
+      "created": 1796291196.9978304,
+      "parent_pid": 17240,
+      "peak_working_set_bytes": 485924864,
+      "pid": 8936,
+      "rss_bytes": 66777088
+    },
+    {
+      "command": [
+        "C:\\Users\\abhim\\.jarvis\\python\\cpython-3.12.14-windows-x86_64-none\\python.exe",
+        "C:\\Users\\abhim\\Documents\\neuralbandit-project\\scripts\\reference_acceleration_run.py",
+        "resume",
+        "--jobs",
+        "5"
+      ],
+      "created": 1796291195.5568402,
+      "parent_pid": 29996,
+      "peak_working_set_bytes": 67805184,
+      "pid": 17240,
+      "rss_bytes": 12288
+    },
+    {
+      "command": [
+        "C:\\Users\\abhim\\Documents\\neuralbandit-project\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\abhim\\Documents\\neuralbandit-project\\scripts\\reference_acceleration_run.py",
+        "resume",
+        "--jobs",
+        "5"
+      ],
+      "created": 1796291195.523668,
+      "parent_pid": 25972,
+      "peak_working_set_bytes": 4284416,
+      "pid": 29996,
+      "rss_bytes": 12288
+    }
+  ]
+}

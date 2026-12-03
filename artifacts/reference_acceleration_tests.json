@@ -1,0 +1,18 @@
+{
+  "tests": [
+    {
+      "agent": "neuralbandit2",
+      "rounds": 400,
+      "restored_at": 200,
+      "bitwise_equal": true
+    },
+    {
+      "agent": "neuralbandit3",
+      "rounds": 400,
+      "restored_at": 200,
+      "bitwise_equal": true
+    }
+  ],
+  "shim_sha256": "692de98f7b0ac8d56bbbc097e2f2031d12828d02bd24b484c01bc51eac679abc",
+  "test_script_sha256": "f7c798a0cccd8e7e6586d5397431b033d763a17ea75573d815885e0f5d4449b2"
+}

@@ -1,0 +1,424 @@
+{
+  "coordinator": 28456,
+  "coordinator_created": 1796287495.850299,
+  "coordinator_command": [
+    "C:\\Users\\abhim\\.jarvis\\python\\cpython-3.12.14-windows-x86_64-none\\python.exe",
+    "C:\\Users\\abhim\\Documents\\neuralbandit-project\\scripts\\reference_acceleration_run.py",
+    "resume",
+    "--jobs",
+    "3"
+  ],
+  "observations": [
+    {
+      "at_utc": "2026-12-03T08:47:09.040364+00:00",
+      "available_physical_bytes": 4794826752,
+      "system_cpu_percent": 39.4,
+      "workers": [
+        {
+          "pid": 15640,
+          "parent_pid": 28456,
+          "created": 1796287497.484866,
+          "rss_bytes": 141115392,
+          "peak_working_set_bytes": 483635200,
+          "private_commit_bytes": 157700096,
+          "cpu_seconds": 127.515625
+        },
+        {
+          "pid": 44460,
+          "parent_pid": 28456,
+          "created": 1796287497.4946835,
+          "rss_bytes": 212529152,
+          "peak_working_set_bytes": 483524608,
+          "private_commit_bytes": 194777088,
+          "cpu_seconds": 127.71875
+        },
+        {
+          "pid": 34948,
+          "parent_pid": 28456,
+          "created": 1796287497.5039036,
+          "rss_bytes": 215687168,
+          "peak_working_set_bytes": 483823616,
+          "private_commit_bytes": 196870144,
+          "cpu_seconds": 127.625
+        }
+      ]
+    },
+    {
+      "at_utc": "2026-12-03T08:47:14.105916+00:00",
+      "available_physical_bytes": 4818198528,
+      "system_cpu_percent": 40.3,
+      "workers": [
+        {
+          "pid": 15640,
+          "parent_pid": 28456,
+          "created": 1796287497.484866,
+          "rss_bytes": 141295616,
+          "peak_working_set_bytes": 483635200,
+          "private_commit_bytes": 157667328,
+          "cpu_seconds": 132.53125
+        },
+        {
+          "pid": 44460,
+          "parent_pid": 28456,
+          "created": 1796287497.4946835,
+          "rss_bytes": 212635648,
+          "peak_working_set_bytes": 483524608,
+          "private_commit_bytes": 194748416,
+          "cpu_seconds": 132.671875
+        },
+        {
+          "pid": 34948,
+          "parent_pid": 28456,
+          "created": 1796287497.5039036,
+          "rss_bytes": 215818240,
+          "peak_working_set_bytes": 483823616,
+          "private_commit_bytes": 196870144,
+          "cpu_seconds": 132.640625
+        }
+      ]
+    },
+    {
+      "at_utc": "2026-12-03T08:47:19.176620+00:00",
+      "available_physical_bytes": 4830986240,
+      "system_cpu_percent": 39.4,
+      "workers": [
+        {
+          "pid": 15640,
+          "parent_pid": 28456,
+          "created": 1796287497.484866,
+          "rss_bytes": 141492224,
+          "peak_working_set_bytes": 483635200,
+          "private_commit_bytes": 157667328,
+          "cpu_seconds": 137.5
+        },
+        {
+          "pid": 44460,
+          "parent_pid": 28456,
+          "created": 1796287497.4946835,
+          "rss_bytes": 212766720,
+          "peak_working_set_bytes": 483524608,
+          "private_commit_bytes": 194748416,
+          "cpu_seconds": 137.71875
+        },
+        {
+          "pid": 34948,
+          "parent_pid": 28456,
+          "created": 1796287497.5039036,
+          "rss_bytes": 215998464,
+          "peak_working_set_bytes": 483823616,
+          "private_commit_bytes": 196870144,
+          "cpu_seconds": 137.671875
+        }
+      ]
+    },
+    {
+      "at_utc": "2026-12-03T08:47:24.244590+00:00",
+      "available_physical_bytes": 4840853504,
+      "system_cpu_percent": 40.8,
+      "workers": [
+        {
+          "pid": 15640,
+          "parent_pid": 28456,
+          "created": 1796287497.484866,
+          "rss_bytes": 141623296,
+          "peak_working_set_bytes": 483635200,
+          "private_commit_bytes": 157667328,
+          "cpu_seconds": 142.546875
+        },
+        {
+          "pid": 44460,
+          "parent_pid": 28456,
+          "created": 1796287497.4946835,
+          "rss_bytes": 213028864,
+          "peak_working_set_bytes": 483524608,
+          "private_commit_bytes": 194748416,
+          "cpu_seconds": 142.765625
+        },
+        {
+          "pid": 34948,
+          "parent_pid": 28456,
+          "created": 1796287497.5039036,
+          "rss_bytes": 216211456,
+          "peak_working_set_bytes": 483823616,
+          "private_commit_bytes": 196870144,
+          "cpu_seconds": 142.671875
+        }
+      ]
+    },
+    {
+      "at_utc": "2026-12-03T08:47:29.314030+00:00",
+      "available_physical_bytes": 4856336384,
+      "system_cpu_percent": 39.7,
+      "workers": [
+        {
+          "pid": 15640,
+          "parent_pid": 28456,
+          "created": 1796287497.484866,
+          "rss_bytes": 141819904,
+          "peak_working_set_bytes": 483635200,
+          "private_commit_bytes": 157667328,
+          "cpu_seconds": 147.5625
+        },
+        {
+          "pid": 44460,
+          "parent_pid": 28456,
+          "created": 1796287497.4946835,
+          "rss_bytes": 213176320,
+          "peak_working_set_bytes": 483524608,
+          "private_commit_bytes": 194748416,
+          "cpu_seconds": 147.765625
+        },
+        {
+          "pid": 34948,
+          "parent_pid": 28456,
+          "created": 1796287497.5039036,
+          "rss_bytes": 216342528,
+          "peak_working_set_bytes": 483823616,
+          "private_commit_bytes": 196870144,
+          "cpu_seconds": 147.65625
+        }
+      ]
+    },
+    {
+      "at_utc": "2026-12-03T08:47:34.396306+00:00",
+      "available_physical_bytes": 4742586368,
+      "system_cpu_percent": 40.8,
+      "workers": [
+        {
+          "pid": 15640,
+          "parent_pid": 28456,
+          "created": 1796287497.484866,
+          "rss_bytes": 142016512,
+          "peak_working_set_bytes": 483635200,
+          "private_commit_bytes": 157667328,
+          "cpu_seconds": 152.625
+        },
+        {
+          "pid": 44460,
+          "parent_pid": 28456,
+          "created": 1796287497.4946835,
+          "rss_bytes": 213311488,
+          "peak_working_set_bytes": 483524608,
+          "private_commit_bytes": 194752512,
+          "cpu_seconds": 152.8125
+        },
+        {
+          "pid": 34948,
+          "parent_pid": 28456,
+          "created": 1796287497.5039036,
+          "rss_bytes": 216539136,
+          "peak_working_set_bytes": 483823616,
+          "private_commit_bytes": 196870144,
+          "cpu_seconds": 152.71875
+        }
+      ]
+    },
+    {
+      "at_utc": "2026-12-03T08:47:39.462634+00:00",
+      "available_physical_bytes": 4889849856,
+      "system_cpu_percent": 42.0,
+      "workers": [
+        {
+          "pid": 15640,
+          "parent_pid": 28456,
+          "created": 1796287497.484866,
+          "rss_bytes": 142147584,
+          "peak_working_set_bytes": 483635200,
+          "private_commit_bytes": 157667328,
+          "cpu_seconds": 157.640625
+        },
+        {
+          "pid": 44460,
+          "parent_pid": 28456,
+          "created": 1796287497.4946835,
+          "rss_bytes": 213573632,
+          "peak_working_set_bytes": 483524608,
+          "private_commit_bytes": 194752512,
+          "cpu_seconds": 157.84375
+        },
+        {
+          "pid": 34948,
+          "parent_pid": 28456,
+          "created": 1796287497.5039036,
+          "rss_bytes": 216735744,
+          "peak_working_set_bytes": 483823616,
+          "private_commit_bytes": 196870144,
+          "cpu_seconds": 157.734375
+        }
+      ]
+    },
+    {
+      "at_utc": "2026-12-03T08:47:44.527362+00:00",
+      "available_physical_bytes": 4861812736,
+      "system_cpu_percent": 43.3,
+      "workers": [
+        {
+          "pid": 15640,
+          "parent_pid": 28456,
+          "created": 1796287497.484866,
+          "rss_bytes": 142282752,
+          "peak_working_set_bytes": 483635200,
+          "private_commit_bytes": 157667328,
+          "cpu_seconds": 162.59375
+        },
+        {
+          "pid": 44460,
+          "parent_pid": 28456,
+          "created": 1796287497.4946835,
+          "rss_bytes": 213704704,
+          "peak_working_set_bytes": 483524608,
+          "private_commit_bytes": 194752512,
+          "cpu_seconds": 162.78125
+        },
+        {
+          "pid": 34948,
+          "parent_pid": 28456,
+          "created": 1796287497.5039036,
+          "rss_bytes": 216866816,
+          "peak_working_set_bytes": 483823616,
+          "private_commit_bytes": 196870144,
+          "cpu_seconds": 162.796875
+        }
+      ]
+    },
+    {
+      "at_utc": "2026-12-03T08:47:49.592491+00:00",
+      "available_physical_bytes": 4963659776,
+      "system_cpu_percent": 39.4,
+      "workers": [
+        {
+          "pid": 15640,
+          "parent_pid": 28456,
+          "created": 1796287497.484866,
+          "rss_bytes": 142479360,
+          "peak_working_set_bytes": 483635200,
+          "private_commit_bytes": 157667328,
+          "cpu_seconds": 167.640625
+        },
+        {
+          "pid": 44460,
+          "parent_pid": 28456,
+          "created": 1796287497.4946835,
+          "rss_bytes": 213835776,
+          "peak_working_set_bytes": 483524608,
+          "private_commit_bytes": 194752512,
+          "cpu_seconds": 167.84375
+        },
+        {
+          "pid": 34948,
+          "parent_pid": 28456,
+          "created": 1796287497.5039036,
+          "rss_bytes": 217063424,
+          "peak_working_set_bytes": 483823616,
+          "private_commit_bytes": 196870144,
+          "cpu_seconds": 167.796875
+        }
+      ]
+    },
+    {
+      "at_utc": "2026-12-03T08:47:54.666981+00:00",
+      "available_physical_bytes": 5034287104,
+      "system_cpu_percent": 42.6,
+      "workers": [
+        {
+          "pid": 15640,
+          "parent_pid": 28456,
+          "created": 1796287497.484866,
+          "rss_bytes": 142622720,
+          "peak_working_set_bytes": 483635200,
+          "private_commit_bytes": 157667328,
+          "cpu_seconds": 172.671875
+        },
+        {
+          "pid": 44460,
+          "parent_pid": 28456,
+          "created": 1796287497.4946835,
+          "rss_bytes": 213958656,
+          "peak_working_set_bytes": 483524608,
+          "private_commit_bytes": 194752512,
+          "cpu_seconds": 172.875
+        },
+        {
+          "pid": 34948,
+          "parent_pid": 28456,
+          "created": 1796287497.5039036,
+          "rss_bytes": 139927552,
+          "peak_working_set_bytes": 486535168,
+          "private_commit_bytes": 159100928,
+          "cpu_seconds": 172.5
+        }
+      ]
+    },
+    {
+      "at_utc": "2026-12-03T08:47:59.733929+00:00",
+      "available_physical_bytes": 5039378432,
+      "system_cpu_percent": 40.0,
+      "workers": [
+        {
+          "pid": 15640,
+          "parent_pid": 28456,
+          "created": 1796287497.484866,
+          "rss_bytes": 142807040,
+          "peak_working_set_bytes": 483635200,
+          "private_commit_bytes": 157667328,
+          "cpu_seconds": 177.734375
+        },
+        {
+          "pid": 44460,
+          "parent_pid": 28456,
+          "created": 1796287497.4946835,
+          "rss_bytes": 213917696,
+          "peak_working_set_bytes": 483524608,
+          "private_commit_bytes": 194752512,
+          "cpu_seconds": 177.921875
+        },
+        {
+          "pid": 34948,
+          "parent_pid": 28456,
+          "created": 1796287497.5039036,
+          "rss_bytes": 140103680,
+          "peak_working_set_bytes": 486535168,
+          "private_commit_bytes": 159100928,
+          "cpu_seconds": 177.53125
+        }
+      ]
+    },
+    {
+      "at_utc": "2026-12-03T08:48:04.818252+00:00",
+      "available_physical_bytes": 5011128320,
+      "system_cpu_percent": 41.8,
+      "workers": [
+        {
+          "pid": 15640,
+          "parent_pid": 28456,
+          "created": 1796287497.484866,
+          "rss_bytes": 142938112,
+          "peak_working_set_bytes": 483635200,
+          "private_commit_bytes": 157667328,
+          "cpu_seconds": 182.75
+        },
+        {
+          "pid": 44460,
+          "parent_pid": 28456,
+          "created": 1796287497.4946835,
+          "rss_bytes": 214118400,
+          "peak_working_set_bytes": 483524608,
+          "private_commit_bytes": 194752512,
+          "cpu_seconds": 182.953125
+        },
+        {
+          "pid": 34948,
+          "parent_pid": 28456,
+          "created": 1796287497.5039036,
+          "rss_bytes": 140275712,
+          "peak_working_set_bytes": 486535168,
+          "private_commit_bytes": 159100928,
+          "cpu_seconds": 182.53125
+        }
+      ]
+    }
+  ],
+  "minimum_available_gib": 4.416877746582031,
+  "maximum_available_gib": 4.693286895751953,
+  "mean_cpu_percent_excluding_initial": 40.918181818181814
+}

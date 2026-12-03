@@ -1,0 +1,266 @@
+[
+  {
+    "algorithm": "linucb",
+    "wall_seconds": 3.2117293998599052,
+    "summary": {
+      "schema_version": 1,
+      "run_id": "6e08a3cec356e6ae0ae2",
+      "seed": 9200,
+      "algorithm": "linucb",
+      "environment": "covtype_stationary",
+      "track": "reference",
+      "horizon": 20000,
+      "config": {
+        "schema_version": 1,
+        "experiment": "reference_v4_profile_only",
+        "track": "reference",
+        "seeds": [
+          9200
+        ],
+        "horizon": 20000,
+        "device": "cpu",
+        "threads_per_worker": 1,
+        "environment": {
+          "name": "covtype",
+          "label": "covtype_stationary",
+          "family": "stationary",
+          "context_dim": 94,
+          "num_actions": 7,
+          "reward": "bernoulli_nonlinear",
+          "drift_interval": 500000,
+          "gradual_width": 2000,
+          "irregular_min_dwell": 3000,
+          "irregular_max_dwell": 10000,
+          "data_dir": "data/covtype",
+          "calibration_fraction": 0.1,
+          "preprocessing_seed": 42,
+          "drift_mode": "parameters",
+          "nonlinear_scale": 1.0
+        },
+        "agent": {
+          "name": "linucb",
+          "label": "linucb",
+          "action_exploration": 0.005,
+          "committee": {
+            "hidden_sizes": [
+              1,
+              5,
+              25,
+              50,
+              100
+            ],
+            "learning_rates": [
+              0.01,
+              0.1,
+              1.0
+            ],
+            "activation": "sigmoid",
+            "bias": false,
+            "bias_initialization": "legacy_random",
+            "loss": "half_squared_error",
+            "loss_scale": 1.0,
+            "track_update_norms": false,
+            "optimizer": "sgd"
+          },
+          "selector": {
+            "kind": "exp3",
+            "model_exploration": 0.1,
+            "learning_rate": "gamma_over_num_models"
+          },
+          "importance_weighting": "conditional_behavior",
+          "selector_feedback": "selected_model",
+          "alpha": 1.0,
+          "regularization": 1.0,
+          "discount": 0.99,
+          "v": 1.0,
+          "learning_rate": 1.0,
+          "fit_intercept": false
+        },
+        "logging": {
+          "interval": 10000,
+          "checkpoint_interval": 100000,
+          "full_round_trace": false,
+          "diagnostics": true
+        },
+        "reference_horizon_verified": true,
+        "reference_partial": true,
+        "selection_applied": false
+      },
+      "config_hash": "070914a6b92348e8fedc97707fff07b4b195dac14945e7c0a4e7e84c6e60c6d5",
+      "code_hash": "d8ea6a42b9a19d5cf1a067c226775260936c642d0a8bec5ee0e1f4a3c585c653",
+      "data_hash": "b827f8d990447e820975ab2372ca9118f8852dfd4ac031b8c5d6be0092101e6f",
+      "environment_config_hash": "822d55bbbadbb8864ae06714931555420670de35e6158d69190037c340af1184",
+      "tuning_group": null,
+      "implementation_metadata": {
+        "source": "https://arxiv.org/abs/1003.0146",
+        "method_label": "LinUCB (disjoint, fixed alpha)",
+        "action_propensity_kind": "deterministic",
+        "parameter_dtype": "float64",
+        "fit_intercept": false,
+        "source_choices": [
+          "disjoint action features",
+          "tuned constant exploration coefficient",
+          "no intercept unless present in supplied context"
+        ]
+      },
+      "regret_kind": "perfect_label_regret",
+      "status": "completed",
+      "completed_rounds": 20000,
+      "cumulative_reward": 13246.0,
+      "cumulative_regret": 6754.0,
+      "mean_reward": 0.6623,
+      "elapsed_seconds": 1.5261435001157224,
+      "rounds_per_second": 13104.927550052447,
+      "peak_rss_bytes": 136110080,
+      "expected_cumulative_reward": 13246.0,
+      "dynamic_oracle_expected_reward": 20000.0,
+      "best_fixed_action_expected_reward": 9777.0,
+      "uniform_policy_expected_reward": 2857.1428571428573,
+      "expected_action_totals": [
+        7262.0,
+        9777.0,
+        1219.0,
+        99.0,
+        340.0,
+        626.0,
+        677.0
+      ],
+      "network_step_diagnostics": null,
+      "network_ips_diagnostics": null,
+      "change_events": [],
+      "finished_at": "2026-12-03T07:48:40.704501+00:00"
+    }
+  },
+  {
+    "algorithm": "linear_cts",
+    "wall_seconds": 2.3092078000772744,
+    "summary": {
+      "schema_version": 1,
+      "run_id": "50392f847b624d44a1fe",
+      "seed": 9200,
+      "algorithm": "linear_cts",
+      "environment": "covtype_stationary",
+      "track": "reference",
+      "horizon": 20000,
+      "config": {
+        "schema_version": 1,
+        "experiment": "reference_v4_profile_only",
+        "track": "reference",
+        "seeds": [
+          9200
+        ],
+        "horizon": 20000,
+        "device": "cpu",
+        "threads_per_worker": 1,
+        "environment": {
+          "name": "covtype",
+          "label": "covtype_stationary",
+          "family": "stationary",
+          "context_dim": 94,
+          "num_actions": 7,
+          "reward": "bernoulli_nonlinear",
+          "drift_interval": 500000,
+          "gradual_width": 2000,
+          "irregular_min_dwell": 3000,
+          "irregular_max_dwell": 10000,
+          "data_dir": "data/covtype",
+          "calibration_fraction": 0.1,
+          "preprocessing_seed": 42,
+          "drift_mode": "parameters",
+          "nonlinear_scale": 1.0
+        },
+        "agent": {
+          "name": "linear_cts",
+          "label": "linear_cts",
+          "action_exploration": 0.005,
+          "committee": {
+            "hidden_sizes": [
+              1,
+              5,
+              25,
+              50,
+              100
+            ],
+            "learning_rates": [
+              0.01,
+              0.1,
+              1.0
+            ],
+            "activation": "sigmoid",
+            "bias": false,
+            "bias_initialization": "legacy_random",
+            "loss": "half_squared_error",
+            "loss_scale": 1.0,
+            "track_update_norms": false,
+            "optimizer": "sgd"
+          },
+          "selector": {
+            "kind": "exp3",
+            "model_exploration": 0.1,
+            "learning_rate": "gamma_over_num_models"
+          },
+          "importance_weighting": "conditional_behavior",
+          "selector_feedback": "selected_model",
+          "alpha": 1.0,
+          "regularization": 1.0,
+          "discount": 0.99,
+          "v": 1.0,
+          "learning_rate": 1.0,
+          "fit_intercept": false
+        },
+        "logging": {
+          "interval": 10000,
+          "checkpoint_interval": 100000,
+          "full_round_trace": false,
+          "diagnostics": true
+        },
+        "reference_horizon_verified": true,
+        "reference_partial": true,
+        "selection_applied": false
+      },
+      "config_hash": "739e8966fde3f6f9a1412c4dc11f436b899b65df11e19709c9a592c6031f4bac",
+      "code_hash": "d8ea6a42b9a19d5cf1a067c226775260936c642d0a8bec5ee0e1f4a3c585c653",
+      "data_hash": "b827f8d990447e820975ab2372ca9118f8852dfd4ac031b8c5d6be0092101e6f",
+      "environment_config_hash": "822d55bbbadbb8864ae06714931555420670de35e6158d69190037c340af1184",
+      "tuning_group": null,
+      "implementation_metadata": {
+        "source": "https://arxiv.org/abs/1209.3352",
+        "method_label": "Linear CTS (disjoint, fixed v)",
+        "action_propensity_kind": "conditional on latent posterior sample; NOT marginal IPS",
+        "parameter_dtype": "float64",
+        "fit_intercept": false,
+        "source_choices": [
+          "disjoint action features",
+          "tuned constant exploration coefficient",
+          "no intercept unless present in supplied context"
+        ]
+      },
+      "regret_kind": "perfect_label_regret",
+      "status": "completed",
+      "completed_rounds": 20000,
+      "cumulative_reward": 11078.0,
+      "cumulative_regret": 8922.0,
+      "mean_reward": 0.5539,
+      "elapsed_seconds": 1.4223807000089437,
+      "rounds_per_second": 14060.933194519754,
+      "peak_rss_bytes": 137297920,
+      "expected_cumulative_reward": 11078.0,
+      "dynamic_oracle_expected_reward": 20000.0,
+      "best_fixed_action_expected_reward": 9777.0,
+      "uniform_policy_expected_reward": 2857.1428571428573,
+      "expected_action_totals": [
+        7262.0,
+        9777.0,
+        1219.0,
+        99.0,
+        340.0,
+        626.0,
+        677.0
+      ],
+      "network_step_diagnostics": null,
+      "network_ips_diagnostics": null,
+      "change_events": [],
+      "finished_at": "2026-12-03T07:48:43.013878+00:00"
+    }
+  }
+]

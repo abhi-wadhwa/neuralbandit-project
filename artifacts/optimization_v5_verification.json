@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "independent_of_project_inference_helpers": true,
+  "confirmation_runs": 160,
+  "comparisons_verified": 15,
+  "secondary_holm_tests": 14,
+  "maximum_absolute_numeric_discrepancy": 5.002220859751105e-11,
+  "plan_sha256": "adbf498cef1693591478f9da7f36a11b4cbab28d3ee2b92500043d110f1ffad4",
+  "per_seed_sha256": "a19ee2abd3d7d109b1b0906a087ba67ec6439261fc7062fd53451d9f63033aed",
+  "comparisons_sha256": "0d800e387c3090bafe3d19404d7ca76c20ca5b2f1c5cf527b0f4b5fee2ccb635",
+  "verification_script_sha256": "9348fe621d470e18eca9f97264c602b2c7d899d2e79725dc1b661264dfb51853"
+}

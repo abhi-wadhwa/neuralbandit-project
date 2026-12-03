@@ -1,0 +1,5 @@
+{
+  "reference_coordinator": 17240,
+  "completion_supervisor_pid": 35476,
+  "note": "The prior supervisor state was preserved. Windows briefly retained the prior stdout log handle, interrupting log archival; a new completion supervisor started successfully. The first memory-guard restart refused its existing old state. That state and retry logs were subsequently preserved before a clean guard restart. No benchmark process, checkpoint, scientific receipt, or experiment log was affected."
+}

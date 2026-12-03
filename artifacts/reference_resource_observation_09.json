@@ -1,0 +1,106 @@
+{
+    "minimum_commit_headroom_gib":  5.3415565490722656,
+    "coordinator_stopped":  true,
+    "minimum_available_gib":  0.45553970336914063,
+    "coordinator":  24932,
+    "observations":  [
+                         {
+                             "at_utc":  "2026-12-03T09:18:15.8210421Z",
+                             "commit_headroom_bytes":  5757550592,
+                             "available_physical_bytes":  569040896,
+                             "committed_bytes":  39875002368,
+                             "system_cpu_percent":  31.069173084079715,
+                             "commit_limit_bytes":  45632552960
+                         },
+                         {
+                             "at_utc":  "2026-12-03T09:18:20.8247289Z",
+                             "commit_headroom_bytes":  6049792000,
+                             "available_physical_bytes":  828293120,
+                             "committed_bytes":  39582760960,
+                             "system_cpu_percent":  38.873196459858363,
+                             "commit_limit_bytes":  45632552960
+                         },
+                         {
+                             "at_utc":  "2026-12-03T09:18:25.8281037Z",
+                             "commit_headroom_bytes":  5853372416,
+                             "available_physical_bytes":  666435584,
+                             "committed_bytes":  39779180544,
+                             "system_cpu_percent":  34.02890385105669,
+                             "commit_limit_bytes":  45632552960
+                         },
+                         {
+                             "at_utc":  "2026-12-03T09:18:30.8406662Z",
+                             "commit_headroom_bytes":  5966065664,
+                             "available_physical_bytes":  759042048,
+                             "committed_bytes":  39666487296,
+                             "system_cpu_percent":  40.403641849852242,
+                             "commit_limit_bytes":  45632552960
+                         },
+                         {
+                             "at_utc":  "2026-12-03T09:18:35.8508156Z",
+                             "commit_headroom_bytes":  5783592960,
+                             "available_physical_bytes":  569901056,
+                             "committed_bytes":  39848960000,
+                             "system_cpu_percent":  32.461313429096549,
+                             "commit_limit_bytes":  45632552960
+                         },
+                         {
+                             "at_utc":  "2026-12-03T09:18:40.8578147Z",
+                             "commit_headroom_bytes":  5779423232,
+                             "available_physical_bytes":  545083392,
+                             "committed_bytes":  39853129728,
+                             "system_cpu_percent":  39.693793833515969,
+                             "commit_limit_bytes":  45632552960
+                         },
+                         {
+                             "at_utc":  "2026-12-03T09:18:45.8636628Z",
+                             "commit_headroom_bytes":  5735452672,
+                             "available_physical_bytes":  502837248,
+                             "committed_bytes":  39897100288,
+                             "system_cpu_percent":  31.720485086233442,
+                             "commit_limit_bytes":  45632552960
+                         },
+                         {
+                             "at_utc":  "2026-12-03T09:18:50.8659221Z",
+                             "commit_headroom_bytes":  5738713088,
+                             "available_physical_bytes":  514187264,
+                             "committed_bytes":  39893839872,
+                             "system_cpu_percent":  38.42626070983566,
+                             "commit_limit_bytes":  45632552960
+                         },
+                         {
+                             "at_utc":  "2026-12-03T09:18:55.8758493Z",
+                             "commit_headroom_bytes":  5740302336,
+                             "available_physical_bytes":  489132032,
+                             "committed_bytes":  39892250624,
+                             "system_cpu_percent":  36.434798892886114,
+                             "commit_limit_bytes":  45632552960
+                         },
+                         {
+                             "at_utc":  "2026-12-03T09:19:00.8872429Z",
+                             "commit_headroom_bytes":  6062592000,
+                             "available_physical_bytes":  824229888,
+                             "committed_bytes":  39569960960,
+                             "system_cpu_percent":  32.57551552127137,
+                             "commit_limit_bytes":  45632552960
+                         },
+                         {
+                             "at_utc":  "2026-12-03T09:19:05.8982058Z",
+                             "commit_headroom_bytes":  5944123392,
+                             "available_physical_bytes":  691064832,
+                             "committed_bytes":  39688429568,
+                             "system_cpu_percent":  37.149524695143924,
+                             "commit_limit_bytes":  45632552960
+                         },
+                         {
+                             "at_utc":  "2026-12-03T09:19:10.9125923Z",
+                             "commit_headroom_bytes":  5800435712,
+                             "available_physical_bytes":  518316032,
+                             "committed_bytes":  39832117248,
+                             "system_cpu_percent":  31.622522515964814,
+                             "commit_limit_bytes":  45632552960
+                         }
+                     ],
+    "kind":  "direct_windows_resource_observation_after_reference_hold",
+    "mean_cpu_percent":  35.371594160732904
+}

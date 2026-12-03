@@ -1,0 +1,43 @@
+{
+  "status": "passed",
+  "scope": "Label indexing only; no reward/correctness trajectories read, no neural learners run, no class-specific outcomes computed",
+  "source_round_path": "Unchanged CoverTypeEnvironment.round with recorded label/order/offset parameters; dummy broadcast context storage because rewards do not depend on context values",
+  "records": [
+    {
+      "source_manifest": "runs/reference_v4/1b5230c892e177ad4df6/manifest.json",
+      "scenario": "recorded_world",
+      "positions_checked": 526,
+      "stream_permutation_sha256": "b7c120d052edbf956adf99609500e70cf2c2cbcee11ec1b9a688512089a6525b",
+      "exact_label_matches": true
+    },
+    {
+      "source_manifest": "runs/reference_v4/1b5230c892e177ad4df6/manifest.json",
+      "scenario": "controlled_drift_boundary_probe",
+      "positions_checked": 538,
+      "stream_permutation_sha256": "b7c120d052edbf956adf99609500e70cf2c2cbcee11ec1b9a688512089a6525b",
+      "exact_label_matches": true
+    },
+    {
+      "source_manifest": "runs/reference_v4/d0a0b9c5aecfa08b818f/manifest.json",
+      "scenario": "recorded_world",
+      "positions_checked": 529,
+      "stream_permutation_sha256": "a7989ff9de785ef82e5d131e85d912c396430070bac7f919885ac03dd117ee7f",
+      "exact_label_matches": true
+    },
+    {
+      "source_manifest": "runs/reference_v4/d0a0b9c5aecfa08b818f/manifest.json",
+      "scenario": "controlled_drift_boundary_probe",
+      "positions_checked": 541,
+      "stream_permutation_sha256": "a7989ff9de785ef82e5d131e85d912c396430070bac7f919885ac03dd117ee7f",
+      "exact_label_matches": true
+    }
+  ],
+  "input_sha256": {
+    "data/covtype/covtype_raw.npz": "9df7beb2a96d84dd8a56e53395fe80b63fac34fda4f5af06e6bda93902225284",
+    "artifacts/reference_v4_class_balance_plan.json": "09d2037d8999b8385bf47414a8b4efb961654522ff788c0af9e9abfa40eb107a",
+    "runs/reference_v4/1b5230c892e177ad4df6/manifest.json": "67af6958a8f3d8225befd8b5a6848267663390075efceb8cbf724485371bf8e9",
+    "runs/reference_v4/d0a0b9c5aecfa08b818f/manifest.json": "3d6dbce9380514d664e0b8c7e950084206b14cd9f8b714803fa2f5ef799dedb9"
+  },
+  "script_sha256": "fbb6ca9b62d22d7db03a8bfd79e59883bf96e5f7c900371208cd9d8c0a39d234",
+  "limits": "Controlled drift probes test source indexing at future boundaries; they are not completed drift experiments. Final per-run analysis must verify each actual recorded manifest and checksum."
+}

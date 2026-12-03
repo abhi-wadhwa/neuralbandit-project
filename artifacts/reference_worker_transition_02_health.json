@@ -1,0 +1,149 @@
+{
+  "advanced_runs": [
+    "0b6b158bf65ff6ddb0cb",
+    "1e1e33d973c2bb8d2575",
+    "8c069d02cceb78ab3ba4",
+    "a519c37d71c983df9033",
+    "1710b8f30ae3e31b6ee9",
+    "76eb900b2b14c3a6a3f9"
+  ],
+  "all_frozen_hashes_verified": true,
+  "available_physical_bytes": 3899506688,
+  "checked_at_utc": "2026-12-03T08:50:16.536689+00:00",
+  "process_record": {
+    "amendment": "artifacts\\reference_v4_execution_amendment.json",
+    "pid": 24932,
+    "started_at_utc": "2026-12-03T08:48:16.172707+00:00",
+    "status": "running",
+    "workers": 6
+  },
+  "status": "passed",
+  "transition_script_sha256": "a85650a7eac53b87556b75f7663c882a6518eee255102fd5603f38ef1150b99f",
+  "validated_checkpoint_progress": [
+    {
+      "rounds": 2500000,
+      "run_id": "d0a0b9c5aecfa08b818f",
+      "sha256": "c52f1c0b2053de9142a85ba2d84ef77370c64bf22ce8abb53fe13df04697de72"
+    },
+    {
+      "rounds": 2500000,
+      "run_id": "1b5230c892e177ad4df6",
+      "sha256": "c69d77578714f106db15fa360638990d294ed87edd5c9b936930982dbe9933ef"
+    },
+    {
+      "rounds": 2500000,
+      "run_id": "653229252c865641f567",
+      "sha256": "ef1a2f8856bebaa05cefd29dc5cc6476832be7d17eb8fd3ffa452813c6fd5a70"
+    },
+    {
+      "rounds": 2500000,
+      "run_id": "0b6b158bf65ff6ddb0cb",
+      "sha256": "9b74622cac7a2919afbd753b561f2ea401dd5454fde637a6a35481d30788aac1"
+    },
+    {
+      "rounds": 400000,
+      "run_id": "1e1e33d973c2bb8d2575",
+      "sha256": "ec679f9ae9c31d24168cd9cecdd2753fc4bbee36dc1baff96bff0d27609329de"
+    },
+    {
+      "rounds": 100000,
+      "run_id": "8c069d02cceb78ab3ba4",
+      "sha256": "0f6ed8a22d13ef21a0786e57fa7d4d76094eb0e9c6a21825ad4d57944be8692e"
+    },
+    {
+      "rounds": 100000,
+      "run_id": "a519c37d71c983df9033",
+      "sha256": "e81c0daa7445c99113d1feb54eea8e5cbb888726e2bcebd72fdc6464a3fdc15e"
+    },
+    {
+      "rounds": 100000,
+      "run_id": "1710b8f30ae3e31b6ee9",
+      "sha256": "d4a3a7f4e6493e3f15ea1ddeaee2685368358fddfa2bd381ccc55693336f1dab"
+    },
+    {
+      "rounds": 100000,
+      "run_id": "76eb900b2b14c3a6a3f9",
+      "sha256": "23c4fa1ae6315006f74e8d1e465585a6d9d20143e8754ce8887274f8e57d819d"
+    }
+  ],
+  "workers": [
+    {
+      "command": [
+        "C:\\Users\\abhim\\.jarvis\\python\\cpython-3.12.14-windows-x86_64-none\\python.exe",
+        "-c",
+        "from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=24932, pipe_handle=1360)",
+        "--multiprocessing-fork"
+      ],
+      "created": 1796287696.2862296,
+      "parent_pid": 24932,
+      "peak_working_set_bytes": 483409920,
+      "pid": 9432,
+      "rss_bytes": 140771328
+    },
+    {
+      "command": [
+        "C:\\Users\\abhim\\.jarvis\\python\\cpython-3.12.14-windows-x86_64-none\\python.exe",
+        "-c",
+        "from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=24932, pipe_handle=1136)",
+        "--multiprocessing-fork"
+      ],
+      "created": 1796287696.2926805,
+      "parent_pid": 24932,
+      "peak_working_set_bytes": 483631104,
+      "pid": 44972,
+      "rss_bytes": 140767232
+    },
+    {
+      "command": [
+        "C:\\Users\\abhim\\.jarvis\\python\\cpython-3.12.14-windows-x86_64-none\\python.exe",
+        "-c",
+        "from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=24932, pipe_handle=1012)",
+        "--multiprocessing-fork"
+      ],
+      "created": 1796287696.2989795,
+      "parent_pid": 24932,
+      "peak_working_set_bytes": 483782656,
+      "pid": 32280,
+      "rss_bytes": 140517376
+    },
+    {
+      "command": [
+        "C:\\Users\\abhim\\.jarvis\\python\\cpython-3.12.14-windows-x86_64-none\\python.exe",
+        "-c",
+        "from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=24932, pipe_handle=468)",
+        "--multiprocessing-fork"
+      ],
+      "created": 1796287696.3058758,
+      "parent_pid": 24932,
+      "peak_working_set_bytes": 485924864,
+      "pid": 23888,
+      "rss_bytes": 140632064
+    },
+    {
+      "command": [
+        "C:\\Users\\abhim\\.jarvis\\python\\cpython-3.12.14-windows-x86_64-none\\python.exe",
+        "-c",
+        "from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=24932, pipe_handle=420)",
+        "--multiprocessing-fork"
+      ],
+      "created": 1796287696.313014,
+      "parent_pid": 24932,
+      "peak_working_set_bytes": 483381248,
+      "pid": 31856,
+      "rss_bytes": 153669632
+    },
+    {
+      "command": [
+        "C:\\Users\\abhim\\.jarvis\\python\\cpython-3.12.14-windows-x86_64-none\\python.exe",
+        "-c",
+        "from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=24932, pipe_handle=1124)",
+        "--multiprocessing-fork"
+      ],
+      "created": 1796287696.3210933,
+      "parent_pid": 24932,
+      "peak_working_set_bytes": 483250176,
+      "pid": 42484,
+      "rss_bytes": 140861440
+    }
+  ]
+}

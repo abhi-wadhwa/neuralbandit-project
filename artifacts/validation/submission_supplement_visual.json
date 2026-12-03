@@ -1,0 +1,77 @@
+{
+  "status": "passed",
+  "reviewed_at_utc": "2026-12-03T12:41:26.027579+00:00",
+  "reviewer": "execution_optimization",
+  "pdf_path": "paper/neuralbandit_supplement.pdf",
+  "pdf_sha256": "b2d6380115971e5bf709f1171b2132fe4ac8fd7a203b556ad935cd023ab40388",
+  "page_count": 6,
+  "page_coverage": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "rendered_path": "paper/rendered/supplement/page-1.png",
+      "sha256": "19c0994dcc2de35d1700f2fcb55d9333b9019da8a9b313aec2ba552cc5674d66",
+      "candidate_render_matches": true,
+      "visually_inspected": true,
+      "status": "passed"
+    },
+    {
+      "page": 2,
+      "rendered_path": "paper/rendered/supplement/page-2.png",
+      "sha256": "2526efa3479e37dc5445c292034373fdc55e446bf654c54bbe91f9d558ba3e3d",
+      "candidate_render_matches": true,
+      "visually_inspected": true,
+      "status": "passed"
+    },
+    {
+      "page": 3,
+      "rendered_path": "paper/rendered/supplement/page-3.png",
+      "sha256": "102f0498bd2568eff2ceeb14c20d48526501326e44fcaffcce7d94fd848acb8e",
+      "candidate_render_matches": true,
+      "visually_inspected": true,
+      "status": "passed"
+    },
+    {
+      "page": 4,
+      "rendered_path": "paper/rendered/supplement/page-4.png",
+      "sha256": "325af83ea1d43df3b0c126c0e54e37a97c8b10427652b8b0370e5f9e4dc14f00",
+      "candidate_render_matches": true,
+      "visually_inspected": true,
+      "status": "passed"
+    },
+    {
+      "page": 5,
+      "rendered_path": "paper/rendered/supplement/page-5.png",
+      "sha256": "954dafaca7a07a078b59dc14b2adc1c6de4c54e796c6544f578708166bd4b3e3",
+      "candidate_render_matches": true,
+      "visually_inspected": true,
+      "status": "passed"
+    },
+    {
+      "page": 6,
+      "rendered_path": "paper/rendered/supplement/page-6.png",
+      "sha256": "4646117fc77a717d015dd5cb80ccc5fbc97f69d1a99f8fe3e8d382f5e909fb6f",
+      "candidate_render_matches": true,
+      "visually_inspected": true,
+      "status": "passed"
+    }
+  ],
+  "structural_receipt": "paper/validation_v5.json",
+  "structural_receipt_sha256": "c369f574f6a73a51dfbb1c827cc945f721365aa1b1dba225902e17a5fcbb081b",
+  "compiler_log_sha256": "896c4dd73ba73bc031e4e4ab8353f3b7f83fc78eb397d556d464db16a0f84fe4",
+  "issues": [],
+  "notes": [
+    "All six canonical page images visually inspected; no clipping, overlap, missing glyphs, or unreadable tables/equations found.",
+    "All canonical renders exactly match the separately reviewed layout candidate.",
+    "The documented balance=false class option resolves the final-page float/bibliography balancing overflows; no warnings were filtered.",
+    "Reference accuracy and class-balance tables retain all70 numerically audited values; scientific metrics and frozen artifacts were not edited.",
+    "Canonical-class reindexing wording describes invariance for fixed observations and does not imply invariance of learner performance under drift."
+  ]
+}

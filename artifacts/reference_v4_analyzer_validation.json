@@ -1,0 +1,12 @@
+{
+  "checks": [
+    "20 fixture observations / 10 group means",
+    "known accuracy and mistake totals",
+    "zero SD for identical fixtures",
+    "incomplete matrix rejected",
+    "changed config hash rejected"
+  ],
+  "scope": "Synthetic deterministic fixtures only; no bandit training and no scientific result",
+  "script": "reference_v4_analyzer_smoke.py",
+  "status": "passed"
+}

@@ -1,0 +1,16 @@
+{
+  "applied_at_utc": "2026-12-03T08:48:16.303992+00:00",
+  "coordinator_pid": 24932,
+  "environment": {
+    "MKL_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1"
+  },
+  "kind": "validated_pre_import_single_thread_environment",
+  "original_execution_amendment_sha256": "9c7fba7d727ee87b5964c48431d3975d84baa772ec30ef4dfc1e5ef33a67caea",
+  "scientific_source_hash": "d8ea6a42b9a19d5cf1a067c226775260936c642d0a8bec5ee0e1f4a3c585c653",
+  "transition_receipt": "artifacts\\reference_worker_transition_02.json",
+  "validation_receipt": "artifacts\\reference_acceleration_thread_startup_validation.json",
+  "validation_script_sha256": "2d4423ed11ad1b95f56ee9db614b1cd7953f28ab02952b059fc17102ada3b920",
+  "validation_sha256": "5db18442f04fe92018e246ecb10225ec08cd909ac5131c8dce501e5fe5559533"
+}

@@ -1,0 +1,60 @@
+name: Validate submission
+
+on:
+  workflow_dispatch:
+
+# Remote validation is opt-in. Submission checks are executed locally before
+# publication, following the user's local-compute preference.
+
+permissions:
+  contents: read
+
+jobs:
+  scientific-code:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
+        with:
+          python-version: '3.12'
+      - name: Install locked environment
+        run: |
+          python -m pip install uv==0.13.10
+          uv sync --frozen --extra oracle
+      - name: Check code and mathematical tests
+        run: |
+          uv run --frozen ruff check src tests scripts paper/*.py presentation/*.py
+          uv run --frozen pytest -q
+      - name: Exercise portable compact reproduction
+        run: uv run --frozen python scripts/reproduce_submission.py smoke --output runs/ci_submission_smoke --jobs 1
+      - name: Exercise the contribution demonstration
+        run: uv run --frozen python presentation/demo.py --output runs/ci_contribution_demo
+
+  manuscript:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+      - name: Install verified Tectonic binary
+        run: |
+          curl --fail --location --output tectonic.tar.gz https://github.com/tectonic-typesetting/tectonic/releases/download/tectonic%400.17.0/tectonic-0.17.0-x86_64-unknown-linux-gnu.tar.gz
+          echo '1a715688baf591e650c8aeb160ae934e181685eecbb38b317de30b269ac5d606  tectonic.tar.gz' | sha256sum --check
+          tar -xzf tectonic.tar.gz
+          sudo install tectonic /usr/local/bin/tectonic
+      - name: Compile committed publication assets
+        working-directory: paper
+        run: |
+          tectonic --keep-logs main.tex
+          tectonic --keep-logs supplement.tex
+      - name: Compile presentation
+        working-directory: presentation
+        run: tectonic --keep-logs main.tex

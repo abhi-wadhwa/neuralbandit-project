@@ -1,0 +1,52 @@
+{
+  "status": "passed",
+  "scope": "Independent review and archived V5 reanalysis; no fresh learners or reference outcome analysis",
+  "archived_reanalyses": {
+    "development": {
+      "runs": 80,
+      "all_recorded_analysis_files_byte_identical": true,
+      "analysis_files_compared": 9,
+      "published_integrity_sha256": "aaaa2e4aa166f758123f99fd065188dd00cde2965d3391a10d74cfd0b7021c38",
+      "reanalysis_integrity_sha256": "aaaa2e4aa166f758123f99fd065188dd00cde2965d3391a10d74cfd0b7021c38",
+      "per_seed_sha256": "6b4c095deec68249d042956fbf5376897eb49b0d79b70f5f72748a1b3c4698de"
+    },
+    "confirmation": {
+      "runs": 160,
+      "all_recorded_analysis_files_byte_identical": true,
+      "analysis_files_compared": 9,
+      "published_integrity_sha256": "1d24697df86544aa566f0014122aeff40c218217ddb968ebbc335d0ef0f0e66e",
+      "reanalysis_integrity_sha256": "1d24697df86544aa566f0014122aeff40c218217ddb968ebbc335d0ef0f0e66e",
+      "per_seed_sha256": "a19ee2abd3d7d109b1b0906a087ba67ec6439261fc7062fd53451d9f63033aed"
+    }
+  },
+  "scientific_maximum_difference": 0.0,
+  "independent_fixture_tests_passed": 14,
+  "class_extractor_self_test": "passed",
+  "class_plan_helper_and_reconstruction_hashes_verified": true,
+  "reference_correctness_trajectories_read": false,
+  "reference_final_analysis_or_class_extractor_run": false,
+  "frozen_files_modified": false,
+  "input_sha256": {
+    "scripts/compare_followup_results.py": "da04f39c72708843778d2e3ea71ae840ef795336d88a9f92bedacaec780d3da8",
+    "scripts/reference_v4_class_balance.py": "8afef1b7ec7afbe4cd4aa863ec3c7b13bea0ead063a3f4b304c14a4efb1b65c2",
+    "tests/test_followup_review.py": "635189999c40a8fad3876b799718bbb0d37ba1e452995247efa4ec501b6069e1",
+    "docs/FOLLOWUP_REPRODUCTION.md": "c69c2f083df095da74b942ec3d20668345510e1df071a388dcaf43f49374021e",
+    "docs/reference_v4_publication.md": "8eb332bdb3184087840000a241cfbdb3f0258462f59d12b48bf6aa8c8be46442",
+    "artifacts/reference_v4_class_balance_plan.json": "09d2037d8999b8385bf47414a8b4efb961654522ff788c0af9e9abfa40eb107a",
+    "artifacts/reference_v4_label_reconstruction_validation.json": "5a011d43e539a9ea732f4f61a9db78186367947127508dad440c5dc0403b833f",
+    "scripts/reference_v4_publication.py": "101b8463d918978deebde8557ff9c2d8cc6c670ced48df768c36570aac47cc5b",
+    "scripts/reference_v4_label_reconstruction.py": "fbb6ca9b62d22d7db03a8bfd79e59883bf96e5f7c900371208cd9d8c0a39d234",
+    "artifacts/optimization_v5_development_plan.json": "da0c1b0f6ab4756ca3cdf69beddd02b78ee1bb1ceb5fa88794c5e38b1116dbc6",
+    "artifacts/optimization_v5_confirmation_plan.json": "adbf498cef1693591478f9da7f36a11b4cbab28d3ee2b92500043d110f1ffad4",
+    "scripts/optimize_v5_committee.py": "f5bfd051c7d6c56a705a384820b56ed80c3d6b0b8532bd055cb2bd34dc1c7cb7"
+  },
+  "comparison_receipt_sha256": {
+    "artifacts/followup_v5_development_comparison_review.json": "2376ca9bfac2b19d53866cae92b35079d6c56136e0b892adfcbb621837b34203",
+    "artifacts/followup_v5_confirmation_comparison_review.json": "4a89d9b055319ee12a618656b75eeb5f4174f3d0de76f11cf7e096b31df68ee6"
+  },
+  "limits": [
+    "Same-workspace reanalysis, not a second-machine fresh reproduction",
+    "Class extractor reviewed and tested on artificial fixtures only; final analysis remains gated on complete reference evidence",
+    "Runtime and RSS are explicitly excluded from scientific equality; identity/count fields and development selection are checked separately"
+  ]
+}

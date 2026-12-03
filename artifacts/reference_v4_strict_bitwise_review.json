@@ -1,0 +1,27 @@
+{
+  "status": "passed",
+  "scope": "Read-only strict array/scalar bit comparison of the two existing continuation validation pairs; no learner execution",
+  "excluded_fields": [
+    "elapsed_seconds",
+    "peak_rss_bytes",
+    "rounds_per_second"
+  ],
+  "records": [
+    {
+      "run_id": "d0a0b9c5aecfa08b818f",
+      "scientific_values_bitwise_equal_including_signed_zero": true,
+      "input_sha256": {
+        "runs/reference_acceleration_checkpoint/original/d0a0b9c5aecfa08b818f/checkpoint.pt": "dd1c7d7a72f26cf2603589f6fefe8a89347d8c0a4de602a90e57dcab082b814c",
+        "runs/reference_acceleration_checkpoint/optimized/d0a0b9c5aecfa08b818f/checkpoint.pt": "95b2257f21fd4f5384f26f030419dbd6d58062cbdedbd91b8f11bdfe30285dc2"
+      }
+    },
+    {
+      "run_id": "1b5230c892e177ad4df6",
+      "scientific_values_bitwise_equal_including_signed_zero": true,
+      "input_sha256": {
+        "runs/reference_acceleration_checkpoint/original/1b5230c892e177ad4df6/checkpoint.pt": "a557b7357e3d3689d67f776ac26ba0b6854a64d2e1271eb371dd4ff6701d509e",
+        "runs/reference_acceleration_checkpoint/optimized/1b5230c892e177ad4df6/checkpoint.pt": "a0c996e23da29a0bc5853c2e68d01d30d509103c00397cc0391f5086e5b6cd11"
+      }
+    }
+  ]
+}

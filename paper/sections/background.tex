@@ -1,0 +1,55 @@
+﻿\section{Background and Reproduction Contract}
+At round \(t\), the learner observes \(x_t\in\R^d\), selects
+\(A_t\in\{1,\ldots,K\}\), and sees only \(R_t(A_t)\in[0,1]\).
+With \(\mu_t(x,a)=\E[R_t(a)\mid x]\), our synthetic endpoint is
+\begin{equation}
+ \mathcal R_T=\sum_{t=1}^T
+ \left[\max_a\mu_t(x_t,a)-\mu_t(x_t,A_t)\right].
+ \label{eq:regret}
+\end{equation}
+This cumulative expected pseudo-regret on the realized action path
+uses a dynamic oracle. On deterministic classification streams it
+equals mistakes against the perfect label, not regret against an
+offline classifier.
+
+NeuralBandit uses EXP3-style selection \cite{auer2002,allesiardo2014}.
+NeuralUCB uses neural confidence features \cite{zhou2020neuralucb},
+and Deep Bayesian Bandits compares posterior approximations
+\cite{riquelme2018}; neither is an implemented comparator here.
+Regression-oracle reductions such as SquareCB \cite{foster2020squarecb}
+motivate reward fitting but require their own exploration and
+assumptions. Our update replacement does not instantiate those
+guarantees. Importance weighting's interaction with neural training
+\cite{byrd2019}, practical contextual-bandit loss estimators
+\cite{bietti2021}, and misspecification-aware safe policies
+\cite{krishnamurthy2021} also precede this work.
+
+The reference reconstruction follows the source's fifteen-member
+width/rate bank: \(\{1,5,25,50,100\}\times\{.01,.1,1\}\), action
+exploration .005 and model exploration .1.
+Half-squared error, no biases, lowest-index ties, the sampled model's
+actual action propensity, and NB3 feedback attribution are disclosed
+interpretations of underspecified details. Baseline conventions are
+recorded in the reproduction contract; unavailable author code prevents
+an exact implementation-equivalence claim.
+NB3 maintains one selector per action; our interpretation credits
+the observed joint-policy reward to each selector's sampled model.
+This supplies no unplayed-action rewards. Equations below describe
+NB2 and its controlled extensions, rather than this NB3 variant.
+
+The reference uses CoverType's seven labels and a 94-feature binary
+encoding of its 54 raw features \cite{blackard1998,allesiardo2014}.
+Its quantile thresholds use all contexts transductively, without
+using labels; the extension instead fits them on a disjoint
+calibration partition.
+We infer the 2.5-million-round horizon from the source figure and use
+circular label shifts every 500,000 rounds. Published stationary
+final-window accuracies are NB2 76\%, NB3 73\%, LinUCB 72\%, linear
+CTS 73\%, and Banditron 57\%. We compare against these rounded values
+using the final 100,000 predictions. The source classifier's
+per-example predictions are unavailable: \(0.93t-\sum_{s\leq t}R_s\)
+is only an accuracy-offset proxy. A shared comparator cancels from
+pairwise algorithm differences on the same stream, but its missing
+trajectory prevents recovering the source's absolute regret curve.
+Completing this benchmark does
+not establish numerical agreement with its published results.

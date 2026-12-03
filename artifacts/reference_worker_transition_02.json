@@ -1,0 +1,190 @@
+{
+  "amendment_sha256": "9c7fba7d727ee87b5964c48431d3975d84baa772ec30ef4dfc1e5ef33a67caea",
+  "at_utc": "2026-12-03T08:48:14.153690+00:00",
+  "backup_directory": "C:\\Users\\abhim\\Documents\\neuralbandit-project\\runs\\reference_acceleration_transition_backup_20261203T084814Z",
+  "checkpoint_backups": [
+    {
+      "rounds": 2500000,
+      "run_id": "d0a0b9c5aecfa08b818f",
+      "sha256": "c52f1c0b2053de9142a85ba2d84ef77370c64bf22ce8abb53fe13df04697de72"
+    },
+    {
+      "rounds": 2500000,
+      "run_id": "1b5230c892e177ad4df6",
+      "sha256": "c69d77578714f106db15fa360638990d294ed87edd5c9b936930982dbe9933ef"
+    },
+    {
+      "rounds": 2500000,
+      "run_id": "653229252c865641f567",
+      "sha256": "ef1a2f8856bebaa05cefd29dc5cc6476832be7d17eb8fd3ffa452813c6fd5a70"
+    },
+    {
+      "rounds": 2400000,
+      "run_id": "0b6b158bf65ff6ddb0cb",
+      "sha256": "38e052cdc65e265c26b3a315b2e7e4d0efbb7bcfb73ef7eb5cc1bc2457b17ebb"
+    },
+    {
+      "rounds": 300000,
+      "run_id": "1e1e33d973c2bb8d2575",
+      "sha256": "bfcf032efb881ad72ea5c0da0c5abbefae57fbd2c0226ef0410f9eedac327f51"
+    }
+  ],
+  "command": [
+    "C:\\Users\\abhim\\Documents\\neuralbandit-project\\.venv\\Scripts\\python.exe",
+    "C:\\Users\\abhim\\Documents\\neuralbandit-project\\scripts\\reference_acceleration_run.py",
+    "resume",
+    "--jobs",
+    "6"
+  ],
+  "execution_environment_receipt": "artifacts\\reference_execution_environment_20261203T084814Z.json",
+  "kind": "operational_worker_count_transition_no_scientific_change",
+  "launched_pid": 45324,
+  "memory_gate": {
+    "current_worker_rss_bytes": 498626560,
+    "interpretation": "Conservative operational estimate, not a guarantee against paging",
+    "minimum_startup_reserve_bytes": 268435456,
+    "observed_min_available_bytes": 4742586368,
+    "passed": true,
+    "per_worker_startup_allowance_bytes": 524288000,
+    "projected_startup_free_bytes": 2095484928,
+    "proposed_workers": 6
+  },
+  "memory_gate_immediately_before_stop": {
+    "current_worker_rss_bytes": 498626560,
+    "interpretation": "Conservative operational estimate, not a guarantee against paging",
+    "minimum_startup_reserve_bytes": 268435456,
+    "observed_min_available_bytes": 4742586368,
+    "passed": true,
+    "per_worker_startup_allowance_bytes": 524288000,
+    "projected_startup_free_bytes": 2095484928,
+    "proposed_workers": 6
+  },
+  "new_process_record": {
+    "amendment": "artifacts\\reference_v4_execution_amendment.json",
+    "pid": 24932,
+    "started_at_utc": "2026-12-03T08:48:16.172707+00:00",
+    "status": "running",
+    "workers": 6
+  },
+  "observation_sha256": "fa17033c1f654fac122ea6badcff947ce798479799af60c7f47a88a0b7e1b7c8",
+  "old_process_record": {
+    "amendment": "artifacts\\reference_v4_execution_amendment.json",
+    "pid": 28456,
+    "started_at_utc": "2026-12-03T08:44:57.318370+00:00",
+    "status": "running",
+    "workers": 3
+  },
+  "plan_sha256": "e91d9225e5514492cd89cc7ccd5ab361170bbfdf2574064ea13fedc5ef57a746",
+  "resume_checkpoints": [
+    {
+      "rounds": 2500000,
+      "run_id": "d0a0b9c5aecfa08b818f",
+      "sha256": "c52f1c0b2053de9142a85ba2d84ef77370c64bf22ce8abb53fe13df04697de72"
+    },
+    {
+      "rounds": 2500000,
+      "run_id": "1b5230c892e177ad4df6",
+      "sha256": "c69d77578714f106db15fa360638990d294ed87edd5c9b936930982dbe9933ef"
+    },
+    {
+      "rounds": 2500000,
+      "run_id": "653229252c865641f567",
+      "sha256": "ef1a2f8856bebaa05cefd29dc5cc6476832be7d17eb8fd3ffa452813c6fd5a70"
+    },
+    {
+      "rounds": 2400000,
+      "run_id": "0b6b158bf65ff6ddb0cb",
+      "sha256": "38e052cdc65e265c26b3a315b2e7e4d0efbb7bcfb73ef7eb5cc1bc2457b17ebb"
+    },
+    {
+      "rounds": 300000,
+      "run_id": "1e1e33d973c2bb8d2575",
+      "sha256": "bfcf032efb881ad72ea5c0da0c5abbefae57fbd2c0226ef0410f9eedac327f51"
+    }
+  ],
+  "resumed_at_utc": "2026-12-03T08:48:16.309504+00:00",
+  "source_hash": "d8ea6a42b9a19d5cf1a067c226775260936c642d0a8bec5ee0e1f4a3c585c653",
+  "status": "resumed",
+  "stderr": "artifacts\\reference_acceleration_20261203T084814Z.stderr.log",
+  "stdout": "artifacts\\reference_acceleration_20261203T084814Z.stdout.log",
+  "stopped_at_utc": "2026-12-03T08:48:14.834990+00:00",
+  "validated_startup_environment": {
+    "environment": {
+      "MKL_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1"
+    },
+    "validation_receipt": "artifacts\\reference_acceleration_thread_startup_validation.json",
+    "validation_script_sha256": "2d4423ed11ad1b95f56ee9db614b1cd7953f28ab02952b059fc17102ada3b920",
+    "validation_sha256": "5db18442f04fe92018e246ecb10225ec08cd909ac5131c8dce501e5fe5559533"
+  },
+  "verified_stop_order": [
+    {
+      "command": [
+        "C:\\Users\\abhim\\.jarvis\\python\\cpython-3.12.14-windows-x86_64-none\\python.exe",
+        "-c",
+        "from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=28456, pipe_handle=1332)",
+        "--multiprocessing-fork"
+      ],
+      "created": 1796287497.484866,
+      "parent_pid": 28456,
+      "peak_working_set_bytes": 483635200,
+      "pid": 15640,
+      "rss_bytes": 143331328
+    },
+    {
+      "command": [
+        "C:\\Users\\abhim\\.jarvis\\python\\cpython-3.12.14-windows-x86_64-none\\python.exe",
+        "-c",
+        "from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=28456, pipe_handle=824)",
+        "--multiprocessing-fork"
+      ],
+      "created": 1796287497.4946835,
+      "parent_pid": 28456,
+      "peak_working_set_bytes": 483524608,
+      "pid": 44460,
+      "rss_bytes": 214626304
+    },
+    {
+      "command": [
+        "C:\\Users\\abhim\\.jarvis\\python\\cpython-3.12.14-windows-x86_64-none\\python.exe",
+        "-c",
+        "from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=28456, pipe_handle=1136)",
+        "--multiprocessing-fork"
+      ],
+      "created": 1796287497.5039036,
+      "parent_pid": 28456,
+      "peak_working_set_bytes": 486535168,
+      "pid": 34948,
+      "rss_bytes": 140668928
+    },
+    {
+      "command": [
+        "C:\\Users\\abhim\\.jarvis\\python\\cpython-3.12.14-windows-x86_64-none\\python.exe",
+        "C:\\Users\\abhim\\Documents\\neuralbandit-project\\scripts\\reference_acceleration_run.py",
+        "resume",
+        "--jobs",
+        "3"
+      ],
+      "created": 1796287495.850299,
+      "parent_pid": 33532,
+      "peak_working_set_bytes": 67887104,
+      "pid": 28456,
+      "rss_bytes": 67809280
+    },
+    {
+      "command": [
+        "C:\\Users\\abhim\\Documents\\neuralbandit-project\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\abhim\\Documents\\neuralbandit-project\\scripts\\reference_acceleration_run.py",
+        "resume",
+        "--jobs",
+        "3"
+      ],
+      "created": 1796287495.817358,
+      "parent_pid": 16980,
+      "peak_working_set_bytes": 4325376,
+      "pid": 33532,
+      "rss_bytes": 4313088
+    }
+  ]
+}

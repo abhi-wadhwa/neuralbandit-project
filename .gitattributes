@@ -8,3 +8,7 @@
 scripts/** -text whitespace=cr-at-eol
 configs/** -text whitespace=cr-at-eol
 artifacts/** -text whitespace=cr-at-eol
+docs/** -text whitespace=cr-at-eol
+# Publication manifests bind generated sources and figures byte-for-byte.
+paper/** -text whitespace=cr-at-eol
+presentation/** -text whitespace=cr-at-eol

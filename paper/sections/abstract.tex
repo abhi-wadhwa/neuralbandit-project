@@ -1,0 +1,30 @@
+﻿\begin{abstract}
+Neural contextual-bandit committees couple reward prediction with
+online model selection. A 100-run historical reconstruction does not
+recover the reported neural advantage: NeuralBandit2 reaches 63.17\%
+stationary final-window accuracy versus the source's 76\%, while LinUCB reaches
+72.06\% versus 72\%. We then investigate reward fitting under fixed
+exploration and selector rules. Factorial development selects
+unweighted squared-error updates; independent confirmation retains
+normalized importance weighting and LinUCB. In a subsequent 600-run
+evaluation spanning four synthetic tasks and two CoverType streams,
+unweighted fitting beats matched conditional-update NeuralBandit2
+on all six tasks. The primary irregular-stream regret reduction is
+22.36\% (919.27), with paired 95\% bootstrap interval [815.17,1036.06]
+and twenty wins in twenty seeds. The result is not universal:
+marginal importance weighting is better under changing CoverType
+labels, and LinUCB wins five of the six task comparisons.
+Normalization removes measured extreme saturation without
+reproducing the weighting-cohort gain; fixed-feedback probes
+show fitting gains without new observations.
+A separate committee-size study selects three width-25 members
+at different learning rates, using 86.19\% fewer trainable weights.
+Its 4.44\% lower aggregate mean regret does not meet the
+predeclared superiority rule (\(p=.1094\)); lower elapsed time
+is descriptive under shared-host execution.
+Unweighted regression changes the supervised target under
+misspecification. The contribution is a controlled account of
+reproduction discrepancies, task-dependent fitting gains, and an
+efficiency tradeoff, without a new regret guarantee or general
+neural-bandit superiority.
+\end{abstract}

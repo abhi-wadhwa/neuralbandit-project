@@ -1,0 +1,58 @@
+\begin{frame}{Historical reference: the complete learning curves}
+\centering\includegraphics[width=.99\textwidth,height=.62\textheight,keepaspectratio]{figures/reference_v4_curves.pdf}
+\small 100 runs; ten seeds per method/condition; 2.5 million rounds per run.
+\par Mean $\pm$ one seed SD, not confidence intervals. Dashed uniform-action line: analytic expectation, without a variance band.
+\par\footnotesize Perfect-label mistakes are not the source's unavailable offline-classifier regret. The full horizon is inferred from its figure.
+\end{frame}
+\begin{frame}{Source comparison: final 100,000 predictions}
+\centering\small\setlength{\tabcolsep}{5pt}
+\begin{tabular}{lrrrr}\toprule
+ & Source & Stationary & Difference & Changing\\
+Method & (\%) & (\%) & (pp) & (\%)\\\midrule
+NB2 & 76 & $63.17\pm2.30$ & -12.83 & $56.10\pm1.89$ \\
+NB3 & 73 & $62.23\pm2.30$ & -10.77 & $51.65\pm7.60$ \\
+Banditron & 57 & $59.48\pm1.30$ & 2.48 & $56.35\pm1.48$ \\
+LinUCB & 72 & $72.06\pm0.10$ & 0.06 & $54.62\pm10.26$ \\
+Linear TS & 73 & $71.83\pm0.09$ & -1.17 & $64.48\pm6.66$ \\
+\bottomrule\end{tabular}
+\vspace{4mm}\par\small Reproduced accuracy: mean $\pm$ sample SD over ten seeds. Difference is reproduced minus rounded source stationary accuracy.
+\vspace{3mm}\par No numerical source drift accuracy is supplied. Completing the benchmark establishes a reproduction attempt; numerical agreement is assessed by these differences.
+\end{frame}
+\begin{frame}{Direct comparison across all six extension tasks}
+\centering\small\setlength{\tabcolsep}{5pt}\begin{tabular}{lrrrr}\toprule
+Task & Rounds & Matched NB2 & UNW & LinUCB\\\midrule
+Stationary, scale 1 & 20k & 3,033 & 1,952 & 639 \\
+Irregular, scale 1 & 20k & 4,111 & 3,192 & 2,894 \\
+Stationary, scale 4 & 20k & 4,474 & 2,836 & 1,185 \\
+Irregular, scale 4 & 20k & 6,423 & 4,861 & 4,108 \\
+CoverType, changing & 50k & 28,407 & 26,365 & 28,946 \\
+CoverType, stationary & 50k & 22,830 & 19,110 & 15,472 \\
+\bottomrule\end{tabular}
+\vspace{2mm}\par\small Means over twenty seeds; lower is better. Synthetic: expected pseudo-regret. CoverType: perfect-label mistakes. Compare within rows.
+\vspace{2mm}\par\small\textbf{Changing CoverType counterexample:} M-IPS has 24,936.05 mistakes versus 26,364.65 for UNW. UNW makes 5.73\% more mistakes (20/20 paired losses; Holm $p=4.39\times10^{-5}$).
+\vspace{2mm}\par\footnotesize Study: 600 runs, five methods. M-IPS and N-IPS are fully reported in the paper. NB2 uses matched extension hyperparameters, separate from the historical reference.
+\end{frame}
+\begin{frame}{Direct comparison: the declared primary and its limits}
+\large Default-scale irregular task: matched NB2 minus UNW.
+\vspace{4mm}\par Mean paired benefit: $919.27$ (22.36\%).
+\par 95\% paired whole-seed bootstrap interval: $[815.17, 1,036.06]$.
+\par 20/20 wins; exact two-sided sign $p=1.91\times10^{-6}$.
+\vspace{3mm}\par\textbf{Predeclared support rule: met.}
+\vspace{3mm}\small\begin{itemize}
+\item Positive mean, positive interval lower bound, and sign $p<.05$ are all required; the sign test addresses a different null from the mean.
+\item Twenty-three secondary sign tests receive Holm adjustment; bootstrap intervals remain unadjusted.
+\item Fixed configurations, one real dataset, and no modern neural confidence/posterior baseline. No universal ranking follows.
+\end{itemize}\end{frame}
+\begin{frame}{A smaller committee: efficiency with an inconclusive primary}
+\centering\small\setlength{\tabcolsep}{5pt}\begin{tabular}{lrrr}\toprule
+Method & Members & Neural weights & Mean regret $\pm$ SD\\\midrule
+Full UNW & 15 & 79,821 & $3,211\pm209$ \\
+Three-rate UNW & 3 & 11,025 & $3,068\pm325$ \\
+Matched NB2 & 15 & 79,821 & $4,509\pm289$ \\
+LinUCB & -- & -- & $2,247\pm65$ \\
+\bottomrule\end{tabular}
+\vspace{3mm}\par\small Ten seed clusters; each averages four tasks at 20k rounds. SD is across seed means, not a confidence interval.
+\vspace{2mm}\par\textbf{Predeclared superiority rule: not met.}
+\par Full minus small: $142.63$; 95\% CI $[14.66, 250.05]$; 8/10 wins, sign $p=0.1094$.
+\vspace{2mm}\par 86.2\% fewer neural weights; shared-host runtime is descriptive. No superiority over full UNW, equivalence, or noninferiority claim follows.
+\end{frame}

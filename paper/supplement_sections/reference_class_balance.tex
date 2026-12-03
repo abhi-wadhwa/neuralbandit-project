@@ -1,0 +1,59 @@
+\section{Exploratory Reference Class-Balance Diagnostic}
+\label{sec:reference-class-balance}
+This section concerns the separate historical CoverType reference:
+five methods, two conditions, ten seeds, and 2.5 million rounds per run.
+It does not pool observations with the weighting cohort above.
+The descriptive plan was declared after reference execution began and
+partial aggregate rewards existed, but before class-specific recalls
+were computed or inspected. It is not part of the original frozen
+reference protocol or any confirmatory testing family.
+
+For each completed run, let \(n_c\) be the number of final-window
+examples with true class \(c\), and let \(k_c\) count correct predictions
+among them. The window is exactly the final 100,000 rounds used for
+the source-accuracy comparison. We report
+\[
+ \mathrm{micro}=\frac{\sum_{c=0}^{6}k_c}{100{,}000},
+ \qquad
+ \mathrm{macro}=\frac{1}{7}\sum_{c=0}^{6}\frac{k_c}{n_c}.
+\]
+Macro recall gives each class equal weight; micro accuracy weights
+classes by their observed frequencies. Macro recall is unavailable
+if any of the seven classes has zero support; no class or seed is
+silently omitted. Seed means and sample standard deviations are
+computed after forming each seed's metric.
+
+\begin{table*}[t]
+\caption{Final-window micro accuracy and macro recall in percent,
+mean \(\pm\) sample SD over ten reference seeds. Macro recall is an
+exploratory diagnostic, not a replacement for the source endpoint.
+A dash denotes an unavailable complete-seven-class macro statistic.}
+\label{tab:reference-class-balance}
+\centering
+\begin{tabular}{lrrrr}
+\toprule
+&\multicolumn{2}{c}{Stationary}&\multicolumn{2}{c}{Changing labels}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Method & Micro accuracy & Macro recall & Micro accuracy & Macro recall\\
+\midrule
+\tablerows{generated/reference_v4_class_balance_rows.tex}
+\bottomrule
+\end{tabular}
+\end{table*}
+
+True labels are reconstructed from the checksummed dataset, recorded
+shuffle and starting offset, wraparound order, and circular label
+changes. Full permutation hashes must match the run manifests, and
+each reconstructed micro accuracy must equal the original recorded
+final-window accuracy. The window lies within one regime. Reindexing these same recorded
+observations by canonical class names leaves the macro average unchanged.
+The release retains all 700 class/seed cells and their support counts,
+not only the aggregate table.
+
+Only correctness rewards, not the wrong predicted action identities,
+are retained in these checkpoints. They suffice for true-class recall
+but do not identify a full confusion matrix, precision, or F1.
+No hypothesis tests, candidate selection, or additional model fitting
+use this diagnostic. Unequal micro and macro values show
+sensitivity to class-frequency weighting; they do not by themselves
+identify its cause or establish a performance defect.

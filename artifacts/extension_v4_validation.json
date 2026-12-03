@@ -1,0 +1,28 @@
+{
+  "status": "passed",
+  "checked_at_utc": "2026-12-03T09:15:04.541579+00:00",
+  "raw_runs": 600,
+  "paired_comparisons": 24,
+  "method_mean_groups": 30,
+  "secondary_tests": 23,
+  "max_per_seed_difference": 5.820766091346741e-11,
+  "max_statistical_difference": 1.0118128557223827e-11,
+  "sign_tests_match": true,
+  "holm_adjustment_matches": true,
+  "analysis_inputs_verified": 3600,
+  "plan_sha256": "d4c011aede5ffa35b4368b161113b3e2099656a36f093d117ff3877898665856",
+  "analysis_artifacts": {
+    "analysis.json": "a96b66ea2368dafece24db24ed62402460881b7ce8edbd1d545a25ab18b830de",
+    "curve_data.csv": "dfe7312945c18f7cdfc324cf0f1f5130e805cc3a8c315a51fc0e6c035a7bd00f",
+    "curves.pdf": "97470521aefb5638c9d618cd815929390a9a99831d9abb463120488d0541b50c",
+    "curves.png": "8cde3bd152723d6973098aa9e7ace877a52039feff303964a698cc897d89fc86",
+    "integrity.json": "55d47dc633b782b9d03d6a0e56465eedaee36b6697f8f354d64de4a11c716952",
+    "method_means.csv": "e377e528bb02029b1d43b1bf7131f6567d62de822b87df35bda9aad8d7aaf34e",
+    "paired_comparisons.csv": "3489be1883365c2f8aeca6cce8b371539c58179c4e448b6264ca4fbb1fff426c",
+    "per_seed.csv": "23ca48c8ccc1a25ba3c7e7bb057c7dab459351b3e4b71816fe7e14ebaa5a1abd",
+    "review.md": "c03d77f1c48375730e876ed29dc4dab9f65eab5e2ede9d45fc066cee1361cc66"
+  },
+  "raw_input_hash_binding": "analysis.json:inputs, bound by analysis_artifacts SHA-256",
+  "verifier_sha256": "1f04ee449cfe5b5672557ca3ff2e0a496b9fff1a8a1200645093c7a027029382",
+  "scope": "Independent raw-summary reanalysis; no training and no imported inference helpers"
+}

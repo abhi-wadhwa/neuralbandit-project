@@ -1,0 +1,40 @@
+{
+  "status": "passed",
+  "study": "extension",
+  "complete_study_runs": 600,
+  "complete_study_rounds": 18000000,
+  "compression": "ZIP_DEFLATED level 1",
+  "streamed_and_readback_sha256_verified": true,
+  "archives": [
+    {
+      "filename": "neuralbandit-v4-extension-raw-evidence.zip",
+      "sha256": "67c23d7594752da9ec04fac5b8023683600e7745c4961d4cf9c84f951a79083e",
+      "bytes": 815401221,
+      "files": 3617,
+      "raw_runs": 600
+    }
+  ],
+  "exporter_sha256": "efced4d408d03e16ddaca58c64f8183c2195b6f378af719ea9be9253a9766ac3",
+  "archive_directory": "dist/release-evidence-extension",
+  "execution": {
+    "priority": "BelowNormal",
+    "preimport_environment": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1"
+    },
+    "numerical_learners_run": false,
+    "checkpoint_objects_loaded": false,
+    "observed_process_rss_bytes": 29122560,
+    "observed_process_peak_rss_bytes_at_sample": 30613504,
+    "observed_process_private_bytes": 20721664,
+    "memory_measurement_scope": "Single in-progress process sample, not a measured lifetime maximum"
+  },
+  "validation": {
+    "streamed_write_and_full_archive_readback": "passed",
+    "complete_fixed_matrix_runs": 600,
+    "completed_study_rounds": 18000000,
+    "independent_receipt": "artifacts/extension_v4_validation.json",
+    "no_reference_archive_or_final_followup_slides_created": true
+  }
+}

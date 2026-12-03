@@ -1,0 +1,75 @@
+All 600 planned runs completed and passed independent verification.
+Table~\ref{tab:direct} includes every method/task mean and seed SD.
+The primary matched-NB2-minus-\unw{} reduction was
+\DirectBenefit{} (\DirectPercent{}), paired interval
+\DirectInterval{}, with \DirectWins{} wins and sign
+\(p=\)~\DirectP{}.
+It \DirectSupport{} the predeclared support rule.
+The original-mechanism comparison therefore no longer relies on
+chaining effects across earlier cohorts.
+
+\begin{table*}[t]
+\caption{Direct comparison: mean cumulative outcome \(\pm\) seed SD,
+20 paired seeds per task. The first four rows are synthetic
+expected pseudo-regret at 20k rounds; the last two are CoverType
+perfect-label mistakes at 50k rounds. Lower is better.
+NB2 uses matched extension settings, not historical reference
+hyperparameters. Raw outcomes of unlike tasks are not pooled.}
+\label{tab:direct}
+\centering
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrrrr}
+\toprule
+Task & Matched NB2 & \mips{} & \nips{} & \unw{} & LinUCB\\
+\midrule
+\tablerows{generated/extension_v4_rows.tex}
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\begin{table*}[t]
+\caption{Matched NB2 minus \unw{} on the separate direct-comparison
+cohort. Positive benefits favor \unw{}. All intervals are
+unadjusted paired bootstrap intervals. The default irregular
+test is primary; other \(p\)-values are Holm-adjusted within
+the full 23-test secondary family, including the other controls.}
+\label{tab:direct-effects}
+\centering
+\begin{tabular}{lrrrrr}
+\toprule
+Task & Benefit & Relative benefit & 95\% interval & Wins & \(p\)\\
+\midrule
+\tablerows{generated/extension_v4_effect_rows.tex}
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\unw{} beat matched conditional NB2 in all twenty seeds of
+each task (Table~\ref{tab:direct-effects}). Synthetic reductions
+ranged from 22.36\% to 36.60\%; CoverType mistake reductions
+were 16.30\% stationary and 7.19\% under label changes.
+It also beat \nips{} on all six tasks and \mips{} on five.
+Stronger nonlinearity did not reverse the synthetic ranking:
+LinUCB retained lower mean regret on all four synthetic tasks.
+
+The changing-label CoverType task provides a clear counterexample
+to a universal weighting claim. \mips{} incurred 24,936.05
+mistakes versus 26,364.65 for \unw{}, a difference of
+1,428.60 (paired interval for \mips{} minus \unw{}
+[-1592.25,-1254.42]). \unw{} lost all twenty pairs,
+with adjusted \(p=4.387\times10^{-5}\), and made 5.73\%
+more mistakes than \mips{}. Removing inverse weights is
+therefore not uniformly preferable, even within one real dataset.
+
+Conversely, \unw{} beat LinUCB on this same changing task:
+2,581.55 fewer mistakes (8.92\%), interval [2394.80,2775.46],
+twenty wins and adjusted \(p=4.387\times10^{-5}\).
+LinUCB won the other five task-level comparisons, including
+stationary CoverType by 3,637.60 mistakes.
+All 23 secondary sign tests survived Holm correction, including
+comparisons favoring a control; the largest adjusted \(p\)
+was .0004025. These results establish task-dependent advantages
+of fixed configurations, not superiority over optimally tuned
+or modern neural baselines. In particular, this LinUCB does
+not forget old observations, limiting the strength of the
+nonstationary comparison.

@@ -1,0 +1,138 @@
+\section{Reward Learning and Controlled Interventions}
+\subsection{Committee policy and update}
+Member \(m\) maintains a separate one-hidden-layer sigmoid network
+for each action, with prediction \(s_{m,a}(x)\).
+For \(M=15\) members, define
+\begin{align}
+ q_t(m)&=(1-\gamma)\frac{\exp(v_{t,m})}{\sum_j\exp(v_{t,j})}
+                    +\frac{\gamma}{M},\\
+ \pi_{t,m}(a\mid x)&=(1-\epsilon)
+       \ind\{a=\argmax_b s_{m,b}(x)\}+\frac{\epsilon}{K}.
+\end{align}
+The learner samples \(M_t\sim q_t\), then \(A_t\sim\pi_{t,M_t}\).
+Its marginal action probability is
+\begin{equation}
+ p_t(a\mid x)=\sum_m q_t(m)\pi_{t,m}(a\mid x).
+ \label{eq:mixture}
+\end{equation}
+With \(\ell(s,r)=\tfrac12(s-r)^2\), all members update only their
+played-action parameters:
+\begin{equation}
+ \theta_{m,A_t}\leftarrow\theta_{m,A_t}
+  -\eta_m w_t\nabla_{\theta_{m,A_t}}\ell(s_{m,A_t}(x_t),R_t).
+ \label{eq:update}
+\end{equation}
+The reference interpretation uses
+\(w_t=1/\pi_{t,M_t}(A_t\mid x_t)\). The present neural anchor,
+\mips{}, uses \(1/p_t(A_t\mid x_t)\).
+The scale control, \nips{}, uses \(1/[Kp_t(A_t\mid x_t)]\);
+the selected alternative, \unw{}, uses \(w_t=1\).
+The selector update remains
+\begin{equation}
+ v_{t+1,m}=v_{t,m}
+ +\frac{\gamma}{M}\frac{\ind\{m=M_t\}R_t}{q_t(M_t)}.
+ \label{eq:selector}
+\end{equation}
+Log weights are recentered for numerical stability. No forgetting,
+replay, clipping, momentum, or optimizer change is added online.
+
+\begin{algorithm}[t]
+\caption{Committee learning with a controlled reward weight}
+\label{alg:committee}
+\begin{algorithmic}[1]
+\Require Members \(\theta\), steps \(\eta_m\), \(\epsilon,\gamma\), weighting rule
+\State Initialize member weights and \(v_m=0\).
+\For{\(t=1,\ldots,T\)}
+ \State Receive \(x_t\); compute \(q_t\); sample \(M_t\sim q_t\).
+ \State Form \(\pi_{t,M_t}\); sample \(A_t\sim\pi_{t,M_t}\).
+ \State If required, compute \(p_t(A_t\mid x_t)\) from all advice.
+ \State Observe only \(R_t=R_t(A_t)\).
+ \State Set \(w_t\) to \(1/p_t\), \(1/(Kp_t)\), or \(1\).
+ \For{\(m=1,\ldots,M\)}
+  \State Update \(\theta_{m,A_t}\) by Eq.~\eqref{eq:update}.
+ \EndFor
+ \State Update sampled-model log weight by Eq.~\eqref{eq:selector}.
+\EndFor
+\end{algorithmic}
+\end{algorithm}
+
+\subsection{Targets, normalization, and misspecification}
+Fix the pre-action history, context, and parameters. Let \(g_a\)
+be the expected selected-action loss gradient for a member if
+action \(a\) is observed. The behavior probabilities are held
+fixed during differentiation. Full support gives
+\begin{align}
+ \E[g_A/p_t(A)]&=\sum_a g_a, \label{eq:sum}\\
+ \E[g_A/(Kp_t(A))]&=K^{-1}\sum_a g_a,\\
+ \E[g_A]&=\sum_a p_t(a)g_a. \label{eq:behavior}
+\end{align}
+Thus normalization preserves the summed objective's minimizers
+but divides its stochastic update by \(K\). It is algebraically
+equivalent to dividing all neural learning rates by \(K\), not a
+new unbiased estimator of the same unscaled gradient.
+Under uniform logging, \(p_t(a)=1/K\), \nips{} and \unw{} updates
+must coincide pathwise for identical examples and initialization.
+
+Conditional and marginal IPS both estimate Eq.~\eqref{eq:sum}.
+For a fixed gradient contribution \(G_A\), conditioning the
+conditional-IPS estimator on \(A,R_t\) yields
+\begin{equation}
+ \E\!\left[\frac{G_A}{\pi_{t,M_t}(A)}
+       \,\middle|\, A,R_t\right]=\frac{G_A}{p_t(A)},
+\end{equation}
+The conditional model probability is
+\(q_t(m)\pi_{t,m}(A)/p_t(A)\). This is a conditional
+variance-reduction statement at the current state. It does not
+order the regret of learners whose later parameters and data
+collection diverge.
+
+Unweighted training instead uses the current behavior-weighted
+supervised surrogate in Eq.~\eqref{eq:behavior}. It is neither
+unbiased for uniform-action risk nor a full derivative through a
+parameter-dependent behavior policy. If the true conditional
+means are realizable and adequately supported, positive weighting
+can preserve the same pointwise optimum for a proper loss. Under
+misspecification the projections can differ, even with separate
+action networks, because parameters are shared across contexts.
+For example, a constant predictor for an action whose means are
+.1 and .9 at two equally likely contexts has uniform-context
+optimum .5. If that action is observed with probabilities .9 and
+.1 at the respective contexts, its unweighted observed-data
+optimum is .18. Correcting the target does not, by itself,
+guarantee better finite-sample action ranking.
+
+\subsection{Loss and hidden-bias controls}
+The development grid also compares half-squared error with
+binary cross-entropy (BCE). For logit \(z\) and \(s=\sigma(z)\),
+\begin{equation}
+ \partial_z\ell_{\mathrm{MSE}}=(s-r)s(1-s),\qquad
+ \partial_z\ell_{\mathrm{BCE}}=s-r.
+\end{equation}
+We scale BCE by \(1/4\), matching the MSE logit gradient only at
+\(s=.5\). BCE removes the output derivative factor, but can
+increase corrections and IPS overshoots away from .5; hidden
+sigmoid derivatives remain. A loss contrast therefore need not
+be a pure optimization contrast under misspecification.
+
+Hidden-bias variants initialize biases to zero without consuming
+additional random numbers. They start from exactly the same
+input/output weights and predictions as bias-free variants.
+Output biases remain absent. This controls initialization while
+changing both representation and subsequent optimization.
+
+\begin{proposition}[A limitation of the bias-free logit]
+For \(z(x)=\sum_j u_j\sigma(w_j^\top x)\),
+\(z(x)+z(-x)=\sum_j u_j\), independent of \(x\).
+Consequently its even component is constant.
+\end{proposition}
+\begin{proof}
+Apply \(\sigma(v)+\sigma(-v)=1\) to every hidden unit and sum.
+\end{proof}
+An output bias changes only that constant. Consider a teacher
+consisting of an odd function, a constant, and \(\beta x_1x_2\).
+Under independent \(\mathrm{Uniform}[-1,1]\) coordinates, this even term
+is orthogonal to constants and odd functions,
+giving a logit-MSE lower bound \(\beta^2/9\). This is not a
+reward-MSE or regret lower bound: action rankings may be correct
+without exact logits. Trainable hidden biases remove this
+specific obstruction but do not guarantee successful fitting.

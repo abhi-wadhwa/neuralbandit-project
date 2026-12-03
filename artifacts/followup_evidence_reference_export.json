@@ -1,0 +1,81 @@
+{
+  "status": "passed",
+  "study": "reference",
+  "complete_study_runs": 100,
+  "complete_study_rounds": 250000000,
+  "compression": "ZIP_DEFLATED level 1",
+  "streamed_and_readback_sha256_verified": true,
+  "archives": [
+    {
+      "filename": "neuralbandit-reference-v4-banditron-covtype_abrupt-raw-evidence.zip",
+      "sha256": "2433a28732ada205b8c1ed550a147f4d29284c2b306d9ca20ed14edfb7cfc214",
+      "bytes": 27148963,
+      "files": 118,
+      "raw_runs": 10
+    },
+    {
+      "filename": "neuralbandit-reference-v4-banditron-covtype_stationary-raw-evidence.zip",
+      "sha256": "64ddef8b4c07e6fb56a6c22ee38b3e433b12c981b684acba535b6dd85188622a",
+      "bytes": 27067107,
+      "files": 118,
+      "raw_runs": 10
+    },
+    {
+      "filename": "neuralbandit-reference-v4-linear_cts-covtype_abrupt-raw-evidence.zip",
+      "sha256": "7daf311e8c44dd701d772b82eb390462f6cdaaaa452e2d5567f6b86d8341ed05",
+      "bytes": 26746149,
+      "files": 118,
+      "raw_runs": 10
+    },
+    {
+      "filename": "neuralbandit-reference-v4-linear_cts-covtype_stationary-raw-evidence.zip",
+      "sha256": "1ac270c74a267abc947fb1e97978e7ddcfbf16604c6dd86b74659462c90b66fe",
+      "bytes": 28542028,
+      "files": 118,
+      "raw_runs": 10
+    },
+    {
+      "filename": "neuralbandit-reference-v4-linucb-covtype_abrupt-raw-evidence.zip",
+      "sha256": "d25471809f7cc22a3be6437db1b3530662dc38a03e8747f5a0d862ca1fc93b34",
+      "bytes": 27755960,
+      "files": 118,
+      "raw_runs": 10
+    },
+    {
+      "filename": "neuralbandit-reference-v4-linucb-covtype_stationary-raw-evidence.zip",
+      "sha256": "a47468a74734017258f9f3070736d1b69f0072ededfd76b09f7ef05a569dabd6",
+      "bytes": 28415600,
+      "files": 118,
+      "raw_runs": 10
+    },
+    {
+      "filename": "neuralbandit-reference-v4-nb2_original-covtype_abrupt-raw-evidence.zip",
+      "sha256": "d6f330e4b8ee03aaefbcb08e0067cafe83f414ac51e7a2ddab1bc4ad69212b66",
+      "bytes": 59674486,
+      "files": 118,
+      "raw_runs": 10
+    },
+    {
+      "filename": "neuralbandit-reference-v4-nb2_original-covtype_stationary-raw-evidence.zip",
+      "sha256": "59e663d197795da4d3d22bf8bd5107a8c64c33cd8400b5b77547c47da74c4e24",
+      "bytes": 59473580,
+      "files": 118,
+      "raw_runs": 10
+    },
+    {
+      "filename": "neuralbandit-reference-v4-nb3-covtype_abrupt-raw-evidence.zip",
+      "sha256": "1a36cf8795a28a263ca933d07984c9bcea49683eb085bf0daba56ce681604f77",
+      "bytes": 55355078,
+      "files": 128,
+      "raw_runs": 10
+    },
+    {
+      "filename": "neuralbandit-reference-v4-nb3-covtype_stationary-raw-evidence.zip",
+      "sha256": "5d62a86f6eb5e24718e5c1011d83d9dbb4ab19d0e4cbeb66d98a0c09ebfa37ef",
+      "bytes": 55218878,
+      "files": 128,
+      "raw_runs": 10
+    }
+  ],
+  "exporter_sha256": "efced4d408d03e16ddaca58c64f8183c2195b6f378af719ea9be9253a9766ac3"
+}

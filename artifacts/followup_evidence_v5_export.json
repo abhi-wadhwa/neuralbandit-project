@@ -1,0 +1,27 @@
+{
+  "status": "passed",
+  "study": "v5",
+  "complete_study_runs": 240,
+  "complete_study_rounds": 4000000,
+  "compression": "ZIP_DEFLATED level 1",
+  "streamed_and_readback_sha256_verified": true,
+  "archives": [
+    {
+      "filename": "neuralbandit-v5-optimization-raw-evidence.zip",
+      "sha256": "e65d87a4946ecf786c190fbb34400764fc826abf551933c0f5a5a327d5630ee1",
+      "bytes": 116272510,
+      "files": 1470,
+      "raw_runs": 240
+    }
+  ],
+  "exporter_sha256": "efced4d408d03e16ddaca58c64f8183c2195b6f378af719ea9be9253a9766ac3",
+  "archive_directory": "dist/release-evidence-v5",
+  "validation": {
+    "exporter_tests_passed": 14,
+    "ruff": "passed",
+    "standalone_zip_verify": "passed",
+    "incomplete_reference_cli_refused_without_output": true,
+    "incomplete_extension_cli_refused_without_output": true,
+    "reference_and_extension_complete_export_not_yet_executed": true
+  }
+}

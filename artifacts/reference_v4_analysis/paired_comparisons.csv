@@ -1,0 +1,17 @@
+environment,baseline,other,metric,direction,mean_difference,ci_low,ci_high,n_pairs
+covtype_stationary,nb2_original,nb3,cumulative_mistakes,NB2 minus other; lower mistakes / higher accuracy is better,-38109.3,-62922.77,-14404.567500000003,10
+covtype_stationary,nb2_original,nb3,last_100k_accuracy,NB2 minus other; lower mistakes / higher accuracy is better,0.009400999999999982,-0.0011322750000000003,0.02316312500000003,10
+covtype_stationary,nb2_original,linucb,cumulative_mistakes,NB2 minus other; lower mistakes / higher accuracy is better,264195.1,252822.38,275712.5075,10
+covtype_stationary,nb2_original,linucb,last_100k_accuracy,NB2 minus other; lower mistakes / higher accuracy is better,-0.08891500000000002,-0.10450885000000001,-0.07850197500000002,10
+covtype_stationary,nb2_original,linear_cts,cumulative_mistakes,NB2 minus other; lower mistakes / higher accuracy is better,251422.5,239815.99000000002,263235.2,10
+covtype_stationary,nb2_original,linear_cts,last_100k_accuracy,NB2 minus other; lower mistakes / higher accuracy is better,-0.08656500000000002,-0.1022702,-0.076071975,10
+covtype_stationary,nb2_original,banditron,cumulative_mistakes,NB2 minus other; lower mistakes / higher accuracy is better,-92248.8,-100843.355,-82269.4,10
+covtype_stationary,nb2_original,banditron,last_100k_accuracy,NB2 minus other; lower mistakes / higher accuracy is better,0.03694299999999999,0.020506999999999987,0.04965469999999997,10
+covtype_abrupt,nb2_original,nb3,cumulative_mistakes,NB2 minus other; lower mistakes / higher accuracy is better,-59712.0,-96368.3,-21874.410000000003,10
+covtype_abrupt,nb2_original,nb3,last_100k_accuracy,NB2 minus other; lower mistakes / higher accuracy is better,0.044524000000000015,0.007102174999999994,0.09619422499999998,10
+covtype_abrupt,nb2_original,linucb,cumulative_mistakes,NB2 minus other; lower mistakes / higher accuracy is better,-141033.5,-179490.135,-101130.6625,10
+covtype_abrupt,nb2_original,linucb,last_100k_accuracy,NB2 minus other; lower mistakes / higher accuracy is better,0.01487300000000002,-0.045033924999999975,0.07767835000000001,10
+covtype_abrupt,nb2_original,linear_cts,cumulative_mistakes,NB2 minus other; lower mistakes / higher accuracy is better,-242850.7,-260248.6925,-222990.51750000002,10
+covtype_abrupt,nb2_original,linear_cts,last_100k_accuracy,NB2 minus other; lower mistakes / higher accuracy is better,-0.08381,-0.11510907500000005,-0.04134592499999997,10
+covtype_abrupt,nb2_original,banditron,cumulative_mistakes,NB2 minus other; lower mistakes / higher accuracy is better,13790.2,-10531.4925,42346.557499999995,10
+covtype_abrupt,nb2_original,banditron,last_100k_accuracy,NB2 minus other; lower mistakes / higher accuracy is better,-0.0024369999999999782,-0.015080999999999989,0.011269475000000022,10

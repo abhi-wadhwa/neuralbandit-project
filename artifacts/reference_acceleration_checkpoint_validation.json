@@ -1,0 +1,32 @@
+{
+  "scope": "Isolated continuation validation; original running jobs were not modified",
+  "source_hash": "d8ea6a42b9a19d5cf1a067c226775260936c642d0a8bec5ee0e1f4a3c585c653",
+  "probe_script_sha256": "692de98f7b0ac8d56bbbc097e2f2031d12828d02bd24b484c01bc51eac679abc",
+  "validation_script_sha256": "a3f633c8b05b2c8ea9a4122fdf7c6b25997bd892e7363df773c49a597e21460e",
+  "records": [
+    {
+      "run_id": "d0a0b9c5aecfa08b818f",
+      "source_checkpoint_sha256": "47581b2e67da6809180fa248efbdd7a592edebd7daaaa118441b38e601b3743e",
+      "start_round": 500000,
+      "continued_rounds": 10000,
+      "all_scientific_state_and_metrics_bitwise_equal": true,
+      "wall_seconds_including_environment_and_checkpoint_io": {
+        "original": 11.67276560002938,
+        "optimized": 7.837988399900496
+      },
+      "speedup": 1.4892552788388365
+    },
+    {
+      "run_id": "1b5230c892e177ad4df6",
+      "source_checkpoint_sha256": "b95eb1cc1a7fd8e637e591171cf9b2c8c745c8cf53da0627a0dbfa5933cef123",
+      "start_round": 500000,
+      "continued_rounds": 10000,
+      "all_scientific_state_and_metrics_bitwise_equal": true,
+      "wall_seconds_including_environment_and_checkpoint_io": {
+        "original": 11.68708290020004,
+        "optimized": 7.825652199797332
+      },
+      "speedup": 1.4934324452219727
+    }
+  ]
+}

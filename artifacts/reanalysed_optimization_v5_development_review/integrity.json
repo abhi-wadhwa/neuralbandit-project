@@ -1,0 +1,11 @@
+{
+  "method_means.csv": "2fc47669c346e4665ed1fd2e32ad139218a0d72d0fcfaabceb8e92aa7f7374cd",
+  "per_seed.csv": "6b4c095deec68249d042956fbf5376897eb49b0d79b70f5f72748a1b3c4698de",
+  "review.json": "c209dcd5c605eb38857ca933cca4f2b34bc559fc07d6499f8084829143d34410",
+  "review.md": "7b0394fbd9ec0b048fe1fd513d8cfd46b54c61fe57bb564121f5c28166447ae3",
+  "selection.json": "15014517ff026c08611daddd5661af7d1b3a4e8d4500476e57019050ecb3c817",
+  "synthetic_irregular_default.png": "9ecc0256bf119e8ec3e5bc92323bd2359e3dcf5622a7c805a4c8c0a92c8adfb9",
+  "synthetic_irregular_high.png": "f8a671737c873812150a58d55faa3ae7542e5ca03333cc5dac43c314ae447009",
+  "synthetic_stationary_default.png": "ba421946553f206fa908183647d40e6b5a7d4ac90e32e9aa3e4bcf48a2950b97",
+  "synthetic_stationary_high.png": "f0d47197d9e3e332f634bdd49aa0645d215bfa87828bed891aeb885d632ad80e"
+}

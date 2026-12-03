@@ -1,0 +1,156 @@
+\section{Online Results and Ablations}
+\subsection{Development isolates the weighting contrast}
+Table~\ref{tab:development} reports every factorial cell.
+All unweighted cells have lower mean regret than every normalized
+cell within each environment. The selected \unw{} score is
+.121532 regret/round versus .155568 for the anchor.
+The other unweighted cells score .122048--.122960; normalized
+cells score .156552--.159927. These small differences among
+unweighted loss/bias variants do not establish that MSE or
+bias-free networks are universally preferable.
+
+\begin{table}[t]
+\caption{Complete development factorial. Entries are ten-seed
+mean cumulative regret, not held-out selection evidence. The
+common anchor has regret 3775.5 irregular / 2447.2 stationary.}
+\label{tab:development}
+\centering
+\begin{tabular}{lllrr}
+\toprule
+Weight & Loss & Bias & Irregular & Stationary\\
+\midrule
+\tablerows{generated/development_rows.tex}
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Independent confirmation}
+All 160 confirmation runs completed. Table~\ref{tab:confirmation}
+reports their mean regrets and elapsed times;
+Figure~\ref{fig:curves} shows learning trajectories.
+The selected intervention improves on the neural anchor in
+all 20 seeds of both environments.
+The primary irregular reduction is 654.44
+(17.04\%), with paired interval [571.81,735.41] and exact
+sign \(p=1.907\times10^{-6}\), satisfying the frozen rule.
+The stationary reduction is 733.85 (27.58\%), with interval
+[628.30,841.47] and secondary adjusted
+\(p=1.717\times10^{-5}\) (Table~\ref{tab:paired}).
+
+\begin{table*}[t]
+\caption{Independent confirmation: mean cumulative expected
+pseudo-regret \(\pm\) sample standard deviation across 20 seeds,
+and mean elapsed seconds per 20,000-round run. Bold identifies
+the selected neural method, not the overall best method.
+Time includes diagnostics under three concurrent CPU workers.}
+\label{tab:confirmation}
+\centering
+\begin{tabular}{lrrrr}
+\toprule
+ & \multicolumn{2}{c}{Cumulative regret (lower is better)}
+ & \multicolumn{2}{c}{Time (seconds)}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Method & Irregular drift & Stationary & Irregular & Stationary\\
+\midrule
+\tablerows{generated/confirmation_rows.tex}
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/confirmation_curves.pdf}
+\caption{Confirmation learning curves on the same 20 seeds.
+Lines are means; shaded regions are \(\pm1\) sample standard
+deviation across seeds, not confidence intervals.
+\unw{} separates from both IPS neural controls, but LinUCB
+remains better. The fixed horizon and cohort are unchanged
+throughout evaluation.}
+\Description{Two panels plot cumulative regret against rounds
+for irregular and stationary worlds. LinUCB has the lowest
+regret; unweighted MSE is next; marginal and normalized IPS
+are higher and close to one another.}
+\label{fig:curves}
+\end{figure*}
+
+\begin{table*}[t]
+\caption{Paired anchor-minus-\unw{} effects. Win counts are
+paired seeds. The irregular \(p\)-value is the unadjusted primary
+sign test; the stationary value is Holm-adjusted within the nine
+secondary regret tests. Confidence intervals are unadjusted
+paired bootstrap intervals.}
+\label{tab:paired}
+\centering
+\begin{tabular}{lrrrrr}
+\toprule
+Environment & Reduction & Relative reduction & 95\% interval & Wins & \(p\)-value\\
+\midrule
+\tablerows{generated/paired_rows.tex}
+\bottomrule
+\end{tabular}
+\end{table*}
+
+Against the normalized scale control, \unw{} reduces regret by
+707.64 on irregular streams (interval [655.28,758.62]) and
+813.49 on stationary streams ([727.28,896.03]).
+Both comparisons have 20 wins and Holm-adjusted
+\(p=1.717\times10^{-5}\).
+Normalization alone does not produce a supported improvement
+over the anchor; its mean regret is slightly higher in both
+environments, with adjusted \(p=.0828\).
+The selected gain is therefore not reproduced by simply
+dividing the original marginal-IPS update by \(K\).
+
+LinUCB remains stronger. Relative to \unw{}, its regret is
+321.50 lower on irregular streams (paired interval
+[264.68,379.84]) and 1287.45 lower under stationarity
+([1190.02,1386.09]). It wins all 20 seeds in both environments;
+the corresponding secondary tests survive adjustment.
+The remaining stationary gap is particularly large, consistent
+with the usefulness of a regularized linear inductive bias
+in these weakly nonlinear stationary worlds.
+
+\subsection{Reward, computation, and stability}
+Mean realized rewards for \mips{}, \nips{}, \unw{} and LinUCB
+are respectively 11070.70, 11030.95, 11735.35 and 12044.95 under
+irregular drift, and 11679.90, 11605.95, 12408.05 and 13682.40
+under stationarity. These are descriptive noisy outcomes; they
+do not replace the expected-regret endpoint.
+
+\unw{} requires about 5.91 seconds per run, approximately 20\%
+less elapsed time than the neural anchor in this execution.
+Without marginal weighting, sampled-model mode need not compute
+all members' policies before acting, although it still trains
+every member on the observed action. LinUCB takes approximately
+.88 seconds, about 6.7 times less time. These are system-dependent
+measurements with shared CPU contention, not isolated
+hardware benchmarks.
+
+\begin{table}[t]
+\caption{Confirmation irregular-stream diagnostics. Sat.\ is
+selector-weighted output saturation at threshold \(10^{-6}\),
+in percent. Pred. MSE is selector-weighted squared error to true
+means. Mean step averages all-round parameter-step norms over
+members and seeds; max step averages each seed's maximum over
+members and rounds.}
+\label{tab:diagnostics}
+\centering
+\begin{tabular}{lrrrr}
+\toprule
+Method & Sat.\ (\%) & Pred. MSE & Mean step & Max step\\
+\midrule
+\tablerows{generated/diagnostic_rows.tex}
+\bottomrule
+\end{tabular}
+\end{table}
+
+Table~\ref{tab:diagnostics} shows that removing the measured
+extreme-output saturation did not reproduce \unw{}'s improvement.
+Both normalized and unweighted training have zero measured
+extreme-output saturation at saved snapshots, but their policy
+regrets differ substantially. Moreover, \unw{} has a
+\emph{larger} mean parameter step than \nips{}, alongside a much
+smaller maximum. Smaller updates are therefore also an
+incomplete explanation. The prediction-MSE reduction supports improved
+prediction quality on these trajectories, but is not a
+calibration or epistemic-uncertainty guarantee.

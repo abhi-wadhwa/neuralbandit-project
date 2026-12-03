@@ -1,0 +1,87 @@
+\section{Experimental Design}
+\subsection{Environments and information boundary}
+We use \(d=20\), \(K=7\), and \(T=20{,}000\).
+Contexts have independent \(\mathrm{Uniform}[-1,1]\) coordinates.
+In regime \(j\), action \(a\)'s expected reward is \(\sigma(z_{j,a}(x))\),
+where
+\begin{equation}
+ z_{j,a}(x)=\frac{x^\top u_{j,a}}{\sqrt d}+b_{j,a}
+ +c_j\left(\frac{\sin(3x)^\top v_{j,a}}{\sqrt d}
+                +\beta_{j,a}x_1x_2\right).
+ \label{eq:world}
+\end{equation}
+Coordinates of \(u,v,\beta\) are independent standard normals;
+\(b\sim\mathcal N(0,.35^2)\). The nonlinear multiplier \(c_j\)
+alternates between .25 for even regimes and 1 for odd regimes.
+Stationary worlds remain in regime 0. Irregular worlds draw
+independent integer dwell lengths uniformly from [4000,7000]
+and resample all parameters at changes. The learner is not told
+these changes. This alternation creates varying model demands,
+but does not guarantee changing expert rankings.
+
+For each seed/environment pair, methods share contexts, reward
+parameters, and potential Bernoulli rewards. Initialization,
+action sampling, and model sampling use separate random streams.
+Only the context and selected action's scalar reward enter the
+learner. Conditional means and unchosen outcomes are evaluator
+data used for Eq.~\eqref{eq:regret} and diagnostics. Common random
+numbers support seed-level pairing; different actions can still
+produce different observed rewards.
+
+\subsection{Development and confirmation}
+All new neural cells use \(\epsilon=.05\), \(\gamma=.1\), the
+15-member width bank, and nominal rates \(\{.001,.01,.1\}\).
+These values were inherited from the earlier study, not selected
+on the new confirmation cohort. Every action has probability at
+least \(\epsilon/K\). The maximum marginal IPS weight is 140,
+and its normalized counterpart is at most 20.
+Weights are initialized independently and uniformly in
+\([-.5,.5]\); parameters and analytic gradients use float64.
+
+The development study crosses two weighting rules (\nips{},
+\unw{}), two losses (MSE, BCE/4), and hidden biases absent/present.
+It includes \mips{} with MSE and no bias as the anchor, and
+LinUCB. Ten development seeds (5000--5009), two environments,
+and ten methods yield 200 runs. Selection minimizes final regret
+per round, first averaging seeds within each environment and
+then averaging environments equally. Exact ties are broken
+lexicographically. A candidate qualifies only if it strictly
+beats the anchor's score. Neither diagnostics nor runtime enters
+selection.
+
+The rule selected unweighted MSE without biases. Before opening
+seeds 6000--6019, we froze that configuration, the analysis
+script, and the confirmation protocol. The cohort contains
+\unw{}, \mips{}, \nips{} and LinUCB: 160 runs, with no extra
+seeds or further tuning after results. The opposite-weighting
+control for the selected method is already the \nips{} scale
+control, so it appears once.
+
+LinUCB uses disjoint ridge regressors with an appended constant
+feature, regularization \(\lambda=1\), and exploration coefficient
+\(\alpha=1\). It uses its own confidence-based policy, not the
+neural methods' epsilon-greedy rule. This is a practical fixed
+baseline, not a globally optimized or assumption-matched
+nonstationary oracle.
+
+\subsection{Endpoints and uncertainty}
+The primary endpoint is confirmation irregular-stream regret,
+\mips{} minus \unw{}. We resample the 20 whole-seed paired
+differences 10,000 times, with analysis seed 1729, and report a
+95\% percentile bootstrap interval \cite{efron1979}. We also
+report a two-sided exact sign test, excluding ties. The
+predeclared support rule requires a positive mean, an interval
+entirely above zero, and sign-test \(p<.05\). The sign test
+concerns the probability of improvement; it is not a test of
+the mean-effect null.
+
+For secondary regret comparisons, each non-anchor method is
+compared with the anchor, and \unw{} is compared with its other
+controls, in both environments. Removing duplicates and the
+primary comparison leaves nine tests. We apply Holm adjustment
+to their sign-test \(p\)-values \cite{holm1979}; bootstrap intervals
+remain unadjusted. Realized reward, runtime, learning curves,
+prediction error, saturation and update norms are descriptive.
+Rounds, model members, and snapshots are not independent
+replicates. Protocols were recorded locally before their
+respective outcomes, not publicly preregistered.

@@ -1,0 +1,79 @@
+{
+  "status": "passed",
+  "isolation": "Python audit hook denies original project open/listdir/scandir; .venv exception only",
+  "original_root": "C:\\Users\\abhim\\Documents\\neuralbandit-project",
+  "relocated_root": "C:\\Users\\abhim\\AppData\\Local\\Temp\\neuralbandit-portability-joplwy2y",
+  "smoke": {
+    "schema_version": 1,
+    "kind": "fresh_reproduction_not_new_confirmatory_evidence",
+    "started_at_utc": "2026-12-03T07:53:14.988739+00:00",
+    "root": "C:\\Users\\abhim\\AppData\\Local\\Temp\\neuralbandit-portability-joplwy2y",
+    "jobs": 1,
+    "scope": "compact smoke only",
+    "wrapper_sha256": "c3bd3d7f65ffe94561efdc8fc4ce5630ceccce2a262f7b1f065d65c2ea473f8d",
+    "status": "completed",
+    "report_verified": true,
+    "completed_at_utc": "2026-12-03T07:53:21.199504+00:00"
+  },
+  "fresh_full_360_run_matrix_executed": false,
+  "evidence_archive_sha256": "e82676023648d754c69613d28fd9b26cdacfa170060b31c763c046fbab603c09",
+  "archived": {
+    "kind": "reanalysis_of_archived_original_evidence_not_new_confirmation",
+    "created_at_utc": "2026-12-03T07:53:53.799273+00:00",
+    "recorded_root": "C:\\Users\\abhim\\Documents\\neuralbandit-project",
+    "mapped_root": "C:\\Users\\abhim\\AppData\\Local\\Temp\\neuralbandit-portability-joplwy2y",
+    "archived_files_verified": 1424,
+    "original_plan_sha256": "18955a491943c7714830de5967682b758f2f9e8f0ee0bafa8e5006acfe1a5aa6",
+    "unchanged_selection_sha256": "d0da85ded2f26a8a570142a66975cbc8970827b59f37ca3a01e498c73e3c8b97",
+    "source_hash": "d8ea6a42b9a19d5cf1a067c226775260936c642d0a8bec5ee0e1f4a3c585c653",
+    "wrapper_sha256": "c3bd3d7f65ffe94561efdc8fc4ce5630ceccce2a262f7b1f065d65c2ea473f8d",
+    "comparisons": {
+      "per_seed.csv": {
+        "rows": 160,
+        "maximum_absolute_numeric_difference": 0.0,
+        "tolerance": 1e-08
+      },
+      "method_means.csv": {
+        "rows": 8,
+        "maximum_absolute_numeric_difference": 0.0,
+        "tolerance": 1e-08
+      },
+      "paired_comparisons.csv": {
+        "rows": 20,
+        "maximum_absolute_numeric_difference": 0.0,
+        "tolerance": 1e-08
+      }
+    }
+  },
+  "numerical_publication_assets_byte_identical": {
+    "confirmation_rows.tex": true,
+    "development_rows.tex": true,
+    "diagnostic_rows.tex": true,
+    "earlier_rows.tex": true,
+    "paired_rows.tex": true,
+    "replay_rows.tex": true,
+    "curve_data.csv": true
+  },
+  "commands": {
+    "guard_probe": {
+      "exit_code": 0,
+      "log": "C:\\Users\\abhim\\AppData\\Local\\Temp\\neuralbandit-portability-joplwy2y\\guard_probe.log"
+    },
+    "child_guard_probe": {
+      "exit_code": 0,
+      "log": "C:\\Users\\abhim\\AppData\\Local\\Temp\\neuralbandit-portability-joplwy2y\\child_guard_probe.log"
+    },
+    "smoke": {
+      "exit_code": 0,
+      "log": "C:\\Users\\abhim\\AppData\\Local\\Temp\\neuralbandit-portability-joplwy2y\\smoke.log"
+    },
+    "archived": {
+      "exit_code": 0,
+      "log": "C:\\Users\\abhim\\AppData\\Local\\Temp\\neuralbandit-portability-joplwy2y\\archived.log"
+    },
+    "assets": {
+      "exit_code": 0,
+      "log": "C:\\Users\\abhim\\AppData\\Local\\Temp\\neuralbandit-portability-joplwy2y\\assets.log"
+    }
+  }
+}
