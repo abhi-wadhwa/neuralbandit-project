@@ -1,12 +1,10 @@
 All 600 planned runs completed and passed independent verification.
-Table~\ref{tab:direct} includes every method/task mean and seed SD.
-The primary matched-NB2-minus-\unw{} reduction was
-\DirectBenefit{} (\DirectPercent{}), paired interval
-\DirectInterval{}, with \DirectWins{} wins and sign
-\(p=\)~\DirectP{}.
-It \DirectSupport{} the predeclared support rule.
-The original-mechanism comparison therefore no longer relies on
-chaining effects across earlier cohorts.
+The primary default-scale irregular contrast reduces regret by
+\DirectBenefit{} (\DirectPercent{}) relative to matched conditional
+NB2, with paired interval \DirectInterval{}, \DirectWins{} wins, and
+sign \(p=\)~\DirectP{}. It \DirectSupport{} the declared support rule.
+This is a direct comparison within one cohort; it does not combine
+effects from earlier experiments.
 
 \begin{table*}[t]
 \caption{Direct comparison: mean cumulative outcome \(\pm\) seed SD,
@@ -44,32 +42,33 @@ Task & Benefit & Relative benefit & 95\% interval & Wins & \(p\)\\
 \end{tabular}
 \end{table*}
 
-\unw{} beat matched conditional NB2 in all twenty seeds of
-each task (Table~\ref{tab:direct-effects}). Synthetic reductions
-ranged from 22.36\% to 36.60\%; CoverType mistake reductions
-were 16.30\% stationary and 7.19\% under label changes.
-It also beat \nips{} on all six tasks and \mips{} on five.
-Stronger nonlinearity did not reverse the synthetic ranking:
-LinUCB retained lower mean regret on all four synthetic tasks.
+\unw{} beats matched NB2 in all twenty seeds of every task
+(Table~\ref{tab:direct-effects}). Synthetic regret reductions range
+from 22.36\% to 36.60\%. CoverType mistake reductions are 16.30\%
+under stationarity and 7.19\% under label changes.
+\unw{} also beats \nips{} on all six tasks and \mips{} on five.
+Increasing synthetic nonlinearity does not reverse the linear
+baseline's advantage: LinUCB has lower mean regret on all four
+synthetic tasks.
 
-The changing-label CoverType task provides a clear counterexample
-to a universal weighting claim. \mips{} incurred 24,936.05
-mistakes versus 26,364.65 for \unw{}, a difference of
-1,428.60 (paired interval for \mips{} minus \unw{}
-[-1592.25,-1254.42]). \unw{} lost all twenty pairs,
-with adjusted \(p=4.387\times10^{-5}\), and made 5.73\%
-more mistakes than \mips{}. Removing inverse weights is
-therefore not uniformly preferable, even within one real dataset.
+Changing-label CoverType is the exception to the advantage over
+\mips{}. Marginal IPS makes 24,936.05 mistakes, compared with
+26,364.65 for \unw{}. The difference is 1,428.60; the paired interval
+for \mips{} minus \unw{} is [-1592.25,-1254.42].
+\unw{} loses all twenty pairs, with adjusted
+\(p=4.387\times10^{-5}\), and makes 5.73\% more mistakes.
+Removing inverse weights is therefore not uniformly preferable,
+even across the two conditions of one dataset.
 
-Conversely, \unw{} beat LinUCB on this same changing task:
-2,581.55 fewer mistakes (8.92\%), interval [2394.80,2775.46],
-twenty wins and adjusted \(p=4.387\times10^{-5}\).
-LinUCB won the other five task-level comparisons, including
-stationary CoverType by 3,637.60 mistakes.
-All 23 secondary sign tests survived Holm correction, including
-comparisons favoring a control; the largest adjusted \(p\)
-was .0004025. These results establish task-dependent advantages
-of fixed configurations, not superiority over optimally tuned
-or modern neural baselines. In particular, this LinUCB does
-not forget old observations, limiting the strength of the
-nonstationary comparison.
+On that same changing-label task, \unw{} beats LinUCB by 2,581.55
+mistakes (8.92\%), with interval [2394.80,2775.46], twenty wins,
+and adjusted \(p=4.387\times10^{-5}\). LinUCB wins the other
+five comparisons, including stationary CoverType by 3,637.60 mistakes.
+All 23 secondary sign tests survive Holm correction, including
+those favoring a control; the largest adjusted \(p\)-value is .0004025.
+
+The evidence supports task-dependent differences among the specified
+configurations. It does not establish superiority over optimally
+tuned algorithms or modern neural baselines. In particular, ordinary
+LinUCB retains all past observations, and the changing-stream study
+does not include a tuned forgetting variant.

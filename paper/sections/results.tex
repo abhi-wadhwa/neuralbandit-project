@@ -1,30 +1,29 @@
-﻿\section{Results}
+\section{Results}
 \subsection{Historical reference benchmark}
-\IfFileExists{sections/reference_results.tex}
-{\input{sections/reference_results}}
-{The complete reference matrix is still executing. No partial source
-comparison is presented as a completed reproduction.}
+\input{sections/reference_results}
 
-\subsection{Weighting ablations and independent confirmation}
-The original development factorial selected unweighted MSE without
-hidden biases. Its equal-task regret/round was .121532 versus
-.155568 for \mips{}; the other unweighted cells scored
-.122048--.122960 and normalized cells .156552--.159927.
-These selection outcomes do not establish a universal preference
-for MSE or bias-free networks. The supplement reports all eight cells.
+\subsection{Reward-fitting development and confirmation}
+Development selected unweighted MSE without hidden biases. Its
+equal-task regret per round was .121532, compared with .155568 for
+\mips{}. The other unweighted combinations scored .122048--.122960;
+normalized combinations scored .156552--.159927. This selection
+identifies a candidate under the declared finite search, rather than
+a general preference for MSE or networks without biases. The supplement
+reports all eight factorial cells.
 
-All 160 weighting-confirmation runs completed.
-Table~\ref{tab:confirmation} summarizes their independent 20-seed cohort.
-Against \mips{}, \unw{} reduced irregular regret by 654.44
-(17.04\%), paired 95\% interval [571.81,735.41], 20/20 wins,
-sign \(p=1.907\times10^{-6}\), meeting the frozen support rule.
-The stationary reduction was 733.85 (27.58\%), interval
-[628.30,841.47], Holm-adjusted \(p=1.717\times10^{-5}\).
-Against \nips{}, reductions were 707.64 irregular and 813.49
-stationary, with 20/20 wins on each task and the same adjusted
-\(p\). Normalization alone did not improve the anchor:
-its adjusted \(p=.0828\) in both environments and its mean
-regret was slightly higher.
+The independent confirmation contains 160 runs, with twenty fresh
+seeds per task and method (Table~\ref{tab:confirmation}). On irregular
+streams, \unw{} reduces regret relative to \mips{} by 654.44 (17.04\%),
+with paired 95\% interval [571.81,735.41], twenty wins in twenty
+seeds, and sign \(p=1.907\times10^{-6}\). It meets the declared
+support rule. The stationary reduction is 733.85 (27.58\%), with
+interval [628.30,841.47] and Holm-adjusted \(p=1.717\times10^{-5}\).
+
+Against \nips{}, the reductions are 707.64 on irregular tasks and
+813.49 on stationary tasks, with twenty wins on each and the same
+adjusted \(p\)-value. Normalizing IPS alone does not improve the
+\mips{} anchor: mean regret is slightly higher and adjusted \(p=.0828\)
+in both environments.
 
 \begin{table*}[t]
 \caption{Weighting confirmation: mean expected pseudo-regret
@@ -44,13 +43,12 @@ Method & Irregular & Stationary & Irregular & Stationary\\
 \end{tabular}
 \end{table*}
 
-LinUCB beat \unw{} in every paired seed of this cohort.
-Its advantage was 321.50 regret under irregular drift
-(interval [264.68,379.84]) and 1287.45 under stationarity
-([1190.02,1386.09]); both secondary tests survived correction.
-The weakly nonlinear stationary worlds favor a useful regularized
-linear representation. These observations motivated a new cohort
-with stronger nonlinearity and real classification data.
+LinUCB outperforms \unw{} in every paired seed. Its regret advantage
+is 321.50 on irregular streams (interval [264.68,379.84]) and
+1287.45 on stationary streams ([1190.02,1386.09]); both secondary
+tests survive correction. The stationary synthetic tasks have weak
+nonlinearity and support an effective regularized linear predictor.
+These results motivate the separate broader comparison below.
 
 \begin{table}[t]
 \caption{Weighting-cohort irregular diagnostics. Sat.\ is
@@ -69,30 +67,29 @@ Method & Sat.\ (\%) & Pred. MSE & Mean step & Max step\\
 \end{tabular}
 \end{table}
 
-Both \nips{} and \unw{} remove measured extreme-output saturation,
-yet their regret differs substantially (Table~\ref{tab:diagnostics}).
-\unw{} has a larger mean parameter step than \nips{} but a smaller
-maximum; smaller average steps are therefore an incomplete explanation.
-Its prediction-MSE reduction is not a calibration guarantee.
-Its timing advantage over \mips{} partly reflects avoiding full-bank
-action advice; conditional NB2 already uses sampled-model advice.
+Table~\ref{tab:diagnostics} helps distinguish changes in optimization
+from decision quality. Both \nips{} and \unw{} remove measured extreme
+output saturation, but their regrets remain far apart. Compared with
+\nips{}, \unw{} has a larger mean parameter step and a smaller maximum
+step. A reduction in average step size therefore cannot explain the
+entire improvement. Lower prediction MSE does not establish calibrated
+uncertainty. The timing comparison also depends on implementation:
+\unw{} avoids the full-bank action advice needed by \mips{}, whereas
+conditional NB2 already uses sampled-model advice.
 
-\subsection{Direct comparison and broader tasks}
-\IfFileExists{sections/direct_results.tex}
-{\input{sections/direct_results}}
-{The fixed six-task direct-comparison matrix is still executing.
-Final inference requires all 600 planned runs and independent validation.}
+\subsection{Direct comparison across six tasks}
+\input{sections/direct_results}
 
 \subsection{Independent committee-size confirmation}
-Development selected width 25 at three rates, with regret/round
-.155930 versus .163368 for the fifteen-member \unw{} anchor.
-The locked 160-run confirmation reduced equal-task aggregate regret
-by 142.63 (4.44\%), paired interval [14.66,250.05]
-(Table~\ref{tab:optimization}). However, the smaller bank won only
-8/10 seed clusters and sign \(p=.109375\).
-It \emph{did not meet the predeclared support rule}.
-The positive mean and bootstrap interval do not override that rule;
-neither equivalence nor noninferiority was tested.
+Development selects three width-25 members with different learning
+rates. Their regret per round is .155930, compared with .163368 for
+the fifteen-member \unw{} bank. The independent 160-run confirmation
+then gives an equal-task mean regret reduction of 142.63 (4.44\%),
+with paired interval [14.66,250.05] (Table~\ref{tab:optimization}).
+However, the smaller committee wins only eight of ten seed clusters,
+giving sign \(p=.109375\). It therefore \emph{fails the predeclared
+superiority rule}. The positive mean and bootstrap interval do not
+override this decision. Neither equivalence nor noninferiority was tested.
 
 \begin{table*}[t]
 \caption{Committee-size confirmation: equal-weight means over four
@@ -111,18 +108,18 @@ Method & Members & Reward parameters & Mean regret & Seconds\\
 \end{tabular}
 \end{table*}
 
-Mean reductions versus full15 were 158.81 on default irregular,
-120.70 on high-nonlinearity irregular, 171.38 on default stationary,
-and 119.65 on high-nonlinearity stationary streams. None of the four
-task-specific sign tests survived Holm adjustment.
-The compact method nevertheless beat matched conditional NB2 by
-1441.12 aggregate regret (31.96\%), with 10/10 wins and adjusted
-\(p=.02734\). LinUCB beat the compact method by 821.25 aggregate
-regret, also in all ten clusters with adjusted \(p=.02734\).
+Mean regret reductions relative to the full bank are 158.81 on
+default-scale irregular tasks, 120.70 on high-scale irregular tasks,
+171.38 on default-scale stationary tasks, and 119.65 on high-scale
+stationary tasks. None of these four task-level sign tests survives
+Holm correction. The compact committee nevertheless beats matched
+conditional NB2 by 1441.12 aggregate regret (31.96\%), with ten wins
+in ten clusters and adjusted \(p=.02734\). LinUCB, in turn, beats the
+compact committee by 821.25, also with ten wins and adjusted \(p=.02734\).
 
-The exact structural benefit is 86.19\% fewer trainable weights.
-Mean elapsed time was 2.95 versus 7.93 seconds, a descriptive
-62.74\% reduction on this execution. This is a promising
-resource tradeoff with unconfirmed regret superiority over
-full15 \unw{}, not evidence that shrinking a committee
-generally preserves quality.
+The parameter saving is exact: the smaller bank uses 86.19\% fewer
+trainable reward weights. Mean elapsed time falls from 7.93 to 2.95
+seconds, a descriptive reduction of 62.74\% on the shared execution
+host. These results support studying the smaller model as a resource
+tradeoff. They do not establish that it generally preserves decision
+quality or improves regret.

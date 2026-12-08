@@ -1,28 +1,29 @@
-﻿\section{Experimental Design}
-\subsection{Tasks and information boundary}
-Synthetic worlds have \(d=20\), \(K=7\), independent
+\section{Experimental Design}
+\subsection{Tasks, pairing, and available information}
+Synthetic tasks have \(d=20\), \(K=7\), independent
 \(\mathrm{Uniform}[-1,1]\) context coordinates, and Bernoulli rewards.
-Reward logits combine linear, sinusoidal, and pair-interaction terms
-(full generator in the supplement). The nonlinear coefficient is
-\(s/4\) in even regimes and \(s\) in odd regimes, for scale
-\(s\in\{1,4\}\). Stationary worlds remain in regime zero;
-irregular worlds resample parameters after independent integer dwell
-lengths uniform on [4000,7000]. Scale and drift are crossed
-configuration factors; regime changes also change the nonlinear
-coefficient, so family contrasts do not isolate drift at identical
-difficulty. Neither factor guarantees neural superiority.
+Reward logits combine linear, sinusoidal, and pair-interaction terms;
+the supplement specifies the generator. For scale
+\(s\in\{1,4\}\), the nonlinear coefficient is \(s/4\) in even
+regimes and \(s\) in odd regimes. Stationary tasks remain in regime
+zero. Irregular tasks resample parameters after independent integer
+dwell lengths uniformly distributed on [4000,7000]. Scale and drift
+are crossed factors, but regime changes also alter the nonlinear
+coefficient. A stationary--irregular contrast therefore does not
+isolate drift at fixed difficulty, and stronger nonlinearity does
+not by itself favor the neural methods.
 
-Methods share contexts, reward parameters, and potential outcomes
-within each seed/task. Only contexts and selected-action rewards
-enter learners; conditional means and unchosen rewards remain
-evaluator-only. Initialization, action sampling, and model sampling
-use separate random streams. Pairing does not force identical
-observations after policies diverge.
+Within a seed and task, methods share contexts, reward parameters,
+and potential outcomes. Learners receive only contexts and chosen-action
+rewards. Conditional means and unchosen rewards are available to the
+evaluator only. Initialization, action sampling, and model sampling
+have separate random streams. Pairing controls the environment;
+it does not force policies to collect the same observations.
 
 \begin{table}[t]
-\caption{Separate study matrices. Seeds are replicates per task;
-\(T\) is rounds per run. All planned runs completed.
-Development and confirmation are never pooled.}
+\caption{Completed experimental matrices. Seeds are replicates per
+task; \(T\) is rounds per run. Development and confirmation remain
+separate. The total is 1,300 runs and 279.2 million online rounds.}
 \label{tab:studies}
 \centering
 \setlength{\tabcolsep}{3pt}
@@ -41,63 +42,73 @@ V5 confirmation & 4 & 10 & 20k & 160\\
 \end{tabular}
 \end{table}
 
-\subsection{Separate reference, selection, and extension studies}
-The reference compares NB2, NB3, Banditron, LinUCB, and linear
-contextual Thompson sampling under the historical contract.
-Its accuracy comparisons and whole-seed bootstrap intervals are
-descriptive (10,000 resamples, analysis seed 2026).
+\subsection{Reference, reward fitting, and model-size studies}
+Table~\ref{tab:studies} separates the historical reference from three
+follow-up studies, labeled V3--V5 to match the archived experiment
+records. The reference compares NB2, NB3, Banditron, LinUCB, and
+linear contextual Thompson sampling under the historical settings.
+Reference accuracy comparisons and whole-seed bootstrap intervals
+are descriptive, using 10,000 resamples and analysis seed 2026.
 
-The weighting study (V3) uses scale one. Shared V3--V5 full-bank settings are rates
-\(\{.001,.01,.1\}\), \(\epsilon=.05\), and \(\gamma=.1\);
-only the declared V5 candidates reduce the bank.
-Float64 weights start uniformly in \([-.5,.5]\). Ten methods
-comprise the eight weighting/loss/bias cells, \mips{}, and LinUCB.
-Selection minimizes seed-mean final regret per round, averaging
-tasks equally; exact ties are lexicographic. A candidate must
-strictly beat \mips{}. The selected unweighted MSE/no-bias method
-is confirmed against \mips{}, \nips{}, and LinUCB on fresh seeds.
-LinUCB uses disjoint intercept regressors, regularization one,
-and exploration coefficient one, without task-specific tuning.
-Its exploration differs from the neural policy: averaging over
-action randomization, fixed uniform exploration imposes expected
-regret at least \(\epsilon[\max_a\mu_t(x,a)-K^{-1}\sum_a\mu_t(x,a)]\)
-per context. This is not a bound on every realized trajectory,
+The reward-fitting study (V3) uses scale one. The shared V3--V5
+full bank uses rates \(\{.001,.01,.1\}\), action exploration
+\(\epsilon=.05\), and model exploration \(\gamma=.1\); V5 alone
+tests reduced banks. Float64 weights are initialized uniformly in
+\([-.5,.5]\). V3 development compares ten methods: the eight
+weighting/loss/bias combinations, \mips{}, and LinUCB. Selection
+minimizes mean final regret per round, averaging seeds within each
+task and weighting tasks equally. Exact ties are broken
+lexicographically, and the selected candidate must strictly beat
+\mips{}. Fresh seeds then compare that candidate with \mips{},
+\nips{}, and LinUCB.
+
+LinUCB uses separate action regressors with intercepts, regularization
+one, and exploration coefficient one, without task-specific tuning.
+Its exploration differs from the neural policy. Averaged over action
+randomization, fixed uniform exploration contributes expected regret
+of at least
+\(\epsilon[\max_a\mu_t(x,a)-K^{-1}\sum_a\mu_t(x,a)]\)
+per context. This bound is neither a bound on every realized trajectory
 nor the logged greedy-to-uniform exploration-cost diagnostic.
 
-The direct-comparison study (V4) fixes five methods: matched conditional NB2, \mips{}, \nips{},
-\unw{}, and LinUCB. Its synthetic tasks cross scale and drift.
-Its CoverType extension excludes a fixed 10\% calibration partition,
-uses 94 encoded features, and shifts labels every 10,000 rounds
-in the abrupt condition. These 50k streams differ from the
-historical benchmark. CoverType mistakes are not pooled with
-synthetic pseudo-regret; its seeds randomize one dataset, not a
-population of datasets. Matched NB2 uses extension hyperparameters,
-not the historical exploration and learning rates.
+The direct-comparison study (V4) fixes five methods: conditional NB2
+with matched extension settings, \mips{}, \nips{}, \unw{}, and
+LinUCB. Four synthetic tasks cross scale and drift. Two CoverType
+tasks use 94 encoded features, exclude a fixed 10\% calibration
+partition, and run for 50,000 rounds. The changing condition shifts
+labels every 10,000 rounds. These streams differ from the historical
+reference, and matched NB2 uses extension learning rates and
+exploration rather than the original settings. Classification
+mistakes and synthetic pseudo-regret are analyzed separately.
+CoverType seeds randomize one dataset, not independent datasets.
 
-The committee-size study (V5) evaluates the full bank and three smaller banks specified above
-on all four synthetic tasks. Selection uses equal-task mean regret,
-with fewer parameters breaking only exact ties, then lexicographic
-order. Failure to beat the full-bank anchor stops the study.
-The qualifying bank faces that anchor, matched NB2, and LinUCB
-on fresh seeds. Transfer from 10k development to 20k confirmation
-was declared before development outcomes. Runtime never selects
-a method. Seed namespaces are disjoint across all study stages.
+The committee-size study (V5) evaluates the full bank and the three
+smaller candidates on all four synthetic tasks. Selection minimizes
+equal-task mean regret; fewer parameters break exact ties, followed
+by lexicographic order. The study stops unless a candidate beats
+the full-bank anchor. The selected bank is then compared with that
+anchor, matched NB2, and LinUCB on fresh seeds. The change from
+10,000 development rounds to 20,000 confirmation rounds was declared
+before development results. Runtime does not influence selection.
+Seed namespaces are disjoint across study stages.
 
-\subsection{Endpoints and uncertainty}
-Primaries are V3 irregular \mips{} minus \unw{}, V4 default-scale
-irregular NB2 minus \unw{}, and V5 equal-task full-bank minus
-selected-bank regret. V5 has ten independent seed clusters, each
-holding four dependent task outcomes together. Each primary uses
-10,000 whole-seed bootstrap resamples (seed 1729), a 95\% percentile
-interval \cite{efron1979}, and a two-sided exact sign test excluding
-ties. Support requires positive mean, positive interval lower
-bound, and sign-test \(p<.05\). Mean effect and sign probability
-are distinct estimands.
+\subsection{Endpoints and statistical decisions}
+The primary contrasts are \mips{} minus \unw{} on V3 irregular
+tasks, matched NB2 minus \unw{} on V4 default-scale irregular tasks,
+and full-bank minus selected-bank regret averaged equally over V5
+tasks. V5 has ten independent seed clusters, each containing four
+dependent task outcomes. Each primary uses 10,000 whole-seed
+bootstrap resamples with seed 1729, a 95\% percentile interval
+\cite{efron1979}, and a two-sided exact sign test excluding ties.
+The declared support rule requires a positive mean, a positive
+interval lower bound, and sign-test \(p<.05\). The bootstrap mean
+contrast and the sign test address different properties of the effects.
 
-The respective V3/V4/V5 secondary families contain 9/23/14
-sign tests, Holm-adjusted within study \cite{holm1979}; intervals
-remain unadjusted. Rounds, members, and snapshots are not
-replicates. Timing includes diagnostics and shared-host contention.
-Plans were frozen locally before their respective outcomes,
-not publicly preregistered; no outcome-dependent extra seeds or
-confirmation retuning is permitted.
+V3, V4, and V5 have separate families of 9, 23, and 14 secondary
+sign tests, respectively. Holm correction applies within each family
+\cite{holm1979}; bootstrap intervals remain unadjusted. Rounds,
+committee members, and saved snapshots are not independent replicates.
+Runtime includes diagnostics and shared-host contention. Plans were
+frozen locally before their outcomes, rather than publicly
+preregistered. Confirmation settings and sample sizes were not
+changed in response to the observed results.

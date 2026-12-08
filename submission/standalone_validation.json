@@ -1,0 +1,62 @@
+{
+  "status": "passed",
+  "scope": "Standalone extracted LaTeX builds; text and all page pixels compared on the same TeX/rendering platform",
+  "checked_at_utc": "2026-12-08T16:42:29.514947+00:00",
+  "archive_sha256": "29c1f3d8aa936152efdeb8ce40290695038328fc63888895f19f00c8ba427bf0",
+  "documents": {
+    "paper": {
+      "pages": 8,
+      "text_identical": true,
+      "pixel_identical_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "expected_pdf_sha256": "aa5a927b7b3448f4651e3d0021b1984791410330e59407269c3ec8101025cd64",
+      "rebuilt_pdf_sha256": "2c9a5f385e3eeaaa22e399b5efb385aace87e04da87bccdc88235fa61b5770aa"
+    },
+    "supplement": {
+      "pages": 6,
+      "text_identical": true,
+      "pixel_identical_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "expected_pdf_sha256": "d5a52b0a89c52ff5e550bc145159ee94b8e4f582e008d2ecee7f2b6cb03c848c",
+      "rebuilt_pdf_sha256": "b2487d5c4e7644b0bda74c0b6adaa529cc4a3eb122e8e3f0fa49c7ba32420f95"
+    },
+    "presentation": {
+      "pages": 16,
+      "text_identical": true,
+      "pixel_identical_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "expected_pdf_sha256": "5a9982a9fba91ca3c8dd720f8f18d9fee9ae314777b4d5aabb8b8e69a08fc956",
+      "rebuilt_pdf_sha256": "dc9b33f11e3b684266af3f73ec679c449d00a15fc54ebcec68cba541175668e5"
+    }
+  }
+}

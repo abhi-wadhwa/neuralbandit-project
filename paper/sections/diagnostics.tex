@@ -1,16 +1,16 @@
-﻿\section{Mechanism Diagnostics}
-Online contrasts estimate total algorithm effects because actions
-and subsequent observations change. Development probes instead
-hold selected-feedback logs fixed; they are descriptive evidence,
-not extra confirmation replicates. Four stationary worlds each
-provide 4000 selected Bernoulli rewards and 1024 independent test
-contexts under uniform or context-dependent logging. Every fitter
-receives the same immutable \((x,a,r,p)\) log. The representative
-width-25/rate-.01 member is declared before fitting; all members
-are retained in the supplement.
-Known difficulties in training sigmoid networks motivate these
-checks without establishing the cause of a particular failure
-\cite{glorot2010}.
+\section{Understanding the Fitting Differences}
+Online comparisons measure the total effect of a learning rule:
+different actions lead to different observations. To examine fitting
+with this feedback loop held fixed, development diagnostics reuse
+immutable selected-feedback logs. Four stationary worlds each supply
+4,000 selected Bernoulli rewards and 1,024 independent test contexts
+under uniform or context-dependent logging. Every fitter receives
+the same \((x,a,r,p)\) records. A width-25 member with learning rate
+.01 is designated before fitting as the representative; the supplement
+retains all members. These diagnostics are descriptive, not additional
+confirmation replicates. Difficulties in training sigmoid networks
+motivate the checks \cite{glorot2010}, but do not establish why a
+particular learner fails.
 
 \begin{table}[t]
 \caption{Fixed-feedback greedy-policy regret per test context,
@@ -28,29 +28,37 @@ Fitting rule & Uniform & Biased\\
 \end{tabular}
 \end{table}
 
-Uniform-log normalized/unweighted pairs agree bitwise in sixteen
-checks. The neural--ridge gap persists without a selector or
-different training data (Table~\ref{tab:replay}), including for a
-representative without outputs outside [.01,.99]. Under biased
-logging, normalized IPS increases the representative's mean maximum
-step norm 17.7-fold while barely changing its mean step norm;
-weight effective sample size is 451--533 of 4000. Wide, high-rate
-summed-IPS members saturate approximately 81--100\% of outputs.
-Sparse absence of extreme outputs cannot exclude other saturation.
+With uniform logging, normalized and unweighted updates agree bitwise
+in sixteen checks. A neural--ridge gap remains even when the selector
+and differences in training data are removed
+(Table~\ref{tab:replay}). It also remains for a representative whose
+outputs stay within [.01,.99]. This rules out extreme outputs as a
+complete explanation, while leaving other forms of saturation possible.
 
-A subsequent fixed comparison reuses the same labels for ten SGD
-passes, with seeded shuffles after pass one. First-pass models
-exactly reproduce earlier fits. Ten passes close approximately
-49\%/34\% of the uniform/biased neural--ridge gaps at ten times
-the gradient budget. This supports a fitting-budget contribution
-on these stationary logs, not an established online replay gain.
+Under biased logging, normalized IPS raises the representative's
+mean maximum step norm by a factor of 17.7 while barely changing its
+mean step norm. The weight effective sample size is 451--533 out of
+4,000 observations. Wide, high-rate summed-IPS members saturate
+approximately 81--100\% of their outputs. These findings distinguish
+occasional large updates from average step size; neither diagnostic
+alone predicts online performance.
 
-Initialization probes find roughly 69-fold larger linearized MSE
-logit response at width 100 than width one at the same nominal
-rate; this is local sensitivity, not finite online change.
-A separate privileged probe uses noiseless all-action means and
-400 Adam minibatches. Hidden biases change mean policy regret
-from .00375 to .00344 in the low-complexity regime and .03825
-to .02705 in the higher-complexity regime. Changed feedback,
-optimization, and reuse prevent attributing this gain to Adam
-alone or isolating representational parity from optimization.
+An exploratory follow-up fits the same labels for ten SGD passes,
+with seeded shuffling after the first pass. First-pass models exactly
+match the earlier fits. Ten passes close approximately 49\% of the
+uniform-log neural--ridge gap and 34\% of the biased-log gap, at ten
+times the gradient budget. More fitting helps on these fixed
+stationary logs. The experiment does not establish that online replay
+would improve a drifting bandit learner.
+
+Additional probes show that equal nominal learning rates need not
+produce equal functional changes. At initialization, the linearized
+MSE logit response is roughly 69 times larger at width 100 than at
+width one; this is local sensitivity, not a measured finite online
+change. A separate privileged probe uses noiseless all-action means
+and 400 Adam minibatches. Adding hidden biases changes mean policy
+regret from .00375 to .00344 in the low-complexity regime and from
+.03825 to .02705 in the higher-complexity regime. Because feedback,
+optimization, and data reuse also differ from the online setting,
+this probe cannot attribute the improvement to Adam alone or cleanly
+separate representation from optimization.

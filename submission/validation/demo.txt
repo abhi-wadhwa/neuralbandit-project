@@ -1,0 +1,6 @@
+run: completed
+Descriptive preview and integrity checks: completed
+Selected-feedback trace: /Users/abhi/neuralbandit-project/runs/final_20261208_demo/runs/298f2967463e3a112607/trace.csv
+Report: /Users/abhi/neuralbandit-project/runs/final_20261208_demo/report/results.md
+Demo output: /Users/abhi/neuralbandit-project/runs/final_20261208_demo
+This software demonstration is not an additional research result.

@@ -1,0 +1,275 @@
+{
+  "status": "passed",
+  "checked_at_utc": "2026-12-08T16:43:29.805301+00:00",
+  "scope": "Final named course documents, software checks, compact published-table reanalysis, and standalone typesetting; not a fresh rerun of the full scientific matrix",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "python": "3.12.13",
+  "scientific_source_unchanged_from_commit": "b44a15fbd569221cecedbd2b695e1f455ed177ab",
+  "software": {
+    "pytest_passed": 195,
+    "optional_torch_gradient_oracle_installed": true,
+    "ruff": "passed",
+    "reference_checker_fixtures_passed": 36,
+    "fresh_smoke_runs": 4,
+    "fresh_demo_runs": 6,
+    "fresh_demo_trace_rounds": 6000
+  },
+  "numerical_audit": {
+    "archived_per_seed_rows": 860,
+    "paired_contrasts": 39,
+    "holm_secondary_tests": 37,
+    "scope": "Compact per-seed tables, not raw checkpoints"
+  },
+  "visual_review": {
+    "paper": {
+      "pages": [
+        {
+          "page": 1,
+          "render_sha256": "e99b6c428a0dfeb3b95879ff052306600e7cbb621aa6b2791bac78cd0ade89c3",
+          "text_within_page": true
+        },
+        {
+          "page": 2,
+          "render_sha256": "99bfc2547c6cfd6834cb25ab7283fe61eb4e05cb8abca1e832df6935591d7754",
+          "text_within_page": true
+        },
+        {
+          "page": 3,
+          "render_sha256": "5a2fa53c86168139248c8d594535f2bb553ee85ecb7ce543efcec07b570eec25",
+          "text_within_page": true
+        },
+        {
+          "page": 4,
+          "render_sha256": "3aae747a8c85935cc006fd2a161d1e71462c0a138571220b802a780ae74b665a",
+          "text_within_page": true
+        },
+        {
+          "page": 5,
+          "render_sha256": "7af4007ec13f0ce8d3e8847d86885cee3e4058e8e15406f220f18a08b46f12a4",
+          "text_within_page": true
+        },
+        {
+          "page": 6,
+          "render_sha256": "ffe39560b1f772c8d733e7372d89911196be39b0299232eb7ff726da7a389195",
+          "text_within_page": true
+        },
+        {
+          "page": 7,
+          "render_sha256": "ebf554485c80c4dcf87fddcf29d590b5e0bd59afb645ec2734395f6ddf449300",
+          "text_within_page": true
+        },
+        {
+          "page": 8,
+          "render_sha256": "240c9199bd7c0fdc96fa7cca8952f8b1f5f73210445d4d857820e98a0c9c5722",
+          "text_within_page": true
+        }
+      ],
+      "pdf_sha256": "aa5a927b7b3448f4651e3d0021b1984791410330e59407269c3ec8101025cd64",
+      "all_pages_visually_reviewed": true,
+      "issues": [],
+      "review_method": "All-page rendered contact sheets; dense slides and title checked at readable size; text bounding boxes checked on every page"
+    },
+    "supplement": {
+      "pages": [
+        {
+          "page": 1,
+          "render_sha256": "f04062064fa143e1d60aa3826db812b6035a286021ed106eb871ff6f7514d2c3",
+          "text_within_page": true
+        },
+        {
+          "page": 2,
+          "render_sha256": "6e3b72290334d9906075a29d424bc5543562f7571d25d64d9acbfa811352ecb5",
+          "text_within_page": true
+        },
+        {
+          "page": 3,
+          "render_sha256": "b7ab5b1bce0a349a131d3385126096c11f3a2e6a82712feae6320c8d155334f4",
+          "text_within_page": true
+        },
+        {
+          "page": 4,
+          "render_sha256": "a3faad113ba96ea54c5a9fb83743f29c3ef11fe481e2eeab1b19ea11f962a98d",
+          "text_within_page": true
+        },
+        {
+          "page": 5,
+          "render_sha256": "f5ed72b5051dd97ebdb91f31c43670c4a710360636b36db6269331e0858d1688",
+          "text_within_page": true
+        },
+        {
+          "page": 6,
+          "render_sha256": "5cf8ccdf3da982e9b983710452daa5cc6de127fd7ce951cb911844e412f0d611",
+          "text_within_page": true
+        }
+      ],
+      "pdf_sha256": "d5a52b0a89c52ff5e550bc145159ee94b8e4f582e008d2ecee7f2b6cb03c848c",
+      "all_pages_visually_reviewed": true,
+      "issues": [],
+      "review_method": "All-page rendered contact sheets; dense slides and title checked at readable size; text bounding boxes checked on every page"
+    },
+    "presentation": {
+      "pages": [
+        {
+          "page": 1,
+          "render_sha256": "f6f8a8589694af717da20cf88e83c1a481328db89baf3ebead649030e7e37af4",
+          "text_within_page": true
+        },
+        {
+          "page": 2,
+          "render_sha256": "bc3aeaa7cbe81f7050f5c4d389915ae312480af9cb6e2d027a92c6abac7ac267",
+          "text_within_page": true
+        },
+        {
+          "page": 3,
+          "render_sha256": "e38081b377318babd375d0b79b73dd285f8bb2e47418f9bbe2fa2ac4774c037f",
+          "text_within_page": true
+        },
+        {
+          "page": 4,
+          "render_sha256": "9a2c8ef318ddd3ef259487200f3eb48383d1c45cd05b37a348f1ea3aabb7c339",
+          "text_within_page": true
+        },
+        {
+          "page": 5,
+          "render_sha256": "ecb331ad7a1ee878307b286db97e67cc63298d15a5e4b66d0cafd1c26af25a1f",
+          "text_within_page": true
+        },
+        {
+          "page": 6,
+          "render_sha256": "d36ccbea723c368f7d697fcdb45d3aee0f24644da0851e68c7e5ad7fda6fcf92",
+          "text_within_page": true
+        },
+        {
+          "page": 7,
+          "render_sha256": "d978c966b57adcc379fde64b6c2c314ca8b34a482356dc7fb679adb66f5d76f2",
+          "text_within_page": true
+        },
+        {
+          "page": 8,
+          "render_sha256": "6914181cc969da8738a846326e8ff2ef41227401adaa427cf8146b411f5f12fa",
+          "text_within_page": true
+        },
+        {
+          "page": 9,
+          "render_sha256": "10829ca6b536cb123615ab65ab82c26765e48c767d42baa73ada129de2a50b49",
+          "text_within_page": true
+        },
+        {
+          "page": 10,
+          "render_sha256": "f19f999c75d85a6b03b4f16e406180d976b09ddd78e067f6e4c710105ba37f2f",
+          "text_within_page": true
+        },
+        {
+          "page": 11,
+          "render_sha256": "f6cd497332e96f87a58ac5867eb37c0061d7d994541b4b61f913e7eb4883aa40",
+          "text_within_page": true
+        },
+        {
+          "page": 12,
+          "render_sha256": "d210205394e5b1b6925f94bea0a57747b13888c6c6365d2269d93d0d2f0cd992",
+          "text_within_page": true
+        },
+        {
+          "page": 13,
+          "render_sha256": "fa7145e7e2e5c5158e1563783eead25d8c079cf5dc79e187be9f7ac3ab153b42",
+          "text_within_page": true
+        },
+        {
+          "page": 14,
+          "render_sha256": "8d79a6bb19c829a547f4f0e4bb24b7a65ac46da39e871589c01f8feee3986f4e",
+          "text_within_page": true
+        },
+        {
+          "page": 15,
+          "render_sha256": "6c06881ec56502b03610a4e4b9d4ec40691e21a074c2db6270cd786539368b78",
+          "text_within_page": true
+        },
+        {
+          "page": 16,
+          "render_sha256": "acd0f66097536dd81fd007f93017a9d50d6f38ca5577afdb9c65392b9caccfd9",
+          "text_within_page": true
+        }
+      ],
+      "pdf_sha256": "5a9982a9fba91ca3c8dd720f8f18d9fee9ae314777b4d5aabb8b8e69a08fc956",
+      "all_pages_visually_reviewed": true,
+      "issues": [],
+      "review_method": "All-page rendered contact sheets; dense slides and title checked at readable size; text bounding boxes checked on every page"
+    }
+  },
+  "standalone_rebuild": {
+    "text_identical": true,
+    "pixel_identical_pages": 30,
+    "scope": "Same TeX and rendering platform"
+  },
+  "validation_files_sha256": {
+    "validation/demo.txt": "b9a9b44830145aa3eb9d81a2b460e0d4c8d1936c4415fdf173846088b92312cc",
+    "validation/demo_integrity.json": "be6fa45930e5053083759a08cbd2b3a91a0e66cbea3ba117abfc7d7e429ba5cc",
+    "validation/demo_reproduction.json": "5fda78f26adf87368188471e60c57b9e6ab2ddaea4ca1b9cacfc3ab73497b596",
+    "validation/pytest.txt": "981c68e9b61cfcd8c02194f80eb88ee39b04c51986d1017b3cae762913374302",
+    "validation/reference_checker.json": "0600cb68dd359cc10906b59a1ceebc73526f169cb2aff9329f365ac3f49bfca7",
+    "validation/ruff.txt": "82b3e6a6c090a57601d22943bd23fca9218d1031dbe5a7b754092f9a156b4f18",
+    "validation/smoke.txt": "62a0e75cc752815ca8d67a3082c91c1d152cff5eed67b690d849007fb4097189",
+    "validation/smoke_reproduction.json": "9da058b99a273d0671ba2b1be66528791d907825c98300048b9b70419a6f0f58"
+  },
+  "supporting_receipts_sha256": {
+    "build_validation.json": "dd8bb048e7f5a6321550b1404ae4511b6739fb6545a986054491837e11809990",
+    "standalone_validation.json": "a33861169c7b26b53715cc80a222be0cf673f80bf230740d78b4316d928e513e",
+    "numerical_validation.json": "0950256affc70564e6be8977d43ed66ab5e2d5dc94b61a90788725d32f7b2779"
+  },
+  "source_inputs_sha256": {
+    "paper/figures/confirmation_curves.pdf": "83b72901cb0c4cff7e54849f64701092ea0a519c6eb4371b13c5f057947ea174",
+    "paper/figures/confirmation_curves.png": "326a0b9f039ac71dba7563a878e48d2bddc166ae6507956db5173ad888cd7864",
+    "paper/figures/reference_v4_curves.pdf": "a7db0e77b96f8b5754645c18d1c63fb3e56ea9f1c0bb24c5a8d5052c1529b100",
+    "paper/generated/confirmation_rows.tex": "7cf82d9c28bd9fe52f72beeecfe57da429d22dab2b2ca0679dd5f0e4d8031af5",
+    "paper/generated/development_rows.tex": "63cab4789f682debadbb31e7ff3b2896112c662688801d49aafeb4ad6a975cc5",
+    "paper/generated/diagnostic_rows.tex": "ad94fb419945fea2a2f24e617627cc0b5b64afcb899861bd8cc87523470c51fd",
+    "paper/generated/earlier_rows.tex": "d2d3bf85dc246cf0971ec1f77b9708dabbff91fab3541ee8cfebae632bb5a050",
+    "paper/generated/extension_v4_effect_rows.tex": "d520b4c96bbff9454b603c20c5e86dc3ad5b0a7de200dcdd5f3a5aa6663a8dc9",
+    "paper/generated/extension_v4_primary.tex": "ab8da5dbe85ef6ba4ddf144a3f70498a3875749741d6cf98cdc690f9f36ef7bb",
+    "paper/generated/extension_v4_rows.tex": "467aeb4ad96668bfb346a06f2afa2e11e8846f210043f442c8de7973597d2101",
+    "paper/generated/optimization_v5_rows.tex": "5086be6a75a7eb2e0c82b3631426349a97b4258595fd92cad8f0e51c5619435f",
+    "paper/generated/paired_rows.tex": "6d98d5540382a9ef654e6d8466ddc2552f187040ca14d6d30c81ae08a3fbef02",
+    "paper/generated/reference_v4_class_balance_rows.tex": "6dab3ca2236e883ced993f9706bd615f3489f4a7b06a14de76dcc7c2f7a4f66d",
+    "paper/generated/reference_v4_rows.tex": "e9f4122b25155bb0a0ee307ad265f780061e0ac4a56c3034b7056865581e5c27",
+    "paper/generated/replay_rows.tex": "488fae7788f9665515dc26927be33cc49a279d525a71a1c6e6b4a34f396062cc",
+    "paper/main.tex": "ae753bcb754b0fcaf8a2b963a9e5466129fd78e5bed68976a289328d21ecca9b",
+    "paper/metadata.tex": "e871d48898b8f43ac2d9fd2b9e366e046b66e28690e3ebabd6b510a4f92d5c09",
+    "paper/references.bib": "b15ff781e75ceab8a86a576b8a23d680130c331d03a1936ec4694abc02e289ac",
+    "paper/sections/abstract.tex": "453382e8c53110c0c041cb2bb440acd1eee7b85255bc9dfd89507d769177eb7e",
+    "paper/sections/background.tex": "9d5ef32c6eb00c69e5b193eac9247ab96f430bfbb5d2ee2aca197b2c53311e0c",
+    "paper/sections/design.tex": "a72d00e97b1064d07f8ad2c21a01219e5865b804b509fc6d3d3d7870cf4ac9a6",
+    "paper/sections/diagnostics.tex": "46d5574343ce90316a120d21a4363ac957dfba643120663daeaea6843a597a76",
+    "paper/sections/direct_results.tex": "b2fa7e08af99a4eebb00072cdc61f56b8b485608ddcd37fa2d3492e92fbfb44c",
+    "paper/sections/discussion.tex": "65bfc9594914d48dc9bd6ecb6ecdbb8e25f5bbbb90add40cfe4312d48e0a51a9",
+    "paper/sections/introduction.tex": "407dec4c13aedecea7003975eb10e85cf0910cd1948db984d3108b0813ec06f0",
+    "paper/sections/method.tex": "29a635597e53471667a754a7d89780f6d8b7d18385e5109811e19eefa5afca4e",
+    "paper/sections/reference_results.tex": "9185e108aec394047ec132996a9032c26cf52773f012a4cf16e8b35b1e9c4d73",
+    "paper/sections/results.tex": "4eff70ba6ed5d5e78d2c52fc5b537d31df38a206e30d6cf2b8c4d746a5991aee",
+    "paper/supplement.tex": "2a0d1298c93f14118e3d68c7c4e9a9d28f091a8d442d244dff39d3d92862d780",
+    "paper/supplement_sections/design.tex": "469bdf4a63778e73f065a2a640aedf59a423dba34561cf388a431bc39bfa8ed9",
+    "paper/supplement_sections/diagnostics.tex": "e8f9bc42371b8edebd685dc2710cfaed618bc3c6bea04721fcf271c53941f9e8",
+    "paper/supplement_sections/method.tex": "7b43faeaf49fec7ba21d148a825b7e403c6bf19bbac6a22179ef0d622f4810fa",
+    "paper/supplement_sections/reference_class_balance.tex": "b8306108e45f51e3b3cab325d1825932f81e87b4f765f53039dbcde3ebfb6567",
+    "paper/supplement_sections/results.tex": "488267e94d72c1f87daa22bb96ddd1eab1945bfa1e37bc290136b3105e3c850a",
+    "presentation/DEMO_BACKUP.md": "84c4f7c46fd650aa1bd2a719506b2ae6f91db55c3ee9cff65b612ef0c3bdce1c",
+    "presentation/SPEAKER_NOTES.md": "bdb6ce9e9c78304745fd738e65f0b36501b957b76264735f8d3b348ae1aec04a",
+    "presentation/figures/confirmation_curves.pdf": "83b72901cb0c4cff7e54849f64701092ea0a519c6eb4371b13c5f057947ea174",
+    "presentation/figures/reference_v4_curves.pdf": "a7db0e77b96f8b5754645c18d1c63fb3e56ea9f1c0bb24c5a8d5052c1529b100",
+    "presentation/generated/new_studies.tex": "987af94e9fcc74480291b5366cc3058bbb9610456a3f4db65b7e741641d7d41d",
+    "presentation/main.tex": "6251b4c5608d5a444780138e4788df8ab170147dddc4ca2519a2a5ff6a5e84f4"
+  },
+  "access": {
+    "repository_private": true,
+    "observed_collaborators": [
+      "abhi-wadhwa"
+    ],
+    "grader_access_verified": false
+  },
+  "limits": [
+    "No grade or conference acceptance guarantee",
+    "No claim of timely December 1 submission",
+    "No course-portal submission performed",
+    "No new modern neural or tuned forgetting baseline",
+    "Full scientific matrix not rerun on this Mac"
+  ]
+}

@@ -1,30 +1,24 @@
-﻿\begin{abstract}
-Neural contextual-bandit committees couple reward prediction with
-online model selection. A 100-run historical reconstruction does not
-recover the reported neural advantage: NeuralBandit2 reaches 63.17\%
-stationary final-window accuracy versus the source's 76\%, while LinUCB reaches
-72.06\% versus 72\%. We then investigate reward fitting under fixed
-exploration and selector rules. Factorial development selects
-unweighted squared-error updates; independent confirmation retains
-normalized importance weighting and LinUCB. In a subsequent 600-run
-evaluation spanning four synthetic tasks and two CoverType streams,
-unweighted fitting beats matched conditional-update NeuralBandit2
-on all six tasks. The primary irregular-stream regret reduction is
-22.36\% (919.27), with paired 95\% bootstrap interval [815.17,1036.06]
-and twenty wins in twenty seeds. The result is not universal:
-marginal importance weighting is better under changing CoverType
-labels, and LinUCB wins five of the six task comparisons.
-Normalization removes measured extreme saturation without
-reproducing the weighting-cohort gain; fixed-feedback probes
-show fitting gains without new observations.
-A separate committee-size study selects three width-25 members
-at different learning rates, using 86.19\% fewer trainable weights.
-Its 4.44\% lower aggregate mean regret does not meet the
-predeclared superiority rule (\(p=.1094\)); lower elapsed time
-is descriptive under shared-host execution.
-Unweighted regression changes the supervised target under
-misspecification. The contribution is a controlled account of
-reproduction discrepancies, task-dependent fitting gains, and an
-efficiency tradeoff, without a new regret guarantee or general
-neural-bandit superiority.
+\begin{abstract}
+Neural contextual bandits must learn reward predictions from the actions
+they choose to observe. This project studies how reward-update weighting
+and committee size affect NeuralBandit, a method that selects among
+neural reward predictors. First, a 100-run reconstruction does not recover
+the original neural advantage: NeuralBandit2 reaches 63.17\% stationary
+final-window accuracy, compared with the reported 76\%, while LinUCB
+reaches 72.06\% against a reported 72\%. Controlled follow-up studies then
+hold exploration and model selection fixed. Unweighted squared-error
+updates outperform matched conditional-update NeuralBandit2 on all six
+synthetic and CoverType tasks in a 600-run comparison. The primary
+irregular-stream regret reduction is 22.36\% (919.27), with paired 95\%
+bootstrap interval [815.17, 1,036.06] and twenty wins in twenty seeds.
+The advantage depends on the comparator: LinUCB wins five of six tasks,
+and marginal importance weighting makes fewer mistakes than unweighted
+fitting under changing CoverType labels. Diagnostics also show that
+removing extreme output saturation alone does not explain the gains.
+A separate study reduces the committee from fifteen members to three,
+using 86.19\% fewer trainable weights. Its observed 4.44\% regret reduction
+fails the predeclared superiority rule (\(p=.1094\)). Together, these
+results identify useful but limited changes to reward fitting and model
+size. They establish neither general neural-bandit superiority nor a
+new regret guarantee.
 \end{abstract}

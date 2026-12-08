@@ -8,6 +8,9 @@ __pycache__/
 /runs/
 /dist/
 /build/
+/output/
+/tmp/
+paper/build-course-*.txt
 *.tmp
 artifacts/sources/*.pdf
 artifacts/sources/*.png

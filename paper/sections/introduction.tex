@@ -1,37 +1,45 @@
-﻿\section{Introduction}
-Recommendation and advertising systems learn mainly from items they
-expose. Contextual bandits formalize this interaction between prediction
-and exploration; personalized news recommendation is a canonical
-example \cite{li2010contextual}. Neural predictors can express nonlinear
-reward functions, but flexibility alone does not ensure effective
-learning from sparse, adaptively collected feedback.
+\section{Introduction}
+A recommendation system observes a user's response to the item it shows,
+but not to every item it could have shown. Contextual bandits formalize
+this problem: a learner uses a context to choose an action, observes the
+chosen reward, and balances learning against immediate performance.
+Personalized news recommendation is a standard example
+\cite{li2010contextual}. Neural networks can represent nonlinear rewards,
+but their flexibility is useful only if they learn reliable action
+rankings from this limited feedback.
 
-Allesiardo et al.\ combine a committee of neural reward predictors
-with a bandit selector over network configurations \cite{allesiardo2014}.
-Two learning problems interact: fitting useful predictors and selecting
-among them. An apparent selector failure may arise from poor fitting,
-while a context-dependent best-member oracle may demand more than
-a global selector can achieve.
-We first ask which reward-learning changes improve this method
-when exploration and selector mechanics remain fixed.
-We then evaluate smaller committees under the same selector rule.
+NeuralBandit combines a committee of neural reward predictors with an
+online rule for selecting a predictor \cite{allesiardo2014}. This creates
+two interacting learning problems. Each member must fit rewards, and
+the selector must identify useful members. Poor performance can therefore
+reflect the reward updates, the selection rule, or their interaction.
+Changing the selector alone need not fix a committee whose members have
+not learned useful predictions.
 
-We study ordinary half-squared-error fitting on the observed action,
-called \unw{}, against conditional and marginal inverse-propensity
-weighting (IPS). A normalized IPS control tests whether dividing
-updates by \(K\) reproduces the gain while retaining the corrected
-risk. Loss and hidden-bias ablations, followed
-by fixed-feedback probes, test competing explanations. A separate
-development/confirmation study examines whether three members can
-replace the original fifteen.
+I investigate two questions. First, how does weighting the observed
+reward gradient affect learning when exploration and the selector stay
+fixed? Second, can a smaller committee reduce the parameter budget
+without sacrificing performance? The starting point is a reconstruction
+of the original NeuralBandit benchmark. That reconstruction does not
+recover the reported neural advantage, which makes the controlled
+comparisons useful while limiting any claim of successful replication.
 
-Our contribution is an audited implementation, a precise account of
-the update targets, and a sequence of distinct evaluations:
-the historical reference benchmark, independent weighting
-confirmation, direct comparisons under stronger nonlinearity and
-CoverType streams, and committee-size confirmation.
-The data and protocols constrain the claims: unweighted regression is
-established practice, a smaller committee is not automatically better,
-and measured prediction error is not calibrated uncertainty.
-These are synthetic and classification-stream experiments motivated
-by Web feedback problems, not a deployment study on recommendation traffic.
+The reward-fitting studies compare conditional and marginal
+inverse-propensity weighting (IPS) with normalized IPS and ordinary
+unweighted squared-error fitting, denoted \unw{}. A development factorial
+also varies the loss and hidden biases. Fresh seeds confirm the selected
+method, and a later six-task study compares it directly with matched
+NeuralBandit2. Fixed-feedback diagnostics test whether fitting problems
+persist when training observations no longer depend on the learned
+policy. A separate development and confirmation study evaluates smaller
+committees.
+
+The contributions are a documented reconstruction, a controlled
+reward-update extension with independent confirmation and ablations,
+and a committee-compression study. The extension uses established
+unweighted regression; the research contribution is evidence about
+when that change improves NeuralBandit and when it fails. Across six
+tasks it improves on matched NeuralBandit2, while linear and weighted
+controls expose clear limits. Three members save parameters without
+establishing regret superiority. The evidence concerns synthetic
+rewards and classification streams, not deployed recommendations.

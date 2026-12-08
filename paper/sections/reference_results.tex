@@ -1,12 +1,12 @@
-All 100 reference runs completed, covering 250 million rounds,
-and passed independent checkpoint, trajectory, and provenance checks.
-The reconstruction does \emph{not} recover the reported neural
+All 100 reference runs completed, covering 250 million rounds.
+Independent checks verified checkpoints, trajectories, and provenance.
+The reconstruction does \emph{not} recover the original neural
 advantage (Table~\ref{tab:reference}). Stationary final-window
-accuracy is 63.17\% for NB2 and 62.23\% for NB3, respectively
-12.83 and 10.77 percentage points below the source's rounded values.
+accuracy is 63.17\% for NB2 and 62.23\% for NB3, falling 12.83 and
+10.77 percentage points below the source's rounded values.
 LinUCB reaches 72.06\%, close to the reported 72\%; linear Thompson
-sampling reaches 71.83\% versus 73\%, and Banditron 59.48\% versus 57\%.
-LinUCB has the lowest stationary cumulative mistakes as well.
+sampling reaches 71.83\% against 73\%, and Banditron reaches 59.48\%
+against 57\%. LinUCB also has the fewest stationary cumulative mistakes.
 
 \begin{table*}[t]
 \caption{Historical reference: accuracy over the final 100,000
@@ -45,20 +45,19 @@ NB2. Every learned method is below the analytic uniform-action line.}
 \end{figure*}
 
 Under circular label changes, Banditron has the lowest mean cumulative
-mistakes (1.180 million), but its paired advantage over NB2 has a
-descriptive 95\% interval spanning zero: [$-10{,}531$, $42{,}347$]
-mistakes. Linear Thompson sampling has the
-highest final-window accuracy (64.48\%). These different summaries
-capture adaptation costs and late-window behavior; a final-window
-ranking alone does not summarize the entire trajectory
-(Figure~\ref{fig:reference}). The supplement reports all methods'
-exploratory macro recalls alongside micro accuracy, with no new
-tests or model selection.
+mistakes, at 1.180 million. Its paired advantage over NB2 is uncertain:
+the descriptive 95\% interval spans zero, from \(-10{,}531\) to
+\(42{,}347\) mistakes. Linear Thompson sampling has the highest
+final-window accuracy, 64.48\%. The two summaries answer different
+questions. Cumulative mistakes include adaptation costs throughout
+the run; final-window accuracy describes its end
+(Figure~\ref{fig:reference}). The supplement separately reports
+exploratory macro recall and micro accuracy for every method,
+without additional testing or model selection.
 
-The neural discrepancies are substantial. Unavailable source code
-and the disclosed reconstruction choices prevent attributing them
-to one cause or treating this attempt as a refutation of the
-original result. No settings were retuned after observing these
-outcomes. The following extension comparisons use their separately
-declared, matched configurations and do not repair this historical
-reproduction gap.
+The neural discrepancy is substantial, but its cause is unresolved.
+Unavailable source code and the reconstruction choices described
+above prevent treating it as a refutation of the original result.
+No settings were retuned after these outcomes. The follow-up studies
+use separately declared matched configurations and do not close
+this historical reproduction gap.

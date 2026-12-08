@@ -1,85 +1,68 @@
-# NeuralBandit: reward fitting, direct comparison and committee efficiency
+# Revisiting Reward Learning in Neural Bandit Committees
 
-A reproducible research project on neural contextual-bandit committees, with an ACM-style paper, detailed supplement and editable presentation. The project reconstructs the NeuralBandit mechanisms, evaluates controlled reward-fitting changes, and tests a smaller committee without hiding adverse results.
+**Abhi Wadhwa · Deep Learning final project · December 2026**
 
-**Status — 3 December 2026:** All declared scientific matrices are complete: **1,300 runs / 279.2 million online rounds**, including the independently checked historical CoverType reference. The reconstruction **did not recover the original neural advantage**. The integrated PDFs pass structural checks at **7 main-paper pages, 6 supplement pages and 16 slides**; all **29 pages** passed visual review. Final delivery is established by the versioned QA, package-rebuild and remote-delivery records described below. Author and affiliation metadata remain deferred.
+One repository containing the paper, experiments, evidence, presentation, and runnable demonstration for a reproduction and extension of [Allesiardo, Féraud, and Bouneffouf (2014)](https://arxiv.org/abs/1409.8191).
 
-Start with the [paper and editing guide](paper/README.md), [evidence map](paper/EVIDENCE.md), [finalization checklist](paper/FINALIZE.md), [current readiness review](paper/reviews/06_submission_readiness.md), and [presentation/demo guide](presentation/README.md). The repository is [abhi-wadhwa/neuralbandit-project](https://github.com/abhi-wadhwa/neuralbandit-project), currently private; reviewers need access. The release destinations below do not by themselves establish that publication or access verification has occurred.
+**Read the [final paper](submission/paper.pdf), [supplement](submission/supplement.pdf), and [presentation](submission/presentation.pdf).** The named manuscript uses the ACM `sigconf` two-column format and is eight pages, including references. The presentation has sixteen slides, with [timed speaker notes and Q&A](presentation/SPEAKER_NOTES.md) and a [demo backup](presentation/DEMO_BACKUP.md).
 
-## What the completed studies establish
+The [submission checklist](SUBMISSION.md) maps every supplied assignment requirement to its implementation, manuscript location, and evidence. [Final validation](submission/final_validation.json) records checks actually executed for this revision. This is a course research artifact; the results do not establish general algorithmic superiority or guarantee a grade or conference acceptance.
 
-| Study | Completed runs | Online rounds | Main finding |
-|---|---:|---:|---|
-| V3 reward-fitting development + confirmation | 200 + 160 | 7.2 million | UNW beats marginal IPS by 17.04% on irregular and 27.58% on stationary synthetic streams; LinUCB remains better |
-| V4 direct comparison and broader tasks | 600 | 18 million | UNW beats matched conditional NB2 on all six tasks; primary reduction 22.36% |
-| V5 committee-size development + confirmation | 80 + 160 | 4 million | Three-rate committee has 86.19% fewer trainable weights; regret-superiority support rule is **not met** |
-| Historical reference | 100 | 250 million | NB2/NB3 stationary accuracy falls below the source and the reconstructed linear baselines |
-| **Completed total** | **1,300** | **279.2 million** | Separate designs and statistical families; not pooled |
+## Research question and answer
 
-In the historical reference, final-100k stationary accuracy is **63.17% for NB2 and 62.23% for NB3**, versus the source's rounded 76% and 73%. LinUCB reaches **72.06%**, versus the reported 72%. This is a completed reconstruction with disclosed choices, not a successful numerical replication or evidence that the original paper is wrong. Under changing labels, Banditron has the lowest mean cumulative mistakes, while linear Thompson sampling has the highest final-window accuracy; Banditron's descriptive paired advantage over NB2 includes zero. The supplement separately reports exploratory micro accuracy and macro recall for every method, with no additional tests or tuning.
+Can changing the reward update improve the original neural committee, and can a smaller committee reduce its parameter cost?
 
-V4's primary default-scale irregular comparison gives **919.27 less expected pseudo-regret (22.36%)**, paired 95% bootstrap interval **[815.17, 1,036.06]**, and **20/20 seed wins** versus matched original-NB2 updates. Matched NB2 uses the extension learning rates and exploration, not the original paper's historical settings. UNW beats it in every seed of each of six tasks.
+The original method samples a reward predictor with EXP3 and selects an action with epsilon-greedy exploration. The extension keeps those mechanisms and replaces inverse-propensity-scaled network updates with unweighted selected-action squared-error updates. Matched normalized-weight, loss, and bias controls help distinguish the change from a simple global step-size adjustment. A separate study tests reducing the committee from fifteen members to three.
 
-The baseline limits are substantive: **LinUCB wins five of six V4 task comparisons**. On changing CoverType, **UNW makes 5.73% more mistakes than marginal IPS**, losing all twenty pairs. Synthetic pseudo-regret and CoverType classification mistakes are different endpoints and are never pooled. See the [complete V4 results](docs/extension_v4_results.md).
+- **Reproduction:** 100 historical CoverType runs completed. NB2's stationary final-window accuracy is 63.17%, against the source's rounded 76%. LinUCB reaches 72.06%, against 72%. The neural advantage was **not reproduced** under the disclosed reconstruction choices.
+- **Direct comparison:** 600 runs across six tasks. UNW beats matched conditional-update NB2 in every seed of each task. The primary irregular-stream pseudo-regret reduction is **22.36%**, with a paired 95% interval of **[815.17, 1,036.06]** for the absolute benefit and 20/20 wins.
+- **Failure boundaries:** LinUCB wins five of six tasks. On changing CoverType, UNW makes **5.73% more mistakes than marginal IPS**. Historical and matched-extension settings are different comparisons.
+- **Efficiency:** three members use **86.19% fewer trainable reward weights**. The observed 4.44% regret reduction **fails the declared superiority rule** (sign p = .109375); it is not an equivalence or noninferiority finding.
 
-V5 reduces the bank from 15 members / 79,821 reward weights to three members / 11,025 weights. Its observed aggregate mean regret is 4.44% lower, but only 8/10 seed clusters improve and **sign p = .109375**, so the predeclared composite support rule fails. Lower elapsed time is descriptive under shared-host execution, not a guaranteed speedup. Neither noninferiority nor equivalence was tested. See the [V5 results](docs/optimization_v5_results.md).
+The complete scientific matrices contain **1,300 runs / 279.2 million online rounds**. These are previously completed experiments; December 8 validation reruns software checks and the demonstration, not the full matrix. Synthetic pseudo-regret and real-data classification mistakes are separate endpoints. Ordinary unweighted regression is established practice; the contribution is the controlled extension study and its documented limits.
 
-These totals exclude earlier V2 investigations, pilots, software demos and offline diagnostics. Unweighted regression and committee reduction are established ideas; the contribution is controlled evidence with explicit boundaries, not a new regret guarantee or general neural-bandit superiority.
+## Install and run
 
-## Install and run a compact check
+Install [uv](https://docs.astral.sh/uv/getting-started/installation/) and run from the repository root. `uv` selects Python 3.12 using the committed lockfile. The recorded final validation uses uv 0.13.10.
 
-Use Python 3.12 and the committed `uv.lock`. Install `uv` and confirm `uv --version` works in your shell before running the commands below. Run from the repository root. Initial dependency installation requires network access; the synthetic smoke itself is offline.
-
-```powershell
-$env:OPENBLAS_NUM_THREADS = '1'
-$env:OMP_NUM_THREADS = '1'
-$env:MKL_NUM_THREADS = '1'
-uv sync --frozen
-uv run --frozen pytest -q
+```sh
+uv sync --frozen --extra oracle
+uv run --frozen --extra oracle pytest -q
+uv run --frozen ruff check src tests scripts paper/*.py presentation/*.py
 uv run --frozen python scripts/reproduce_submission.py smoke --output runs/my_smoke --jobs 1
+uv run --frozen python presentation/demo.py
 ```
 
-The smoke produces a verified report and `reproduction.json`; it does not reproduce the paper's full empirical results. Use a new output directory. For the independent PyTorch gradient oracle, use `uv sync --frozen --extra oracle` and `uv run --frozen --extra oracle pytest -q`. Online learners use NumPy float64 analytic gradients.
+The optional `oracle` extra supplies the independent PyTorch gradient check. Without it, use `uv sync --frozen`; the online algorithms use NumPy float64 analytic gradients. Initial installation needs network access; synthetic smoke/demo execution then works offline. Choose a new output directory for each run. The demo exercises six 1,000-round runs of matched NB2, full UNW, and compact UNW; it is a software demonstration, not additional statistical evidence.
 
-The recorded full pytest run passed **195 tests**. A separate reference-checker suite passed **36 deterministic acceptance/rejection checks**; these are checker fixtures, not completed reference experiments. See [the evidence map](paper/EVIDENCE.md) for their records. Remote CI is manually dispatched; configured workflows are not evidence of an executed remote validation.
+The December 8 local validation passed **195 tests**, Ruff, **36 separate reference-checker fixtures**, a fresh four-run smoke, and the six-run trace-verified demo. Test logs and receipts are linked in [submission/](submission/). The research source and frozen experiment configurations were preserved.
 
-## Reproduce evidence or run fresh executions
+## Reproduce the results
 
-- [V3 portable reproduction](docs/SUBMISSION_REPRODUCTION.md) distinguishes archived 160-run confirmation reanalysis, a compact fresh smoke, and the provided full 360-run fresh route.
-- [Follow-up reproduction](docs/FOLLOWUP_REPRODUCTION.md) gives separate archived/fresh commands for V4, V5 and the historical reference. A repeat of a frozen experiment is not a new independent confirmation cohort.
-- [Evidence export and verification](docs/FOLLOWUP_EVIDENCE_EXPORT.md) explains complete-matrix gates, archive manifests, SHA-256 checks and reference shards.
-- [Reference publication guide](docs/reference_v4_publication.md) describes the final gate, source-accuracy comparisons, curves and separately labeled exploratory class-balance diagnostic.
+There are two routes: reanalyze released raw observations, or execute the frozen experiments afresh.
 
-Executed portability checks comprised a relocated four-run smoke and reanalysis of the 160 archived V3 confirmation runs, with Python audit guards denying original-project access except the installed `.venv`. Scientific tables matched; six LaTeX table files and curve data were byte-identical. A separate archived reanalysis of all 240 V5 runs reproduced eighteen analysis files byte-for-byte. This is **not a fresh rerun of all studies on a second machine**; the isolation is a Python process-level guard, not an operating-system sandbox.
+1. [V3 instructions](docs/SUBMISSION_REPRODUCTION.md): archived confirmation reanalysis, a portable compact check, and the full fresh development/confirmation route.
+2. [V4, V5, and historical-reference instructions](docs/FOLLOWUP_REPRODUCTION.md): exact commands, matrix sizes, data preparation, archived and fresh routes.
+3. [Evidence map](paper/EVIDENCE.md), [reconstruction contract](docs/reproduction_contract.md), and [deviations](docs/deviations.md): claim-to-artifact links and interpretation choices.
 
-Raw-evidence release destinations:
+Raw observations are thirteen checksummed assets in the preserved [scientific evidence release `submission-v1`](https://github.com/abhi-wadhwa/neuralbandit-project/releases/tag/submission-v1), rather than large Git blobs. Its [manifest](https://github.com/abhi-wadhwa/neuralbandit-project/releases/download/submission-v1/release_manifest.json) and [SHA-256 list](https://github.com/abhi-wadhwa/neuralbandit-project/releases/download/submission-v1/SHA256SUMS.txt) identify the archives. The named final documents are in this checkout and the [course final release](https://github.com/abhi-wadhwa/neuralbandit-project/releases/tag/course-final-2026-12-08). Older anonymous PDFs remain historical evidence.
 
-| Archive | Scope | Receipt / instructions |
-|---|---|---|
-| [V3 archive](https://github.com/abhi-wadhwa/neuralbandit-project/releases/download/submission-v1/neuralbandit-v3-raw-evidence.zip) | Original confirmation and supporting provenance; 1,424 files | [V3 guide](docs/SUBMISSION_REPRODUCTION.md) |
-| [V4 archive](https://github.com/abhi-wadhwa/neuralbandit-project/releases/download/submission-v1/neuralbandit-v4-extension-raw-evidence.zip) | All 600 direct-comparison runs | [Export receipt](artifacts/followup_evidence_extension_export.json) |
-| [V5 archive](https://github.com/abhi-wadhwa/neuralbandit-project/releases/download/submission-v1/neuralbandit-v5-optimization-raw-evidence.zip) | All 80 development + 160 confirmation runs | [Export receipt](artifacts/followup_evidence_v5_export.json) |
-| [Reference shards: release index](https://github.com/abhi-wadhwa/neuralbandit-project/releases/download/submission-v1/release_manifest.json) | All 100 reference runs, in ten method/condition ZIPs | [Export receipt](artifacts/followup_evidence_reference_export.json) |
+CoverType is downloaded explicitly; no private dataset or credential is required. Data preparation, attribution, calibration exclusions, and distinct reference preprocessing are documented in the reproduction guides. Learners receive only contexts and chosen-action rewards; unchosen rewards and hidden means remain evaluator-only.
 
-All thirteen raw archives have been exported locally and read back with hashes verified. Raw ZIPs are release assets, not Git blobs. The final output destination is `dist/submission-v1`, with tag `submission-v1` and this [release page](https://github.com/abhi-wadhwa/neuralbandit-project/releases/tag/submission-v1). The linked [release index](https://github.com/abhi-wadhwa/neuralbandit-project/releases/download/submission-v1/release_manifest.json) and [SHA-256 list](https://github.com/abhi-wadhwa/neuralbandit-project/releases/download/submission-v1/SHA256SUMS.txt) identify the complete package. These are destination links; availability depends on publication and permission to access the private repository. Confirm that each intended reviewer has accepted access and can download the pinned release. Older `dist/v3` source/LaTeX packages are historical, not the integrated submission.
+## Build the paper and slides
 
-## Build and review the submission
+With TeX Live/MacTeX including `acmart`, Beamer, XeLaTeX, and `latexmk`, plus Poppler tools on your PATH:
 
-```powershell
-./paper/build.ps1
-./presentation/build.ps1
+```sh
+python3 scripts/build_submission.py --output submission
 ```
 
-These commands typeset included assets without training. The main paper is `paper/main.tex`, the supplement is `paper/supplement.tex`, and the talk is `presentation/main.tex`. The supplement preserves detailed V3 methods/diagnostics and adds the separately labeled exploratory reference class-balance analysis. Follow-up assets have passed their complete-study extraction gates. `paper/validation_v5.json` binds the current 7/6/16-page structural checks; `artifacts/submission_visual_qa.json` is the all-page visual approval record required by the packager. Changed sources or PDFs require new checks.
+This builds all three PDFs from included numerical assets, checks page count, embedded fonts, unresolved references, and unfinished text, and writes a standalone LaTeX ZIP, source hashes, and checksums. It performs no training. Review the rendered pages after changing the manuscript. The final documents have been inspected page by page; [the validation receipt](submission/final_validation.json) binds that inspection to their hashes. [Paper](paper/main.tex), [supplement](paper/supplement.tex), and [slide sources](presentation/main.tex) are editable.
 
-Before publication, the standalone archives must pass fresh extracted compilation with matching normalized text and page renders. The release's [paper rebuild record](https://github.com/abhi-wadhwa/neuralbandit-project/releases/download/submission-v1/paper_rebuild_validation.json), [presentation rebuild record](https://github.com/abhi-wadhwa/neuralbandit-project/releases/download/submission-v1/presentation_rebuild_validation.json) and [remote-delivery record](https://github.com/abhi-wadhwa/neuralbandit-project/releases/download/submission-v1/remote_delivery_validation.json), together with the release index, establish those final package and upload checks. Their required passing status is not inferred from the existence of a destination link. Intended-reviewer access and the user's editorial/metadata decisions remain separate.
+## Code walkthrough and boundaries
 
-The course package has completed experiments, code, a manuscript and a demo. Use the current validation records and reviewer-access check to assess delivery readiness. A stronger WWW research claim would additionally need stronger novelty, modern neural comparators, a tuned drift-aware linear baseline, and broader validation. No acceptance or compliance guarantee is implied.
+Start with the [walkthrough](docs/CODE_WALKTHROUGH.md), then the [algorithm notes](docs/algorithm_notes.md). The project includes NB1/2/3, alternative reward weights/selectors, LinUCB, discounted LinUCB, linear Thompson sampling, and Banditron. An implemented method is not necessarily an evaluated comparator in every study.
 
-## Implementation and research boundaries
+The core limits are limited algorithmic novelty, one real dataset, artificial label changes, no evaluated modern neural confidence/posterior baseline, and no tuned forgetting baseline in the main comparison. Runtime was measured on shared hardware. The full experiment matrix was not rerun on this Mac. These limits and future experiments are explicit in the paper and [final review](paper/reviews/07_final_course_review.md).
 
-The code includes NeuralBandit1/2, a documented NeuralBandit3 interpretation, conditional/marginal/normalized/unweighted updates, EXP3 and optional selector variants, LinUCB, discounted LinUCB, linear Thompson sampling and Banditron. Implemented methods are not automatically evaluated baselines in every study. No modern neural confidence/posterior baseline is implemented.
-
-Learners receive only contexts and chosen-action rewards. Hidden means, unchosen rewards and change schedules remain evaluator-only. Preserve source, dependencies, frozen scripts/configurations and declared seeds during execution; use new output paths and never append seeds to rescue an exposed test. Whole seeds, not rounds or snapshots, are statistical replicates. Bootstrap intervals are unadjusted; Holm correction applies to each study's declared secondary sign-test family.
-
-See the [reproduction contract](docs/reproduction_contract.md), [interpretation/deviation record](docs/deviations.md), [algorithm notes](docs/algorithm_notes.md), and [original paper](https://arxiv.org/abs/1409.8191). CoverType attribution and preprocessing distinctions are in the [V4 plan](docs/extension_v4_plan.md). Earlier exploratory work remains in the [V2 results](docs/methodology_v2_results.md) and [V3 artifact map](docs/v3_artifact_guide.md), rather than being mixed into current confirmatory totals.
+The repository remains **private**. A grader must have access to read it and download release assets; no external reviewer access is claimed. Earlier validation and delivery history is preserved in [PROJECT_HISTORY.md](docs/PROJECT_HISTORY.md).

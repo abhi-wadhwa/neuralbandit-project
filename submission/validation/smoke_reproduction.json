@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "kind": "fresh_reproduction_not_new_confirmatory_evidence",
+  "started_at_utc": "2026-12-08T16:35:45.446168+00:00",
+  "root": "/Users/abhi/neuralbandit-project",
+  "jobs": 1,
+  "scope": "compact smoke only",
+  "wrapper_sha256": "5d69aa67831f6edfdae4235d81902266e57d691d33eca46a96895b222ce79415",
+  "status": "completed",
+  "report_verified": true,
+  "completed_at_utc": "2026-12-08T16:35:51.192061+00:00"
+}

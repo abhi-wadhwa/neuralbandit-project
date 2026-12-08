@@ -1,0 +1,23 @@
+nb2_original seed=0: completed, reward=508
+nb2_original seed=1: completed, reward=530
+nb2_discounted seed=0: completed, reward=508
+nb2_discounted seed=1: completed, reward=530
+{
+  "runs": 4,
+  "output": "/Users/abhi/neuralbandit-project/runs/final_20261208_smoke/runs",
+  "statuses": [
+    "completed"
+  ]
+}
+{
+  "schema_version": 1,
+  "kind": "fresh_reproduction_not_new_confirmatory_evidence",
+  "started_at_utc": "2026-12-08T16:35:45.446168+00:00",
+  "root": "/Users/abhi/neuralbandit-project",
+  "jobs": 1,
+  "scope": "compact smoke only",
+  "wrapper_sha256": "5d69aa67831f6edfdae4235d81902266e57d691d33eca46a96895b222ce79415",
+  "status": "completed",
+  "report_verified": true,
+  "completed_at_utc": "2026-12-08T16:35:51.192061+00:00"
+}

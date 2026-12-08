@@ -1,5 +1,16 @@
 # Final presentation and code walkthrough
 
+**Current named talk — December 8, 2026:** The final PDF is
+[submission/presentation.pdf](../submission/presentation.pdf), with Abhi Wadhwa
+on the title slide and a December 14 presentation date. Build it together with
+the paper using `python3 scripts/build_submission.py --output submission`.
+The [walkthrough](../docs/CODE_WALKTHROUGH.md) accompanies the existing notes,
+Q&A, and backup. The fresh six-run December 8 rehearsal passed all trace checks;
+see [final validation](../submission/final_validation.json).
+Anonymous PDFs and older checks below are preserved historical records.
+
+## Earlier version records
+
 The editable presentation is LaTeX Beamer. Author details remain unset by request. The complete deck contains sixteen frames, including five generated follow-up frames, and is designed for a 12--15 minute talk.
 
 All scientific matrices are complete: **1,300 runs / 279.2 million rounds**, with the historical reference kept separate from V3–V5. The complete-study asset generator has run successfully. The canonical sixteen-slide PDF passes structural checks and visual review of every frame, including its explicit negative-reference conclusion. Standalone rebuilding and publication/access checks are established by the release records below. The current [readiness review](../paper/reviews/06_submission_readiness.md) assesses both completed adverse results and remaining research limitations. The latest software checks passed 195 pytest tests and Ruff; the independent reference checker also passed 36 acceptance/rejection fixtures and the complete 100-run audit.

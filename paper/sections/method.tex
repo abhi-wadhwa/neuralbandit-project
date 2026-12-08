@@ -1,7 +1,9 @@
-﻿\section{Reward Learning and Committee Reduction}
-\subsection{Policy and controlled update}
-Member \(m\) has one hidden-layer sigmoid network per action,
-with score \(s_{m,a}(x)\). For \(M\) members, set
+\section{Reward Updates and Committee Size}
+\subsection{Policy and learning rule}
+Each committee member \(m\) has a one-hidden-layer sigmoid reward
+network for every action, with output \(s_{m,a}(x)\). For \(M\)
+members, the model distribution, member policy, and marginal action
+probability are
 \begin{align}
  q_t(m)&=(1-\gamma)\frac{\exp(v_{t,m})}{\sum_j\exp(v_{t,j})}
                     +\frac{\gamma}{M},\\
@@ -10,78 +12,83 @@ with score \(s_{m,a}(x)\). For \(M\) members, set
  p_t(a\mid x)&=\sum_m q_t(m)\pi_{t,m}(a\mid x).
  \label{eq:mixture}
 \end{align}
-Sample \(M_t\sim q_t\), then \(A_t\sim\pi_{t,M_t}\).
-After observing \(R_t(A_t)\), every member updates only its
-played-action parameters:
+The learner samples \(M_t\sim q_t\), then
+\(A_t\sim\pi_{t,M_t}\). After observing \(R_t=R_t(A_t)\),
+every member updates only its parameters for the played action:
 \begin{equation}
  \theta_{m,A_t}\leftarrow\theta_{m,A_t}
  -\eta_m w_t\nabla_{\theta_{m,A_t}}
  \tfrac12(s_{m,A_t}(x_t)-R_t)^2.
  \label{eq:update}
 \end{equation}
-Conditional NB2 uses \(w_t=1/\pi_{t,M_t}(A_t\mid x_t)\).
-Marginal IPS (\mips{}) uses \(1/p_t(A_t\mid x_t)\);
-normalized IPS (\nips{}) uses \(1/[Kp_t(A_t\mid x_t)]\);
-\unw{} uses \(1\). The selector stays fixed:
+The studies change \(w_t\): conditional NB2 uses
+\(1/\pi_{t,M_t}(A_t\mid x_t)\); marginal IPS (\mips{}) uses
+\(1/p_t(A_t\mid x_t)\); normalized IPS (\nips{}) uses
+\(1/[Kp_t(A_t\mid x_t)]\); and \unw{} uses one.
+The model-selection update remains
 \begin{equation}
  v_{t+1,m}=v_{t,m}
  +\frac{\gamma}{M}\frac{\ind\{m=M_t\}R_t}{q_t(M_t)}.
  \label{eq:selector}
 \end{equation}
-Recentered log weights provide numerical stability. There is no
-online replay, forgetting, clipping, momentum, or optimizer change.
-Only selected-action feedback enters either update.
+Log weights are recentered for numerical stability. The online
+comparisons introduce no replay, forgetting, clipping, momentum, or
+optimizer change. Both updates use selected-action feedback only.
 
-\subsection{What the weights estimate}
-Fix the pre-action history, context, and parameters; let \(g_a\)
-denote the expected gradient if action \(a\) is observed.
-Behavior probabilities are held fixed in differentiation.
-Full support gives
+\subsection{The targets induced by weighting}
+Fix the pre-action history, context, and parameters. Let \(g_a\) be
+the expected gradient if action \(a\) is observed, treating behavior
+probabilities as fixed during differentiation. Full support implies
 \begin{align}
  \E[g_A/p_t(A)]&=\sum_a g_a, \label{eq:sum}\\
  \E[g_A/(Kp_t(A))]&=K^{-1}\sum_a g_a,\\
  \E[g_A]&=\sum_a p_t(a)g_a. \label{eq:behavior}
 \end{align}
-Normalization preserves minimizers of the summed supervised risk
-but divides stochastic steps by \(K\); it is equivalent to dividing
-learning rates by \(K\). Under uniform logging, normalized and
-unweighted updates coincide pathwise for identical initialization.
-For a fixed gradient contribution \(G_A\), conditioning the
-conditional-IPS estimator on \(A,R_t\) yields
+Thus, \nips{} preserves the minimizers of the summed supervised risk
+while scaling stochastic steps by \(1/K\). For the same parameters
+and observations, this is equivalent to dividing the learning rate by
+\(K\). With uniform logging, normalized and unweighted updates are
+identical for the same initialization.
+
+For a fixed gradient contribution \(G_A\), averaging the conditional
+estimator over the sampled model gives
 \begin{equation}
  \E\!\left[\frac{G_A}{\pi_{t,M_t}(A)}
        \,\middle|\,A,R_t\right]=\frac{G_A}{p_t(A)}.
 \end{equation}
-This local variance-reduction relation does not order the regret of
-adaptive learners with diverging parameters and observations.
+This is a local variance-reduction relationship. It does not imply a
+regret ordering once adaptive learners acquire different parameters
+and observations.
 
-Unweighted fitting changes the supervised target under
-misspecification. For example, a constant predictor for an action
-whose means are .1 and .9 at equally likely contexts has
-uniform-context optimum .5. If observation probabilities are .9
-and .1 respectively, the unweighted optimum is .18.
-Positive weighting can preserve pointwise optima under realizability,
-but parameters shared across contexts can induce different projections.
-Equation~\eqref{eq:behavior} is also not a full derivative through
-the behavior policy. Neither risk correction nor lower supervised
-error alone guarantees better finite-budget action ranking.
+Unweighted fitting targets the behavior-weighted risk in
+Equation~\eqref{eq:behavior}. Under misspecification, that changes the
+best fitted predictor. For example, suppose one action has mean rewards
+.1 and .9 in two equally likely contexts, but is observed with
+probabilities .9 and .1, respectively. A constant predictor has
+uniform-context optimum .5 and unweighted observed-data optimum .18.
+Positive weights can preserve pointwise optima in a realizable model;
+shared parameters across contexts can nevertheless produce different
+projections. Equation~\eqref{eq:behavior} also does not differentiate
+through the behavior policy. Neither correcting supervised risk nor
+reducing prediction error alone guarantees better action rankings
+within a finite online budget.
 
-\subsection{Ablations and smaller committees}
-The weighting study crosses normalized/unweighted updates,
-half-squared error/scaled binary cross-entropy, and hidden biases
-absent/present. BCE is scaled by \(1/4\), matching the MSE logit
-gradient only at score .5. Zero-initialized hidden biases preserve
-initial predictions without consuming additional random draws;
-output biases remain absent.
+\subsection{Loss, bias, and committee ablations}
+The weighting development study crosses normalized versus unweighted
+updates, half-squared loss versus scaled binary cross-entropy (BCE),
+and hidden biases absent versus present. BCE is multiplied by
+\(1/4\), matching the MSE logit gradient at score .5 only. Hidden
+biases start at zero, preserving initial predictions and consuming
+no extra random draws. Output biases remain absent.
 
-An independent efficiency study compares the fifteen-member
-\unw{} bank with three candidates: widths \(\{5,25,100\}\) at
-rate .01; width 25 at rates \(\{.001,.01,.1\}\); and width 25 at
-rate .01 alone. The selected three-rate bank changes only this
-bank specification and the resulting \(M\) in the same policy.
-For \(K=7,d=20\), it has \(3K(d+1)25=11{,}025\) weights versus
-\(3K(d+1)(1+5+25+50+100)=79{,}821\).
-Changing \(M\) affects selector probabilities and its reward-update
-coefficient as well as initialization and sampled-model decisions.
-This is a total algorithm comparison rather than removal of fixed
-members from an otherwise identical trajectory.
+The separate efficiency study compares the fifteen-member \unw{}
+bank with three alternatives: widths \(\{5,25,100\}\) at rate .01;
+width 25 at rates \(\{.001,.01,.1\}\); and a single width-25 member
+at rate .01. Development selects the three-rate bank. For
+\(K=7,d=20\), this bank has \(3K(d+1)25=11{,}025\) trainable reward
+weights, compared with
+\(3K(d+1)(1+5+25+50+100)=79{,}821\) in the full bank.
+Changing \(M\) also changes selector probabilities, the coefficient
+in Equation~\eqref{eq:selector}, initialization, and sampled-model
+decisions. The comparison therefore evaluates the complete smaller
+algorithm; it does not remove members from a fixed learning trajectory.
