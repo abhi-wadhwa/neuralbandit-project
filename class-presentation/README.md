@@ -40,7 +40,7 @@ python3.12 -m venv .venv
 | `make evidence` | Regenerate the chapter manifest and plotted data from the repository’s experiments and [recorded demonstration](animation/demo/report/results.md). |
 | `make movies` | Rebuild the four MP4s in `build/`. |
 | `make guide` | Rebuild the animated talk’s speaker guide in `build/`. |
-| `make slides` | Rebuild the five-slide PDF and its cues in `build/`. Uses XeLaTeX and latexmk. |
+| `make slides` | Rebuild the five-slide PDF and its cues in `build/`. Uses pdfLaTeX and latexmk. |
 | `make presenter` | Build the Intel and Apple silicon app and its ZIP using the shipped animations. Uses Xcode Command Line Tools. |
 | `make presenter MEDIA=build` | Package the animations you regenerated in `build/`. |
 | `make verify` | Decode all four shipped videos and check chapter timing, rendered figures, and paper excerpts. Use `make verify MEDIA=build` for regenerated videos. |

@@ -23,7 +23,7 @@ guide: evidence | build
 	"$(PYTHON)" animation/guide.py --output "build/Paper walkthrough — speaker guide.pdf"
 
 slides: | build
-	latexmk -xelatex -interaction=nonstopmode -halt-on-error -outdir=build slides/five-minute-presentation.tex
+	latexmk -pdf -interaction=nonstopmode -halt-on-error -outdir=build slides/five-minute-presentation.tex
 	"$(PYTHON)" slides/make_notes.py --output build/class-presentation-cues.pdf
 
 presenter: | build
