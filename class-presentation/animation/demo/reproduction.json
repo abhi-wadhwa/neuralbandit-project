@@ -1,0 +1,14 @@
+{
+  "kind": "presentation_software_demonstration_not_research_evidence",
+  "status": "completed",
+  "started_at_utc": "2026-12-13T19:43:14.683942+00:00",
+  "config_sha256": "f727b2884c311f165e0e60079fbfd9e81a3699c2a2eb94538df35dae98ec119e",
+  "wrapper_sha256": "8b4d7bc4cb16ab83cbbc2a11bc2acdbee3b4e59be6fda407218cd442b4dae410",
+  "scope": "Six stationary 1000-round demonstrations; no inferential conclusions",
+  "report_verified": true,
+  "completed_runs": 6,
+  "total_rounds": 6000,
+  "code_hash": "d8ea6a42b9a19d5cf1a067c226775260936c642d0a8bec5ee0e1f4a3c585c653",
+  "trace_example": "runs/298f2967463e3a112607/trace.csv",
+  "completed_at_utc": "2026-12-13T19:43:16.003189+00:00"
+}

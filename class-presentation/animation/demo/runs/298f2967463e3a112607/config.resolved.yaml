@@ -1,0 +1,68 @@
+agent:
+  action_exploration: 0.05
+  alpha: 1.0
+  committee:
+    activation: sigmoid
+    bias: false
+    bias_initialization: legacy_random
+    hidden_bias: false
+    hidden_sizes:
+    - 1
+    - 5
+    - 25
+    - 50
+    - 100
+    learning_rates:
+    - 0.001
+    - 0.010000000000000002
+    - 0.1
+    loss: half_squared_error
+    loss_scale: 1.0
+    optimizer: sgd
+    output_bias: false
+    track_update_norms: true
+  discount: 0.99
+  fit_intercept: false
+  importance_weighting: none
+  label: full15_unweighted
+  learning_rate: 1.0
+  name: neuralbandit2
+  regularization: 1.0
+  selector:
+    kind: exp3
+    learning_rate: gamma_over_num_models
+    model_exploration: 0.1
+  selector_feedback: selected_model
+  v: 1.0
+device: cpu
+environment:
+  calibration_fraction: 0.1
+  context_dim: 20
+  data_dir: data/covtype
+  drift_interval: 5000
+  drift_mode: parameters
+  family: stationary
+  gradual_width: 2000
+  irregular_max_dwell: 10000
+  irregular_min_dwell: 3000
+  label: synthetic_stationary
+  name: synthetic
+  nonlinear_scale: 1.0
+  num_actions: 7
+  preprocessing_seed: 42
+  reward: bernoulli_nonlinear
+experiment: presentation_contribution_software_demo
+horizon: 1000
+logging:
+  checkpoint_interval: 500
+  diagnostics: true
+  full_round_trace: true
+  interval: 100
+reference_horizon_verified: false
+reference_partial: false
+schema_version: 1
+seeds:
+- 0
+selection_applied: false
+threads_per_worker: 1
+track: smoke

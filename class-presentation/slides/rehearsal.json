@@ -1,0 +1,58 @@
+{
+  "talk": [
+    {
+      "title": "One guess and one bit of feedback",
+      "body": "Imagine I give you the elevation and soil type of a forest plot. You guess one of seven cover types. I tell you only whether you were right. If you guessed wrong, six answers are still possible. That’s the learning problem in my paper. I wanted to know how much a neural network should change after a guess it almost never makes."
+    },
+    {
+      "title": "Why I revisited the benchmark",
+      "body": "I started by rebuilding a neural contextual bandit from a 2014 paper. It uses fifteen configurations of one-hidden-layer neural networks. The authors reported 76 percent accuracy for the neural committee and 72 percent for a linear method called LinUCB. I got about 63 percent for the neural method and 72 percent for the linear one. The original code was unavailable. That gap motivated a follow-up where I could change one training rule and measure the difference."
+    },
+    {
+      "title": "Walk through one reward update",
+      "body": "One committee member scores seven actions. The policy usually takes its favorite and explores five percent of the time. After a choice, every member trains its network for that action. In round thirty of my demo, both versions chose action four and got zero. A zero still produces a gradient because the networks predicted some chance of success. The probability of that particular choice was five percent divided by seven, or one in a hundred and forty. The baseline multiplies its gradient by a hundred and forty. My version uses one. That gives a rare observation less influence and gives the actions the policy sees often more say in what it learns."
+    },
+    {
+      "title": "Read the main result",
+      "body": "I compared five methods on six tasks. Four used simulated rewards, and two used the same forest dataset with fixed or changing labels. Methods faced the same twenty seeded environments per task and could choose different actions. My main test used a simulated stream where rewards changed at irregular intervals. Regret adds up how much expected reward each choice gives up relative to the best available action. Over twenty thousand decisions, regret fell from about forty-one hundred to thirty-two hundred. That’s a 22 percent reduction. Every one of the twenty pairs favored unweighted training. The linear method still had lower regret."
+    },
+    {
+      "title": "Close on the counterexample",
+      "body": "LinUCB led on five tasks. For the sixth, I rotated the forest labels every ten thousand predictions. Here it helped to weight by how likely the whole committee was to choose an action. That rule made about fourteen hundred fewer mistakes than unweighted training. My update improved the matched neural committee on all six tasks. I’d test the changing-label result on a second dataset before recommending a weighting rule for drifting data."
+    }
+  ],
+  "qa": [
+    [
+      "What did you change, and what is original here?",
+      "I changed the multiplier on the squared-error gradient for the chosen action. The 15-member architecture, exploration and model-selection rule matched across methods. Ordinary regression is established. My contribution is the controlled comparison. The 140 and 1 in the demo are multipliers on each model’s own gradient."
+    ],
+    [
+      "Isn’t inverse-probability weighting the unbiased choice?",
+      "It recovers the equal-action gradient in expectation at a fixed model state. Conditional weighting uses the probability under the selected member. Marginal weighting averages the action probabilities over members, weighted by their chance of selection. Unweighted training fits what the policy tends to observe. A better estimate of the equal-action gradient can still lead to worse decisions over a finite run."
+    ],
+    [
+      "Did you just lower the learning rate?",
+      "That could explain part of the gain. Dividing every marginal weight by seven tested one global rescaling. Measured extreme saturation dropped to zero at the threshold I measured, and unweighted training still had lower regret. I’d tune the learning rate for each rule on fresh development seeds, then compare again on held-out seeds."
+    ],
+    [
+      "Why use a neural network if LinUCB won five tasks?",
+      "LinUCB fits a linear reward model for each action and explores using an uncertainty bonus. It won five tasks, so I’d choose it among the tested methods on those settings. The comparison between neural methods isolates the update rule. Both forest streams use one dataset, which limits how far I can generalize."
+    ],
+    [
+      "How do you measure regret when the learner only sees one reward?",
+      "The simulator’s evaluator knows the true mean reward of every action and scores the gap to the best one. On CoverType, the evaluator knows the true label, so one wrong guess costs one mistake. Only the chosen action’s reward goes back into training."
+    ],
+    [
+      "What do 600 runs and 20 wins tell us?",
+      "Five methods times six tasks times twenty seeds gives 600 runs. The main test has twenty paired differences. Methods share the same underlying world per seed, although their actions can reveal different rewards. The mean benefit was 919 regret units, with a paired 95% bootstrap interval of about 815 to 1,036."
+    ],
+    [
+      "Does the update explain the gap with the 2014 paper?",
+      "The cause of that gap is still open. I had to interpret details such as hidden biases and loss scaling. The direct comparison used different exploration and learning rates from the historical reconstruction, but matched them between the two methods being compared."
+    ],
+    [
+      "Did the three-member committee work just as well?",
+      "It used 86.19% fewer trainable reward weights. Its mean regret was lower, and eight of ten seed groups favored it. The sign test gave p = .1094, so it missed my superiority rule. To claim comparable performance I’d define an acceptable loss in advance and test noninferiority."
+    ]
+  ]
+}

@@ -6,6 +6,8 @@ One repository containing the paper, experiments, evidence, presentation, and ru
 
 **Read the [final paper](submission/paper.pdf), [supplement](submission/supplement.pdf), and [presentation](submission/presentation.pdf).** The named manuscript uses the ACM `sigconf` two-column format and is eight pages, including references. The presentation has sixteen slides, with [timed speaker notes and Q&A](presentation/SPEAKER_NOTES.md) and a [demo backup](presentation/DEMO_BACKUP.md).
 
+For the five-minute class talk, the self-paced Mac presenter, chaptered videos, speaker guide, five-slide deck, and editable sources are together in the [class presentation folder](class-presentation/).
+
 The [submission checklist](SUBMISSION.md) maps every supplied assignment requirement to its implementation, manuscript location, and evidence. [Final validation](submission/final_validation.json) records checks actually executed for this revision. This is a course research artifact; the results do not establish general algorithmic superiority or guarantee a grade or conference acceptance.
 
 ## Research question and answer

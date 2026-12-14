@@ -1,0 +1,119 @@
+\documentclass[aspectratio=169,11pt]{beamer}
+\usepackage{booktabs,amsmath,graphicx,tikz}
+\definecolor{ink}{HTML}{142D42}
+\definecolor{teal}{HTML}{007F7A}
+\setbeamercolor{normal text}{fg=ink,bg=white}
+\setbeamercolor{structure}{fg=teal}
+\setbeamercolor{frametitle}{fg=ink}
+\setbeamerfont{frametitle}{size=\Large,series=\bfseries}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{footline}[frame number]
+\setbeamertemplate{itemize item}{\color{teal}\small\textbullet}
+\setbeamersize{text margin left=9mm,text margin right=9mm}
+\newcommand{\E}{\mathbb E}
+\newcommand{\unw}{\textsc{UNW}}
+\newcommand{\mips}{\textsc{M-IPS}}
+\newcommand{\nips}{\textsc{N-IPS}}
+\title{Revisiting Reward Learning\\in Neural Bandit Committees}
+\subtitle{How much should a network learn from a rare action?}
+\author{Abhi Wadhwa}
+\date{Deep Learning Final Presentation\\December 14, 2026}
+\begin{document}
+\begin{frame}
+ \vspace{4mm}\titlepage
+\end{frame}
+
+\begin{frame}{Reconstructing the original benchmark}
+\large Stationary CoverType accuracy over the last 100,000 predictions
+\vfill
+\centering
+\renewcommand{\arraystretch}{1.35}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+ & 2014 paper & My reconstruction\\
+\midrule
+NeuralBandit2 & 76\% & \textcolor{teal}{\textbf{63.17\%}}\\
+LinUCB (linear) & 72\% & 72.06\%\\
+\bottomrule
+\end{tabular}
+\vfill
+\raggedright
+\small Allesiardo, F\'eraud and Bouneffouf (2014), Figure 1 and results text. Reconstruction means over ten seeds, Table 2 of the class paper.
+\end{frame}
+
+\begin{frame}{How one reward changes the network}
+\large Demo round 30. Both methods chose action 4 and received zero reward.
+\vspace{2.5mm}
+
+\normalsize For this exploratory action, the selected member's probability was
+\(0.05/7 = 1/140\).
+\vfill
+\centering
+\begin{tabular}{@{}ll@{}}
+\toprule
+Chosen-action update & Gradient multiplier\\
+\midrule
+Matched NeuralBandit2 & \textbf{140}\\
+Unweighted committee & \textcolor{teal}{\textbf{1}}\\
+\bottomrule
+\end{tabular}
+\vfill
+\raggedright
+\normalsize\texttt{dlogit = (pred - reward) * pred * (1 - pred) * weight}
+\vspace{2.5mm}
+
+\small Squared loss with a sigmoid output. Code excerpt in simplified form from \texttt{committee.py}, applied only to the chosen action's networks. Synthetic demo, seed 0.
+\end{frame}
+
+\begin{frame}{22.36\% less regret than matched NB2}
+\large Unweighted fitting over 20,000 rounds of irregular synthetic drift
+\vspace{2.5mm}
+
+\normalsize Mean cumulative regret across 20 paired seeds. Lower is better.
+\vfill
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm]
+  \def\scale{0.00178}
+  \foreach \name/\value/\labelvalue/\yval/\shade in {
+     Matched NB2/4111.30/{4,111}/1.5/ink!62,
+     Unweighted/3192.03/{3,192}/0.75/teal,
+     LinUCB/2893.61/{2,894}/0/ink!62} {
+    \node[anchor=east,text=ink,font=\normalsize] at (-0.18,\yval) {\name};
+    \fill[\shade] (0,\yval-0.16) rectangle ({\value*\scale},\yval+0.16);
+    \node[anchor=west,text=ink,font=\bfseries\normalsize] at ({\value*\scale+0.08},\yval) {\labelvalue};
+  }
+  \draw[ink!45,line width=0.35pt] (0,-0.25) -- (0,1.78);
+\end{tikzpicture}
+\vfill
+\raggedright
+\normalsize All 20 paired seeds favored unweighted training over matched NB2.
+
+\vspace{1.5mm}
+\small Direct comparison, Tables 5 and 6 of the class paper.
+\end{frame}
+
+\begin{frame}{Which method won on each task?}
+\large LinUCB led on four synthetic tasks and on stationary CoverType.
+\vspace{4mm}
+
+\normalsize On the sixth task, the seven forest labels rotated every 10,000 predictions.
+\vfill
+\centering
+\renewcommand{\arraystretch}{1.17}
+\begin{tabular}{@{}lr@{}}
+\toprule
+Changing CoverType & Mistakes over 50,000 predictions\\
+\midrule
+Marginal weighting & \textcolor{teal}{\textbf{24,936}}\\
+Unweighted committee & 26,365\\
+Matched NeuralBandit2 & 28,407\\
+\bottomrule
+\end{tabular}
+\vfill
+\raggedright
+\normalsize Unweighted training beat the matched neural baseline on all six tasks.
+\vspace{1.5mm}
+
+\small Means over 20 paired seeds per task, Table 5 of the class paper.
+\end{frame}
+\end{document}

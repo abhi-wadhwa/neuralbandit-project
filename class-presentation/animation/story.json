@@ -1,0 +1,537 @@
+{
+  "chapters": [
+    {
+      "key": "forest",
+      "title": "What can one guess teach us?",
+      "subtitle": "A forest plot, seven possible cover types, one observed reward.",
+      "section": "Introduction",
+      "ref": "§1   /   p. 1",
+      "length": 28,
+      "beats": [
+        {
+          "at": 0,
+          "settle": 2.6,
+          "caption": "The plot’s elevation, slope and soil are visible before the decision.",
+          "page": 1,
+          "rect": [
+            49,
+            496,
+            300,
+            603
+          ],
+          "passage": "Introduction · partial feedback"
+        },
+        {
+          "at": 9,
+          "settle": 12,
+          "caption": "The learner chooses one cover type for this plot.",
+          "page": 1,
+          "rect": [
+            49,
+            496,
+            300,
+            603
+          ],
+          "passage": "Introduction · partial feedback"
+        },
+        {
+          "at": 18,
+          "settle": 21,
+          "caption": "A wrong guess earns zero. The other six rewards stay hidden.",
+          "page": 1,
+          "rect": [
+            49,
+            496,
+            300,
+            603
+          ],
+          "passage": "Introduction · partial feedback"
+        }
+      ],
+      "speech": "Imagine guessing the cover type of a forest plot. You can see its terrain and soil. You choose one of seven labels and learn only whether you were right. A wrong guess leaves six possible answers. My paper asks how much a neural network should learn from that single bit of feedback.",
+      "group": "talk",
+      "start": 0
+    },
+    {
+      "key": "committee",
+      "title": "How the neural committee learns",
+      "subtitle": "Fifteen configurations, each with a separate reward network for every action.",
+      "section": "Model",
+      "ref": "§3.1   /   p. 2",
+      "length": 34,
+      "beats": [
+        {
+          "at": 0,
+          "settle": 3.3,
+          "caption": "Five hidden widths cross with three learning rates.",
+          "page": 2,
+          "rect": [
+            50,
+            346,
+            300,
+            430
+          ],
+          "passage": "§3.1 · reward networks"
+        },
+        {
+          "at": 10,
+          "settle": 13.5,
+          "caption": "The selector samples one member. Its policy chooses an action.",
+          "page": 2,
+          "rect": [
+            50,
+            431,
+            301,
+            514
+          ],
+          "passage": "§3.1 · policy, equations 2–4"
+        },
+        {
+          "at": 22,
+          "settle": 25.5,
+          "caption": "Every member trains its network for the chosen action.",
+          "page": 2,
+          "rect": [
+            50,
+            519,
+            301,
+            594
+          ],
+          "passage": "§3.1 · selected-action update"
+        }
+      ],
+      "speech": "NeuralBandit2 has fifteen configurations, formed by crossing five widths with three learning rates. Each configuration predicts rewards for all seven actions using one-hidden-layer networks. At each round the selector samples one configuration, and its policy chooses an action. Here’s the important detail. Every member learns from that reward, but only its network for the action that was actually played receives the update.",
+      "group": "talk",
+      "start": 28
+    },
+    {
+      "key": "weights",
+      "title": "One reward, two gradient weights",
+      "subtitle": "Recorded synthetic demo, seed 0, round 30. Both methods chose action 4 and received 0.",
+      "section": "Reward update",
+      "ref": "§3.1   /   p. 2",
+      "length": 45,
+      "beats": [
+        {
+          "at": 0,
+          "settle": 3,
+          "caption": "With 5% uniform exploration, seven of these 140 tickets explore.",
+          "page": 2,
+          "rect": [
+            51,
+            434,
+            299,
+            510
+          ],
+          "passage": "§3.1 · action probabilities"
+        },
+        {
+          "at": 12,
+          "settle": 15.5,
+          "caption": "One ticket selects this particular non-greedy action. Its probability is 1/140.",
+          "page": 2,
+          "rect": [
+            51,
+            456,
+            299,
+            509
+          ],
+          "passage": "§3.1 · equation 3"
+        },
+        {
+          "at": 25,
+          "settle": 29,
+          "caption": "Matched NB2 uses the reciprocal of that probability. Unweighted fitting uses one.",
+          "page": 2,
+          "rect": [
+            51,
+            520,
+            299,
+            642
+          ],
+          "passage": "§3.1 · equation 5 and reward weights"
+        }
+      ],
+      "speech": "In one recorded round, both versions chose the same action and got zero. A zero still gives a training signal because the networks predicted some chance of success. Think of the exploration rule as 140 tickets. Seven explore, one for each action. This particular non-greedy choice gets exactly one ticket. The matched baseline therefore multiplies its gradient by 140. My version uses one. I kept the selector and exploration rule fixed. I changed how much influence that observation has on training.",
+      "group": "talk",
+      "start": 62
+    },
+    {
+      "key": "design",
+      "title": "What makes a fair comparison?",
+      "subtitle": "One seed supplies the same underlying world to every method.",
+      "section": "Experimental design",
+      "ref": "§4   /   p. 3",
+      "length": 30,
+      "beats": [
+        {
+          "at": 0,
+          "settle": 3,
+          "caption": "Methods share contexts and potential outcomes within each task and seed.",
+          "page": 3,
+          "rect": [
+            50,
+            415,
+            301,
+            499
+          ],
+          "passage": "§4.1 · shared environments"
+        },
+        {
+          "at": 10,
+          "settle": 13.2,
+          "caption": "Different choices can reveal different feedback in the same world.",
+          "page": 3,
+          "rect": [
+            50,
+            415,
+            301,
+            499
+          ],
+          "passage": "§4.1 · what the learner sees"
+        },
+        {
+          "at": 19,
+          "settle": 22.5,
+          "caption": "Four synthetic settings and two streams from one forest dataset make six tasks.",
+          "page": 3,
+          "rect": [
+            314,
+            160,
+            564,
+            273
+          ],
+          "passage": "§4.2 · six-task comparison"
+        }
+      ],
+      "speech": "I compared five methods on six tasks using twenty seeds per task. The methods faced the same underlying world for each seed. They could still collect different training examples because they made their own choices. Four settings used simulated rewards. The other two came from the same forest dataset, with fixed labels in one stream and rotating labels in the other.",
+      "group": "talk",
+      "start": 107
+    },
+    {
+      "key": "reference",
+      "title": "The original benchmark, revisited",
+      "subtitle": "Stationary CoverType accuracy on the final 100,000 predictions.",
+      "section": "Historical result",
+      "ref": "Table 2   /   p. 5",
+      "length": 29,
+      "beats": [
+        {
+          "at": 0,
+          "settle": 2.6,
+          "caption": "The 2014 paper reported higher accuracy for the neural committee.",
+          "page": 5,
+          "rect": [
+            156,
+            126,
+            455,
+            204
+          ],
+          "passage": "Table 2 · historical accuracy"
+        },
+        {
+          "at": 9,
+          "settle": 12.2,
+          "caption": "Reconstructed NeuralBandit2 accuracy was 12.83 percentage points below the report.",
+          "page": 5,
+          "rect": [
+            156,
+            126,
+            455,
+            204
+          ],
+          "passage": "Table 2 · NeuralBandit2"
+        },
+        {
+          "at": 18,
+          "settle": 21.2,
+          "caption": "LinUCB reached 72.06%, close to the reported 72%.",
+          "page": 5,
+          "rect": [
+            156,
+            126,
+            455,
+            204
+          ],
+          "passage": "Table 2 · LinUCB"
+        }
+      ],
+      "speech": "First I reconstructed the original benchmark. The paper reported 76 percent accuracy for NeuralBandit2 and 72 percent for LinUCB. My neural committee reached about 63 percent, while the linear baseline came back at 72. The original code was unavailable, so the cause of that gap remains open. The next figure comes from a separate, matched experiment.",
+      "group": "talk",
+      "start": 137
+    },
+    {
+      "key": "primary",
+      "title": "Regret on the primary task",
+      "subtitle": "Default-scale synthetic stream with irregular changes. Lower cumulative regret is better.",
+      "section": "Direct comparison",
+      "ref": "Tables 5–6   /   p. 7",
+      "length": 50,
+      "beats": [
+        {
+          "at": 0,
+          "settle": 3,
+          "caption": "Regret adds up the expected reward forgone at each decision.",
+          "page": 7,
+          "rect": [
+            119,
+            126,
+            493,
+            182
+          ],
+          "passage": "Table 5 · primary synthetic task"
+        },
+        {
+          "at": 9,
+          "settle": 16,
+          "caption": "These are the archived mean trajectories over 20 paired seeds.",
+          "page": 7,
+          "rect": [
+            119,
+            126,
+            493,
+            182
+          ],
+          "passage": "Table 5 · matched methods"
+        },
+        {
+          "at": 25,
+          "settle": 29,
+          "caption": "Unweighted fitting saved 919.27 regret units, a 22.36% reduction versus matched NB2.",
+          "page": 7,
+          "rect": [
+            127,
+            272,
+            486,
+            316
+          ],
+          "passage": "Table 6 · predeclared primary comparison"
+        },
+        {
+          "at": 38,
+          "settle": 41.5,
+          "caption": "All 20 seeds favored unweighted fitting. LinUCB still had the lowest mean regret.",
+          "page": 7,
+          "rect": [
+            127,
+            272,
+            486,
+            316
+          ],
+          "passage": "Table 6 · paired evidence"
+        }
+      ],
+      "speech": "On the primary synthetic task the reward pattern changed at irregular intervals. Regret is the expected reward we give up relative to the best action at each step. Watch what happens over twenty thousand decisions. The matched neural method ends around 4,111. Unweighted training ends around 3,192. That’s a 22 percent reduction, and all twenty paired seeds favored the change. The linear method still finishes lower, around 2,894. Improving this neural committee and finding the best method are two different comparisons.",
+      "group": "talk",
+      "start": 166
+    },
+    {
+      "key": "exception",
+      "title": "Who won across the six tasks?",
+      "subtitle": "Unweighted fitting beat matched NB2 on all six. The overall winner depended on the task.",
+      "section": "Direct comparison",
+      "ref": "Table 5   /   p. 7",
+      "length": 32,
+      "beats": [
+        {
+          "at": 0,
+          "settle": 3.2,
+          "caption": "LinUCB led on the four synthetic tasks and on stationary CoverType.",
+          "page": 7,
+          "rect": [
+            119,
+            127,
+            493,
+            215
+          ],
+          "passage": "Table 5 · all six tasks"
+        },
+        {
+          "at": 11,
+          "settle": 14.4,
+          "caption": "Changing CoverType rotated the seven labels every 10,000 predictions.",
+          "page": 7,
+          "rect": [
+            119,
+            127,
+            493,
+            215
+          ],
+          "passage": "Table 5 · changing CoverType"
+        },
+        {
+          "at": 21,
+          "settle": 24.4,
+          "caption": "Marginal weighting uses the action probability across the whole committee.",
+          "page": 7,
+          "rect": [
+            119,
+            127,
+            493,
+            215
+          ],
+          "passage": "Table 5 · marginal weighting"
+        }
+      ],
+      "speech": "The unweighted rule beat the matched neural baseline on every task. LinUCB won five overall. When I rotated the forest labels, the best method used inverse weights calculated from the action probability across the whole committee. It made about fourteen hundred fewer mistakes than unweighted training. Even within one dataset, the choice of which probability to use mattered.",
+      "group": "talk",
+      "start": 216
+    },
+    {
+      "key": "size",
+      "title": "Can three members replace fifteen?",
+      "subtitle": "Separate committee-size confirmation on four synthetic tasks.",
+      "section": "Committee size",
+      "ref": "Table 7   /   p. 7",
+      "length": 28,
+      "beats": [
+        {
+          "at": 0,
+          "settle": 2.7,
+          "caption": "The full unweighted committee uses 79,821 trainable reward weights.",
+          "page": 7,
+          "rect": [
+            160,
+            415,
+            452,
+            484
+          ],
+          "passage": "Table 7 · full committee"
+        },
+        {
+          "at": 8,
+          "settle": 11.5,
+          "caption": "Three width-25 members use 11,025 weights, an exact saving of 86.19%.",
+          "page": 7,
+          "rect": [
+            160,
+            415,
+            452,
+            484
+          ],
+          "passage": "Table 7 · three-member committee"
+        },
+        {
+          "at": 18,
+          "settle": 21.3,
+          "caption": "Eight of ten seed groups favored the smaller committee. Superiority remained open.",
+          "page": 7,
+          "rect": [
+            160,
+            416,
+            452,
+            484
+          ],
+          "passage": "Table 7 · separate size study"
+        }
+      ],
+      "speech": "Finally, three members used 86 percent fewer trainable weights. Their regret was lower in eight of ten seed groups, short of my superiority rule. I can defend the parameter saving. For the larger committee, changing the weight of each observed reward improved the matched neural model on all six tasks.",
+      "group": "talk",
+      "start": 248
+    },
+    {
+      "key": "scale",
+      "title": "Could a smaller learning rate explain it?",
+      "subtitle": "Earlier weighting experiment on the irregular stream, 20 fresh seeds.",
+      "section": "Professor Q&A",
+      "ref": "Tables 3–4   /   pp. 5–6",
+      "length": 24,
+      "beats": [
+        {
+          "at": 0,
+          "settle": 2.5,
+          "caption": "Normalized marginal weighting divides every marginal weight by seven.",
+          "page": 5,
+          "rect": [
+            140,
+            505,
+            477,
+            591
+          ],
+          "passage": "Table 3 · scale control"
+        },
+        {
+          "at": 7,
+          "settle": 10.2,
+          "caption": "Normalized and unweighted fits both showed 0.00% extreme saturation at the measured threshold.",
+          "page": 6,
+          "rect": [
+            50,
+            82,
+            300,
+            219
+          ],
+          "passage": "Table 4 · saturation diagnostic"
+        },
+        {
+          "at": 15,
+          "settle": 18.2,
+          "caption": "Their regret still differed. Other learning-rate choices remain an open comparison.",
+          "page": 5,
+          "rect": [
+            140,
+            505,
+            477,
+            591
+          ],
+          "passage": "Table 3 · irregular regret"
+        }
+      ],
+      "speech": "Dividing every marginal weight by seven tested one global learning-rate rescaling. The measured extreme saturation fell to zero, yet unweighted training still achieved lower regret. That tests one scale. It would take separate tuning on fresh development seeds to test the broader learning-rate explanation.",
+      "group": "questions",
+      "start": 0
+    },
+    {
+      "key": "sign",
+      "title": "How can 8 of 10 miss the rule?",
+      "subtitle": "Full bank minus smaller bank. Each dot averages the four tasks for one seed group.",
+      "section": "Professor Q&A",
+      "ref": "§5.4   /   p. 4",
+      "length": 22,
+      "beats": [
+        {
+          "at": 0,
+          "settle": 3,
+          "caption": "A positive difference favors the three-member bank.",
+          "page": 4,
+          "rect": [
+            313,
+            518,
+            564,
+            633
+          ],
+          "passage": "§5.4 · committee-size confirmation"
+        },
+        {
+          "at": 8,
+          "settle": 11,
+          "caption": "The mean benefit was 142.63 regret units. The paired mean interval was 14.66 to 250.05.",
+          "page": 4,
+          "rect": [
+            313,
+            518,
+            564,
+            633
+          ],
+          "passage": "§5.4 · mean effect and interval"
+        },
+        {
+          "at": 15,
+          "settle": 18,
+          "caption": "The two-sided sign test gave p = .1094. The protocol required it to be below .05.",
+          "page": 4,
+          "rect": [
+            313,
+            518,
+            564,
+            633
+          ],
+          "passage": "§5.4 · sign test and decision"
+        }
+      ],
+      "speech": "The bootstrap interval describes the average size of the paired benefit. The sign test counts how many groups favored each method. Eight wins out of ten gave a two-sided p-value of .1094. My protocol required both criteria. A claim that three members preserve performance would need a separate noninferiority test.",
+      "group": "questions",
+      "start": 24
+    }
+  ]
+}
